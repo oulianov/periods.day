@@ -24,7 +24,8 @@
     "body": "记录并分享你的周期，只给你选择的人，而不是广告商。",
     "noAccount": "无需账号",
     "noStorage": "不存储数据",
-    "oneLink": "链接即可分享"
+    "oneLink": "链接即可分享",
+    "openSource": "开源"
   },
   "goal": {
     "label": "你的目标",

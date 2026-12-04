@@ -105,6 +105,7 @@ export type Copy = {
     noAccount: string
     noStorage: string
     oneLink: string
+    openSource: string
   }
   goal: GoalCopy
   tracker: {

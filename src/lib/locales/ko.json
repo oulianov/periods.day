@@ -24,7 +24,8 @@
     "body": "필요한 사람에게만 주기를 공유하세요. 광고주에게는 말고요.",
     "noAccount": "계정 없이",
     "noStorage": "데이터 저장 안 함",
-    "oneLink": "공유 가능한 링크"
+    "oneLink": "공유 가능한 링크",
+    "openSource": "오픈 소스"
   },
   "goal": {
     "label": "목표",
