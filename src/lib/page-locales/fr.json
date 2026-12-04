@@ -1,0 +1,399 @@
+{
+  "navigation": {
+    "title": "Qu’aimerais-tu comprendre ?",
+    "home": "Suivi du cycle privé"
+  },
+  "estimates": {
+    "highest": "Pic de fertilité estimé",
+    "possible": "Fertilité estimée plus élevée",
+    "lower": "Fertilité estimée plus faible",
+    "highestBody": "Le modèle situe l’ovulation près de ces jours. Il ne peut ni la confirmer ni calculer le risque de grossesse après un rapport.",
+    "possibleBody": "Ces jours peuvent précéder l’ovulation, alors que les spermatozoïdes peuvent survivre plusieurs jours. La période fertile réelle peut se décaler.",
+    "lowerBody": "Une fertilité estimée plus faible ne signifie pas une absence de risque. Un calendrier ne permet pas d’identifier des jours sans risque.",
+    "fertileWindow": "Fenêtre de fertilité estimée",
+    "ovulation": "Ovulation estimée",
+    "phaseDescriptions": {
+      "menstrual": "Les règles marquent le début du cycle.",
+      "follicular": "Cette phase va du début du cycle à l’ovulation.",
+      "ovulatory": "Le calendrier situe l’ovulation autour de ces jours.",
+      "luteal": "Cette phase suit l’ovulation. Des symptômes prémenstruels sont possibles."
+    }
+  },
+  "pages": {
+    "period-calculator": {
+      "slug": "calculateur-de-regles-en-ligne",
+      "label": "Calculateur de cycle menstruel en ligne",
+      "meta": {
+        "title": "Calculateur menstruel gratuit et estimation des règles | periods.day",
+        "description": "Calculateur de cycle menstruel et estimation des règles en ligne gratuits. Calcul de la durée du cycle, des dates de menstruation et des phases à partir des jours de saignement enregistrés."
+      },
+      "hero": {
+        "title": "Calculateur de cycle menstruel gratuit en ligne",
+        "body": "Estimation des prochaines menstruations, de la durée du cycle et de ses phases à partir des jours de saignement enregistrés. Les saisies restent dans le lien privé."
+      },
+      "calendar": {
+        "title": "Estimation des dates de menstruation",
+        "instruction": "Touche chaque jour de saignement pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Saisir les dates de saignement menstruel",
+        "emptyBody": "Les jours de saignement enregistrés constituent les données d’entrée. Les menstruations antérieures permettent d’estimer la durée du cycle à partir des intervalles entre leurs débuts."
+      },
+      "context": "Les dates estimées sont approximatives. Ce modèle calendaire ne mesure pas l’ovulation, ne pose pas de diagnostic et ne remplace pas une contraception.",
+      "howTo": {
+        "title": "Fonctionnement de l’estimateur de cycle menstruel",
+        "steps": [
+          {
+            "title": "Enregistrer les dates de menstruation",
+            "body": "Chaque jour de saignement enregistré contribue à l’historique menstruel. Les intervalles entre les débuts de règles servent à estimer la durée du cycle."
+          },
+          {
+            "title": "Consulter les dates calculées",
+            "body": "Le résumé indique la phase estimée à la date actuelle. Les mois du calendrier et les infobulles affichent les saignements enregistrés et les phases projetées du cycle."
+          },
+          {
+            "title": "Conserver ou mettre à jour un calcul",
+            "body": "Le lien privé conserve les dates saisies. Les nouveaux jours enregistrés actualisent les estimations ; les exports de calendrier permettent de créer des rappels pour les événements prévus."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Calculateur de cycle menstruel : méthode et limites",
+        "body": "Données d’entrée, méthode de calcul, dates estimées et confidentialité.",
+        "items": [
+          {
+            "question": "Comment fonctionne ce calculateur de cycle menstruel gratuit en ligne ?",
+            "answer": "L’estimateur déduit la durée du cycle des intervalles entre les débuts de règles enregistrés, en accordant plus de poids aux intervalles récents exploitables. Sans intervalle exploitable, il utilise une durée de référence de 28 jours. La durée des saignements est fixée par défaut à cinq jours jusqu’à ce que suffisamment d’épisodes terminés soient enregistrés."
+          },
+          {
+            "question": "Quelle est la précision des dates de menstruation calculées ?",
+            "answer": "Les résultats sont approximatifs, pas des dates exactes. Les variations normales du cycle, le stress et la contraception hormonale peuvent modifier les saignements. Des cycles de durée variable et des projections plus lointaines réduisent la certitude.",
+            "sourceLabel": "Variations du cycle menstruel (NHS)"
+          },
+          {
+            "question": "Quelles dates constituent les données d’entrée ?",
+            "answer": "Tu peux saisir des dates de règles passées ou futures. Les dates passées servent au calcul du rythme ; les dates futures sont des repères pour tes projets et restent des estimations."
+          },
+          {
+            "question": "Cet estimateur de règles peut-il confirmer l’ovulation ou prévenir une grossesse ?",
+            "answer": "Non. Les estimations calendaires ne mesurent pas l’ovulation, n’identifient pas de jours sans risque et ne déterminent pas la présence d’une grossesse. Cet outil en ligne n’est ni une méthode contraceptive, ni un test de grossesse, ni un dispositif de diagnostic."
+          },
+          {
+            "question": "Le calculateur est-il gratuit et où sont conservées les saisies ?",
+            "answer": "Le calculateur de cycle menstruel est gratuit et ne nécessite aucun compte. Les dates saisies sont encodées dans le lien privé, sans données de compte enregistrées ni stockage dans le navigateur. Toute personne disposant du lien complet peut lire les saisies."
+          }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Langue du calculateur" },
+        "header": { "share": "Partager le lien du calcul" },
+        "calendar": {
+          "logged": "Menstruation enregistrée",
+          "loggedMeaning": "Jours de saignement menstruel enregistrés",
+          "periodLegend": "Menstruation",
+          "predictedPeriod": "Menstruation estimée",
+          "bleedingLogged": "Jours de saignement enregistrés",
+          "cycleLength": "Durée du cycle",
+          "bleedLength": "Durée des règles",
+          "addHistory": "Des relevés complets d’au moins deux menstruations permettent une estimation à partir des intervalles de cycle enregistrés.",
+          "notEnoughData": "Données menstruelles insuffisantes"
+        },
+        "reminder": {
+          "action": "Exporter vers un calendrier",
+          "chooserTitle": "Exporter les dates estimées",
+          "optionsLabel": "Type d’événement",
+          "linkLabel": "Ouvrir le calcul",
+          "neutral": {
+            "title": "Menstruation estimée",
+            "description": "Dates estimées de saignement menstruel. Des données supplémentaires peuvent modifier la prévision."
+          }
+        },
+        "privacy": {
+          "title": "Aucune donnée stockée.",
+          "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Vos entrées existent uniquement dans un lien que vous pouvez partager. Personne d’autre ne peut modifier vos entrées.",
+          "warning": "Toute personne disposant du lien complet peut lire les saisies. Les données sont encodées, pas chiffrées. La saisie ou le partage de données menstruelles nécessite l’accord de la personne concernée."
+        },
+        "maker": {
+          "title": "À propos de ce calculateur gratuit en ligne",
+          "body": "periods.day estime les dates du cycle menstruel à partir des jours de saignement enregistrés. Le modèle calcule la durée du cycle, les menstruations prévues et les phases approximatives du cycle ; il ne mesure pas les hormones et n’établit pas de diagnostic clinique."
+        },
+        "navigation": {
+          "title": "Autres outils sur le cycle",
+          "labels": {
+            "tracker": "Suivi du cycle privé",
+            "pregnancy-risk": "Risque de grossesse après un rapport non protégé",
+            "partner-pregnancy": "Dates du cycle et grossesse : informations pour les partenaires",
+            "safer-sex": "Retrait et jours fertiles",
+            "holiday": "Menstruation et voyages",
+            "partner-cycle": "Phases du cycle et soutien entre partenaires",
+            "period-calculator": "Calculateur de cycle menstruel en ligne",
+            "body-planner": "Mon body planner"
+          }
+        }
+      }
+    },
+    "pregnancy-risk": {
+      "slug": "risque-grossesse-apres-rapport-non-protege",
+      "label": "Est-ce que je peux être enceinte ?",
+      "meta": {
+        "title": "Risque de grossesse après un rapport non protégé | periods.day",
+        "description": "Le rapport était-il proche de ta période fertile ? Explore les dates estimées, la contraception d’urgence et le moment du test. Privé, sans compte."
+      },
+      "hero": {
+        "title": "Puis-je être enceinte après un rapport non protégé ?",
+        "body": "Reviens sur tes jours fertiles estimés et les prochaines étapes. Un calendrier ne peut ni confirmer ni exclure une grossesse."
+      },
+      "calendar": {
+        "title": "Les dates de tes règles",
+        "instruction": "Touche chaque jour où tu as saigné pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Commence par tes dernières règles",
+        "emptyBody": "Saisis les jours de saignement, pas la date du rapport. Explore ensuite cette date dans le calendrier."
+      },
+      "context": "Ce calendrier estime ton cycle ; ce n’est pas un test de grossesse. Un rapport hors des jours colorés peut aussi entraîner une grossesse.",
+      "howTo": {
+        "title": "Comprendre les dates et leurs limites",
+        "steps": [
+          { "title": "Note tes jours de règles", "body": "Marque chaque jour de tes dernières règles. Les cycles précédents affinent le modèle, sans rendre ses estimations certaines." },
+          { "title": "Reviens au jour du rapport", "body": "Affiche le bon mois, puis survole la date ou appuie longuement dessus pour voir la phase estimée. Le résumé du cycle concerne aujourd’hui." },
+          { "title": "Prévois un test de grossesse", "body": "Fais un test dès le premier jour de retard des règles. Si tu ignores leur date prévue, attends au moins 21 jours après le dernier rapport non protégé." }
+        ]
+      },
+      "faq": {
+        "title": "Tes questions après un rapport non protégé",
+        "body": "Ce que les dates peuvent t’apprendre et quand demander de l’aide.",
+        "items": [
+          { "question": "Que faire si j’ai eu un rapport non protégé récemment ?", "answer": "S’il remonte à 5 jours ou moins, demande dès maintenant conseil à une pharmacie ou à un service de santé sexuelle pour une contraception d’urgence. Les options et délais varient ; plus tôt, c’est mieux. N’attends pas cette estimation. Même au-delà, demande conseil.", "sourceLabel": "Comprendre la contraception d’urgence" },
+          { "question": "Ce calendrier peut-il dire si je suis enceinte ?", "answer": "Non. Il estime le cycle à partir des dates de règles, sans connaître l’ovulation réelle ni savoir s’il y a eu fécondation ou grossesse. Fais un test de grossesse au bon moment." },
+          { "question": "Puis-je tomber enceinte hors de la fenêtre de fertilité ?", "answer": "Oui. L’ovulation peut se décaler, même avec des cycles réguliers, et les spermatozoïdes peuvent survivre plusieurs jours. Un jour de fertilité estimée plus faible n’exclut pas une grossesse." },
+          { "question": "Quand faire un test de grossesse ?", "answer": "Dès le premier jour de retard des règles, ou au moins 21 jours après le dernier rapport non protégé si tu ignores leur date prévue. Un test négatif trop précoce peut devoir être refait. Demande un avis médical si tes règles ne viennent toujours pas." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "est-elle-enceinte",
+      "label": "Est-elle enceinte ?",
+      "meta": {
+        "title": "Est-elle enceinte ? Dates et conseils | periods.day",
+        "description": "Inquiet après un rapport non protégé ? Explore les dates que ta partenaire partage, les limites du calendrier, la contraception d’urgence et les tests."
+      },
+      "hero": {
+        "title": "Est-elle enceinte ?",
+        "body": "Comprenez les dates ensemble, à partir de ce qu’elle choisit de partager."
+      },
+      "calendar": {
+        "title": "Les dates qu’elle a partagées",
+        "instruction": "Touche chaque jour où elle a saigné pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Commence par les dates qu’elle partage",
+        "emptyBody": "Demande-lui ses dates de règles ou ouvre le lien qu’elle t’a envoyé."
+      },
+      "context": "Les dates partagées donnent du contexte, pas un résultat de grossesse. Les décisions concernant sa santé lui appartiennent.",
+      "howTo": {
+        "title": "Faire face à l’inquiétude ensemble",
+        "steps": [
+          { "title": "Demande, ne suppose pas", "body": "Utilise seulement les dates qu’elle accepte de partager. Note les jours de règles, pas celui du rapport." },
+          { "title": "Explore le jour concerné", "body": "Survole la date ou appuie longuement dessus pour voir sa phase estimée. Une fertilité plus faible ne garantit rien ; le résumé concerne aujourd’hui." },
+          { "title": "Accompagne la suite", "body": "Si elle le souhaite, aide-la à obtenir conseil ou un test : dès le retard des règles, ou au moins 21 jours après le dernier rapport non protégé si leur date prévue est inconnue." }
+        ]
+      },
+      "faq": {
+        "title": "Une inquiétude à partager avec respect",
+        "body": "Des réponses pratiques pour les partenaires après un rapport non protégé.",
+        "items": [
+          { "question": "Comment puis-je l’aider après un rapport non protégé récent ?", "answer": "Rapport non protégé dans les 5 derniers jours ? Parlez rapidement de contraception d’urgence avec une pharmacie ou un service de santé sexuelle. Les options et délais varient. N’attendez pas le calendrier ; respecte son choix.", "sourceLabel": "S’informer sur la contraception d’urgence" },
+          { "question": "Son cycle peut-il me dire si elle est enceinte ?", "answer": "Non. Même des dates de règles exactes ne prouvent ni la date de l’ovulation ni une grossesse. Le calendrier donne du contexte ; un test au bon moment reste nécessaire." },
+          { "question": "Et si je me suis retiré ?", "answer": "Le retrait peut échouer et n’exclut pas une grossesse. Si une grossesse n’est pas souhaitée, demandez vite conseil sur la contraception d’urgence sans vous fier aux dates du cycle." },
+          { "question": "Comment l’aider sans lui mettre la pression ?", "answer": "Demande-lui de quel soutien elle a besoin, écoute et propose une aide concrète pour un avis ou un test. Utilise et partage les informations de son cycle uniquement avec son accord. Les décisions concernant son corps lui appartiennent." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "retrait-et-jours-fertiles",
+      "label": "Retrait et jours fertiles",
+      "meta": {
+        "title": "Retrait et jours fertiles : risque de grossesse | periods.day",
+        "description": "Y a-t-il un jour plus sûr pour se retirer ? Comprends les jours fertiles estimés, les limites du retrait et pourquoi un calendrier ne remplace pas la contraception."
+      },
+      "hero": {
+        "title": "Tu comptes te retirer ? Connais les limites.",
+        "body": "Explorez les jours fertiles estimés ensemble. Aucune date ne rend le retrait fiable ni un rapport non protégé sans risque."
+      },
+      "calendar": {
+        "title": "Comprendre les dates du cycle",
+        "instruction": "Touche chaque jour de saignement pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Comprends d’abord le cycle",
+        "emptyBody": "Utilise les dates que ta partenaire choisit de partager. Une fertilité estimée plus faible n’est jamais un feu vert pour un rapport non protégé."
+      },
+      "context": "Ne choisis pas quand compter sur le retrait à partir d’une estimation de fertilité faible. Utilise une contraception pour éviter une grossesse.",
+      "howTo": {
+        "title": "Préparer l’intimité en connaissance de cause",
+        "steps": [
+          { "title": "Utilise des dates partagées", "body": "Note les jours de règles avec son accord. Le modèle affiche des phases estimées, pas des mesures hormonales." },
+          { "title": "Tiens compte de l’incertitude", "body": "Survole une date ou appuie longuement dessus. L’ovulation peut se décaler et les spermatozoïdes survivre plusieurs jours : un risque plus faible n’est pas nul." },
+          { "title": "Choisissez une protection", "body": "Parlez contraception et préservatifs ensemble. Le calendrier ne remplace ni une protection fiable contre la grossesse ni un consentement à chaque rapport." }
+        ]
+      },
+      "faq": {
+        "title": "Le retrait et les soi-disant jours sans risque",
+        "body": "Comprendre les limites avant de décider.",
+        "items": [
+          { "question": "Le retrait protège-t-il contre la grossesse ou les IST ?", "answer": "Le retrait peut échouer. Ni le retrait ni le suivi du cycle ne protègent des infections sexuellement transmissibles ; les préservatifs réduisent ce risque. Après un rapport non protégé, demande vite conseil sur la contraception d’urgence.", "sourceLabel": "S’informer sur le cycle et le retrait" },
+          { "question": "Quand peut-on se retirer sans risque ?", "answer": "Aucune date ne garantit que le retrait empêchera une grossesse. Les prévisions de règles ne confirment pas l’ovulation et le retrait peut échouer. Utilise une contraception si tu veux éviter une grossesse." },
+          { "question": "Peut-on tomber enceinte après un rapport pendant les règles ?", "answer": "Oui. Des cycles courts ou variables et la survie des spermatozoïdes peuvent permettre une grossesse après un rapport pendant les saignements. Saigner ne prouve pas qu’un jour est sans risque." },
+          { "question": "Cette appli est-elle une méthode de contraception naturelle ?", "answer": "Non. Les méthodes d’observation de la fertilité demandent un apprentissage et un suivi précis, par exemple de la température et de la glaire cervicale. Cette appli utilise seulement les dates de règles et ne doit pas servir de contraception." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "regles-pendant-les-vacances",
+      "label": "Mes règles pendant mon voyage ?",
+      "meta": {
+        "title": "Mes règles pendant les vacances ? Calendrier | periods.day",
+        "description": "Vacances ou week-end en vue ? Explore les dates estimées de tes règles, prévois tes protections et garde une marge si ton cycle change. Sans compte."
+      },
+      "hero": {
+        "title": "Tes règles partent aussi en vacances ?",
+        "body": "Anticipe un voyage, un festival ou un week-end. Estime l’arrivée possible de tes règles pour préparer ta valise plus sereinement."
+      },
+      "calendar": {
+        "title": "Ton calendrier règles et voyages",
+        "instruction": "Touche chaque jour où tu as saigné pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Pars de tes dernières règles",
+        "emptyBody": "Ajoute tes jours de règles récents. Affiche ensuite le mois de tes vacances pour repérer un éventuel chevauchement."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Un peu de préparation avant de partir",
+        "steps": [
+          { "title": "Note tes règles récentes", "body": "Tu peux saisir des dates de règles passées ou futures. Les dates passées servent au calcul du rythme ; les dates futures sont des repères pour tes projets et restent des estimations." },
+          { "title": "Explore tes dates de voyage", "body": "Affiche ton séjour et les règles prévues. Survole une date ou appuie longuement dessus pour les détails ; le résumé reste sur aujourd’hui." },
+          { "title": "Prépare et garde ton lien", "body": "Emporte tes protections et prévois quelques jours de marge. Garde le lien privé ou ajoute un rappel de règles dans les options du calendrier." }
+        ]
+      },
+      "faq": {
+        "title": "Règles, voyages et week-ends",
+        "body": "Prépare-toi avec des estimations, sans en faire des dates fixes.",
+        "items": [
+          { "question": "Comment me préparer si mes règles risquent de tomber pendant mon voyage ?", "answer": "Les dates prévues peuvent se décaler. Emporte tes protections même si aucun chevauchement n’apparaît et garde de la souplesse. Si tes règles changent ou t’inquiètent, demande un avis médical.", "sourceLabel": "Comprendre les règles irrégulières" },
+          { "question": "Puis-je savoir si j’aurai mes règles en vacances ?", "answer": "Tu peux repérer un chevauchement possible entre ton séjour et les règles prévues. Rien n’est garanti : la durée des cycles varie et les prévisions lointaines sont moins fiables." },
+          { "question": "Et si mes cycles sont irréguliers ?", "answer": "Une moyenne récente peut cacher de grandes variations. Garde davantage de marge, emporte tes protections et évite de réserver en te fiant à une date précise. Demande conseil si ces changements t’inquiètent." },
+          { "question": "L’appli peut-elle retarder mes règles pour un voyage ?", "answer": "Non, elle estime seulement les dates. Si tu souhaites décaler tes règles, parles-en à un professionnel de santé à l’avance ; les options dépendent de tes antécédents médicaux." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "comprendre-son-cycle",
+      "label": "Comprendre son cycle",
+      "meta": {
+        "title": "SPM : comprendre le cycle de ta partenaire | periods.day",
+        "description": "Découvre les phases du cycle et le syndrome prémenstruel. Explore les dates que ta partenaire partage et comment la soutenir sans présumer de son humeur."
+      },
+      "hero": {
+        "title": "Un syndrome prémenstruel ? Commence par en parler.",
+        "body": "Le cycle donne du contexte, mais n’explique pas ce qu’elle ressent. Découvre les phases et demande-lui de quel soutien elle a envie."
+      },
+      "calendar": {
+        "title": "Son cycle, partagé par choix",
+        "instruction": "Touche chaque jour où elle a saigné pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Laisse-la choisir ce qu’elle partage",
+        "emptyBody": "Ouvre son lien ou note ses jours de règles avec son accord. Le calendrier estime des phases, pas des émotions."
+      },
+      "context": "Le SPM peut survenir avant les règles, mais les symptômes varient. Ses émotions méritent d’être entendues, quelle que soit la phase estimée.",
+      "howTo": {
+        "title": "Mieux comprendre pour mieux accompagner",
+        "steps": [
+          { "title": "Respecte sa vie privée", "body": "N’utilise que les dates qu’elle choisit de partager. Un lien de cycle privé contient des informations sensibles : ne le transmets pas sans son autorisation." },
+          { "title": "Apprends sans présumer", "body": "Lis les infobulles des phases. Des symptômes prémenstruels peuvent apparaître avant les règles, mais chacun les vit différemment." },
+          { "title": "Demande ce qui l’aiderait", "body": "Écoute son expérience et propose une aide concrète. C’est à elle de décider si elle veut suivre ses symptômes ou consulter." }
+        ]
+      },
+      "faq": {
+        "title": "Comprendre sa partenaire au-delà du calendrier",
+        "body": "Le suivi du cycle accompagne la communication, il ne la remplace pas.",
+        "items": [
+          { "question": "Un calendrier peut-il expliquer son humeur ou diagnostiquer un SPM ?", "answer": "Un calendrier ne dit pas pourquoi une personne est en colère et ne diagnostique pas le SPM. Écoute sans minimiser ses préoccupations. Si ses symptômes perturbent son quotidien, aide-la à consulter si elle le souhaite.", "sourceLabel": "Comprendre le SPM et les soutiens possibles" },
+          { "question": "Est-elle en colère à cause de ses règles ?", "answer": "Les dates du cycle ne permettent pas de le savoir. Les émotions ont de nombreuses causes et méritent d’être écoutées. Certaines personnes ont un SPM avant les règles, mais cela ne justifie pas de minimiser les propos de ta partenaire." },
+          { "question": "Quand les symptômes du SPM apparaissent-ils ?", "answer": "Le syndrome prémenstruel décrit des symptômes dans les semaines précédant les règles. Ils varient d’une personne et d’un cycle à l’autre. Le calendrier ne pose pas de diagnostic ; les noter pendant au moins deux cycles peut aider un professionnel à repérer un schéma." },
+          { "question": "Comment la soutenir utilement ?", "answer": "Demande, écoute et respecte sa réponse. Propose ce dont elle a envie : aide pratique, tranquillité ou compagnie. Si les symptômes affectent son quotidien, encourage l’accès aux soins sans décider à sa place." }
+        ]
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Mon body planner",
+      "meta": {
+        "title": "Mon body planner | periods.day",
+        "description": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+      },
+      "hero": {
+        "title": "Planifiez vos journées autour de votre corps.",
+        "body": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+      },
+      "calendar": {
+        "title": "Mon body planner",
+        "instruction": "Touche chaque jour où tu as saigné pour l’ajouter ou le retirer"
+      },
+      "tracker": {
+        "emptyTitle": "Touche une date du calendrier pour commencer",
+        "emptyBody": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+      },
+      "context": "Ces dates sont des repères souples pour vos projets. Votre énergie, vos symptômes et vos envies sont personnels ; les phases du cycle ne dictent pas ce que vous pouvez faire.",
+      "howTo": {
+        "title": "Mon body planner",
+        "steps": [
+          {
+            "title": "Posez vos repères",
+            "body": "Ajoutez vos dates de règles passées ou futures. Double-cliquez sur la durée du cycle ou des règles pour indiquer votre propre estimation."
+          },
+          {
+            "title": "Gardez de la place pour vos projets",
+            "body": "Parcourez les mois à venir pour préparer voyages, semaines chargées ou repos en tenant compte des règles prévues."
+          },
+          {
+            "title": "Choisissez votre rappel",
+            "body": "Ouvrez un rappel et utilisez les flèches pour choisir ce cycle, le suivant ou un cycle plus lointain. Ajoutez-la à votre calendrier."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Questions fréquentes",
+        "body": "Comment periods.day estime ton cycle, où restent tes données et ce que les résultats peuvent vraiment t’indiquer.",
+        "items": [
+          {
+            "question": "Comment periods.day estime mon cycle ?",
+            "answer": "periods.day se base sur les jours de règles que tu renseignes pour estimer où tu pourrais en être dans ton cycle. Plus tu ajoutes de règles passées, plus l’estimation s’adapte à ton rythme. Ça reste une estimation."
+          },
+          {
+            "question": "Comment mes données de cycle sont-elles stockées ?",
+            "answer": "Vos dates de règles, votre objectif et vos durées personnalisées sont encodés dans le lien et lus dans votre navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui vous le partagez peuvent modifier leur propre copie, mais pas vos entrées. Les modifications ne sont pas synchronisées. Si vous ajoutez ou modifiez des données, vous devez partager un nouveau lien pour transmettre la version mise à jour."
+          },
+          {
+            "question": "Est-ce que je peux utiliser periods.day comme moyen de contraception ?",
+            "answer": "Non, ne prends pas ce risque. Les prévisions du calendrier ne permettent pas d’identifier des jours sans risque et ne remplacent pas une contraception. Ton cycle peut varier et une grossesse reste possible en dehors de la fenêtre de fertilité prévue."
+          },
+          {
+            "question": "Que signifie la fenêtre de fertilité ?",
+            "answer": "C’est une estimation des jours où une grossesse est plus probable. L’ACOG situe la période fertile environ entre les cinq jours précédant l’ovulation et le jour qui la suit. L’ovulation elle-même peut se décaler d’un cycle à l’autre."
+          },
+          {
+            "question": "Et si mes cycles sont irréguliers ?",
+            "answer": "Les estimations sont moins fiables si la durée de ton cycle varie. Note tous tes jours de règles sur plusieurs cycles pour obtenir une estimation plus personnelle, et parle à un professionnel de santé si ton cycle t’inquiète."
+          },
+          {
+            "question": "Que se passe-t-il quand je partage mon lien ?",
+            "answer": "L’URL complète contient les dates et l’objectif que tu as renseignés. La personne à qui tu l’envoies voit la même estimation et peut la modifier dans son propre navigateur. Garde ce lien privé : les données sont encodées, pas chiffrées."
+          }
+        ]
+      }
+    }
+  }
+}

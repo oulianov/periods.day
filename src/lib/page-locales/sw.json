@@ -1,0 +1,374 @@
+{
+  "navigation": {
+    "title": "Ungependa kuelewa nini?",
+    "home": "Kalenda ya hedhi ya faragha"
+  },
+  "estimates": {
+    "highest": "Makadirio ya kilele cha rutuba",
+    "possible": "Makadirio ya rutuba ya juu zaidi",
+    "lower": "Makadirio ya rutuba ya chini zaidi",
+    "highestBody": "Mfumo unakadiria kutolewa kwa yai karibu na siku hizi. Hauwezi kuthibitisha kutolewa kwa yai au kuhesabu uwezekano wa mimba kutokana na ngono.",
+    "possibleBody": "Siku hizi zinaweza kuwa kabla ya yai kutolewa, wakati mbegu za kiume zinaweza kuishi kwa siku kadhaa. Siku halisi za rutuba zinaweza kubadilika.",
+    "lowerBody": "Makadirio ya rutuba ya chini hayamaanishi kwamba mimba haiwezekani. Utabiri wa kalenda hauwezi kutambua siku salama.",
+    "fertileWindow": "Kipindi cha rutuba kinachokadiriwa",
+    "ovulation": "Makadirio ya kutolewa kwa yai",
+    "phaseDescriptions": {
+      "menstrual": "Hedhi huashiria mwanzo wa mzunguko.",
+      "follicular": "Awamu hii huanzia mwanzo wa mzunguko hadi kutolewa kwa yai.",
+      "ovulatory": "Kalenda inakadiria kutolewa kwa yai karibu na siku hizi.",
+      "luteal": "Awamu hii hufuata kutolewa kwa yai. Baadhi ya watu hupata dalili za kabla ya hedhi."
+    }
+  },
+  "pages": {
+    "pregnancy-risk": {
+      "slug": "hatari-ya-mimba-baada-ya-ngono-bila-kinga",
+      "label": "Je, ninaweza kuwa mjamzito?",
+      "meta": {
+        "title": "Mimba baada ya ngono bila kinga? Makadirio ya mzunguko | periods.day",
+        "description": "Ngono bila kinga ilikuwa karibu na siku za rutuba? Angalia makadirio ya mzunguko, njia za dharura za kuzuia mimba na wakati wa kupima. Bila akaunti."
+      },
+      "hero": {
+        "title": "Ninaweza kuwa mjamzito baada ya ngono bila kinga?",
+        "body": "Rejea siku zako za rutuba zinazokadiriwa na uelewe hatua zinazofuata. Kalenda haiwezi kuthibitisha wala kuondoa uwezekano wa ujauzito."
+      },
+      "calendar": {
+        "title": "Tarehe zako za hedhi",
+        "instruction": "Gusa kila siku uliyotokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Anza na hedhi yako ya mwisho",
+        "emptyBody": "Ingiza siku za kutokwa damu, si tarehe ya ngono. Kisha angalia tarehe hiyo kwenye kalenda."
+      },
+      "context": "Haya ni makadirio ya mzunguko, si kipimo cha ujauzito. Ngono nje ya siku zilizoangaziwa bado inaweza kusababisha mimba.",
+      "howTo": {
+        "title": "Elewa muda na mipaka ya makadirio",
+        "steps": [
+          { "title": "Ingiza siku za hedhi", "body": "Weka alama kwenye kila siku ya hedhi yako ya mwisho. Hedhi za awali husaidia mfumo kukufaa zaidi, lakini hazitoi uhakika." },
+          { "title": "Rejea tarehe ya ngono", "body": "Nenda kwenye mwezi huo, kisha elekeza kishale kwenye tarehe au iguse kwa muda mrefu kuona awamu inayokadiriwa. Muhtasari wa mzunguko unaonyesha leo." },
+          { "title": "Panga kupima ujauzito", "body": "Pima kuanzia siku ya kwanza ya kuchelewa kwa hedhi. Usipojua ilitarajiwa lini, pima angalau siku 21 baada ya tendo la mwisho la ngono bila kinga." }
+        ]
+      },
+      "faq": {
+        "title": "Maswali baada ya ngono bila kinga",
+        "body": "Kile tarehe za mzunguko zinaweza kueleza na wakati wa kutafuta msaada.",
+        "items": [
+          { "question": "Nifanye nini ikiwa nimefanya ngono bila kinga hivi karibuni?", "answer": "Ikiwa ilikuwa ndani ya siku 5 zilizopita, muulize mfamasia au mtoa huduma za afya ya uzazi sasa kuhusu njia za dharura za kuzuia mimba. Chaguo na muda wa kuzitumia hutofautiana; mapema ni bora. Usisubiri makadirio haya. Tafuta ushauri hata ikiwa muda zaidi umepita.", "sourceLabel": "Mwongozo wa njia za dharura za kuzuia mimba" },
+          { "question": "Kalenda hii inaweza kuniambia kama nina mimba?", "answer": "Hapana. Kalenda hukadiria muda kutokana na tarehe za hedhi. Haijui ni lini yai lilitolewa kweli, kama lilirutubishwa au kama una mimba. Tumia kipimo cha ujauzito kwa wakati unaofaa." },
+          { "question": "Ninaweza kushika mimba nje ya kipindi cha rutuba?", "answer": "Ndiyo. Wakati wa kutolewa kwa yai unaweza kubadilika hata kama mizunguko ni ya kawaida, na mbegu za kiume zinaweza kuishi siku kadhaa. Siku yenye makadirio ya rutuba ya chini haiondoi uwezekano wa mimba." },
+          { "question": "Nipime ujauzito lini?", "answer": "Kuanzia siku ya kwanza ya kuchelewa kwa hedhi, au angalau siku 21 baada ya tendo la mwisho la ngono bila kinga ikiwa hujui hedhi ilitarajiwa lini. Kipimo cha mapema kisichoonyesha mimba kinaweza kuhitaji kurudiwa. Tafuta ushauri wa kitabibu ikiwa hedhi bado haiji." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "je-ana-mimba",
+      "label": "Je, ana mimba?",
+      "meta": {
+        "title": "Je, ana mimba? Mzunguko na hatua zinazofuata | periods.day",
+        "description": "Una wasiwasi baada ya ngono bila kinga? Angalia tarehe ambazo mwenza wako amechagua kushiriki, mipaka ya makadirio, kinga ya dharura na kupima ujauzito."
+      },
+      "hero": {
+        "title": "Je, ana mimba?",
+        "body": "Eleweni muda pamoja kwa kutumia tarehe anazochagua kushiriki."
+      },
+      "calendar": {
+        "title": "Tarehe za hedhi alizoshiriki",
+        "instruction": "Gusa kila siku aliyotokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Anza na tarehe anazoshiriki",
+        "emptyBody": "Muombe tarehe za hedhi au fungua kiungo cha mzunguko alichokutumia."
+      },
+      "context": "Tarehe za mzunguko zilizoshirikiwa hutoa muktadha, si matokeo ya ujauzito. Maamuzi kuhusu huduma yake ya afya yanabaki kuwa yake.",
+      "howTo": {
+        "title": "Shughulikieni wasiwasi pamoja",
+        "steps": [
+          { "title": "Uliza, usidhani", "body": "Tumia tarehe za hedhi anazokubali kushiriki tu. Ingiza siku za kutokwa damu, si siku mlipofanya ngono." },
+          { "title": "Angalia siku hiyo", "body": "Elekeza kishale kwenye tarehe ya ngono au iguse kwa muda mrefu kuona awamu inayokadiriwa. Rutuba ya chini si uthibitisho wa usalama; muhtasari unaonyesha leo." },
+          { "title": "Saidia hatua inayofuata", "body": "Msaidie kupata ushauri au kipimo akitaka. Anaweza kupima hedhi ikichelewa au, kama hajui ilitarajiwa lini, angalau siku 21 baada ya tendo la mwisho la ngono bila kinga." }
+        ]
+      },
+      "faq": {
+        "title": "Wasiwasi wa ujauzito, kwa ushirikiano na heshima",
+        "body": "Majibu ya vitendo kwa wenza baada ya ngono bila kinga.",
+        "items": [
+          { "question": "Ninawezaje kumsaidia ikiwa tumefanya ngono bila kinga hivi karibuni?", "answer": "Ngono bila kinga ndani ya siku 5 zilizopita? Zungumzeni haraka kuhusu njia za dharura za kuzuia mimba pamoja na mfamasia au mtoa huduma za afya ya uzazi. Chaguo na muda wa kuzitumia hutofautiana. Msisubiri kalenda; unga mkono chaguo lake.", "sourceLabel": "Jifunze kuhusu njia za dharura za kuzuia mimba" },
+          { "question": "Ninaweza kujua kwa mzunguko wake kama ana mimba?", "answer": "Hapana. Hata tarehe sahihi za hedhi hazibainishi siku halisi ya kutolewa kwa yai au kama mimba imetungwa. Kalenda hutoa muktadha; kipimo cha ujauzito kwa wakati unaofaa kinahitajika." },
+          { "question": "Vipi kama nilijitoa kabla ya kumwaga?", "answer": "Kujitoa kabla ya kumwaga kunaweza kushindwa kuzuia mimba. Ikiwa hamtaki ujauzito, tafuteni ushauri wa haraka kuhusu njia za dharura za kuzuia mimba badala ya kutegemea tarehe za mzunguko." },
+          { "question": "Ninawezaje kumsaidia bila kumshinikiza?", "answer": "Uliza anataka msaada gani, sikiliza na toa msaada wa vitendo kupata ushauri au kipimo. Tumia na ushiriki taarifa za mzunguko kwa ridhaa yake tu. Maamuzi ya afya kuhusu mwili wake ni yake." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "kujitoa-kabla-ya-kumwaga-siku-za-rutuba",
+      "label": "Kujitoa na siku za rutuba",
+      "meta": {
+        "title": "Kujitoa kabla ya kumwaga na siku za rutuba: hatari | periods.day",
+        "description": "Kuna siku salama zaidi ya kujitoa kabla ya kumwaga? Elewa siku za rutuba zinazokadiriwa, mapungufu ya kujitoa na kwa nini kalenda si njia ya kuzuia mimba."
+      },
+      "hero": {
+        "title": "Unafikiria kujitoa kabla ya kumwaga? Fahamu mipaka.",
+        "body": "Angalieni siku za rutuba zinazokadiriwa pamoja. Hakuna tarehe kwenye kalenda hii inayofanya kujitoa kutegemeke au ngono bila kinga isiwe na hatari."
+      },
+      "calendar": {
+        "title": "Fahamu muda wa awamu za mzunguko",
+        "instruction": "Gusa kila siku ya kutokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Anza kwa kuelewa mzunguko",
+        "emptyBody": "Tumia siku za hedhi ambazo mwenza wako anachagua kushiriki. Makadirio ya rutuba ya chini si ruhusa ya kufanya ngono bila kinga."
+      },
+      "context": "Usitumie makadirio ya rutuba ya chini kuchagua wakati wa kutegemea kujitoa kabla ya kumwaga. Tumia njia ya kuzuia mimba ikiwa hutaki ujauzito.",
+      "howTo": {
+        "title": "Pangeni ukaribu kwa ufahamu zaidi",
+        "steps": [
+          { "title": "Tumia tarehe zilizoshirikiwa", "body": "Ingiza siku za hedhi kwa ridhaa ya mwenza wako. Mfumo unaangazia awamu zinazokadiriwa za mzunguko, si vipimo vya homoni." },
+          { "title": "Tambua kutokuwa na uhakika", "body": "Elekeza kishale kwenye tarehe au iguse kwa muda mrefu kupata maelezo. Kutolewa kwa yai kunaweza kubadilika na mbegu za kiume kuishi kwa siku kadhaa; chini haimaanishi sifuri." },
+          { "title": "Kubalianeni kuhusu kinga", "body": "Jadilianeni kuhusu njia za kuzuia mimba na kondomu. Kalenda haiwezi kuchukua nafasi ya mpango unaotegemeka wa kuzuia mimba au ridhaa inayoendelea wakati wote." }
+        ]
+      },
+      "faq": {
+        "title": "Kujitoa na zinazoitwa siku salama",
+        "body": "Elewa mipaka kabla ya kufanya uamuzi.",
+        "items": [
+          { "question": "Je, kujitoa kabla ya kumwaga kunazuia mimba au maambukizi ya ngono?", "answer": "Kujitoa kabla ya kumwaga kunaweza kushindwa. Kujitoa na kufuatilia mzunguko havikingi dhidi ya maambukizi ya ngono; kondomu hupunguza hatari hiyo. Ikiwa ngono bila kinga tayari imetokea, tafuteni ushauri wa haraka kuhusu njia za dharura za kuzuia mimba.", "sourceLabel": "Soma kuhusu kufuatilia rutuba na kujitoa kabla ya kumwaga" },
+          { "question": "Ni lini kujitoa kabla ya kumwaga ni salama?", "answer": "Hakuna tarehe inayohakikisha kwamba kujitoa kutazuia mimba. Utabiri wa hedhi hauthibitishi kutolewa kwa yai, na kujitoa kwenyewe kunaweza kushindwa. Tumia njia ya kuzuia mimba ikiwa hutaki ujauzito." },
+          { "question": "Ngono wakati wa hedhi haiwezi kusababisha mimba?", "answer": "Inaweza. Mizunguko mifupi au inayobadilika na uwezo wa mbegu za kiume kuishi siku kadhaa vinaweza kuruhusu mimba kutokana na ngono wakati wa kutokwa damu. Kutokwa damu si uthibitisho wa siku salama." },
+          { "question": "Hii ni njia ya kuzuia mimba kwa kufuatilia rutuba?", "answer": "Hapana. Njia za kufuatilia rutuba zinahitaji mafunzo na ufuatiliaji maalumu, kama joto la mwili na ute wa mlango wa kizazi. Programu hii hutumia tarehe za hedhi pekee na haipaswi kutumika kuzuia mimba." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "hedhi-wakati-wa-likizo",
+      "label": "Nitakuwa na hedhi wakati wa safari?",
+      "meta": {
+        "title": "Nitapata hedhi wakati wa likizo? Panga safari | periods.day",
+        "description": "Unapanga likizo au safari ya wikendi? Angalia makadirio ya hedhi karibu na safari, andaa vifaa na acha nafasi kwa mabadiliko ya mzunguko. Bila akaunti."
+      },
+      "hero": {
+        "title": "Je, hedhi itajiunga na likizo yako?",
+        "body": "Tazama mbele kwenye safari, tamasha au wikendi ya mapumziko. Kadiria lini hedhi inaweza kuanza na uandae mizigo ukiwa na utulivu zaidi."
+      },
+      "calendar": {
+        "title": "Kalenda yako ya hedhi na safari",
+        "instruction": "Gusa kila siku uliyotokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Panga kuanzia hedhi yako ya mwisho",
+        "emptyBody": "Ongeza siku za kutokwa damu za karibuni. Kisha nenda kwenye mwezi wa likizo kuona kama tarehe zinaweza kuingiliana."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Maandalizi kidogo kabla ya kuondoka",
+        "steps": [
+          { "title": "Rekodi hedhi za karibuni", "body": "Unaweza kuingiza tarehe za hedhi zilizopita au zijazo. Tarehe zilizopita hutumika kukokotoa mzunguko; zijazo husaidia kupanga na hubaki kuwa makadirio." },
+          { "title": "Angalia tarehe za safari", "body": "Nenda kwenye tarehe za safari na uangalie hedhi inayotabiriwa. Elekeza kishale kwenye tarehe au iguse kwa muda mrefu kwa maelezo; muhtasari wa mzunguko unabaki kwenye leo." },
+          { "title": "Jiandae na uhifadhi kiungo", "body": "Beba vifaa na acha siku chache za ziada. Hifadhi kiungo cha faragha au ongeza kikumbusho cha hedhi kupitia chaguo za kalenda." }
+        ]
+      },
+      "faq": {
+        "title": "Hedhi, safari na mapumziko ya wikendi",
+        "body": "Panga kwa kutumia makadirio bila kuyachukulia kama tarehe zisizobadilika.",
+        "items": [
+          { "question": "Nijiandae vipi ikiwa hedhi inaweza kuingiliana na safari yangu?", "answer": "Tarehe za hedhi zinazotabiriwa zinaweza kubadilika. Beba vifaa vya hedhi unavyopendelea hata kama tarehe hazionekani kuingiliana, na uwe tayari kubadili mipango. Tafuta ushauri wa kitabibu ikiwa hedhi inabadilika au inakutia wasiwasi.", "sourceLabel": "Elewa hedhi isiyo ya kawaida" },
+          { "question": "Ninaweza kujua kama hedhi itaingiliana na likizo?", "answer": "Unaweza kuona kama tarehe za safari na hedhi inayotabiriwa zinaweza kuingiliana. Si uhakika: urefu wa mzunguko hutofautiana, na makadirio ya mbali zaidi hayategemeki sana." },
+          { "question": "Vipi kama mizunguko yangu si ya kawaida?", "answer": "Wastani wa karibuni unaweza kuficha tofauti kubwa za urefu wa mizunguko. Acha nafasi kubwa zaidi ya mabadiliko, beba vifaa na usiweke nafasi za safari kwa kutegemea tarehe moja mahususi. Tafuta ushauri wa kitabibu ikiwa mabadiliko yanakutia wasiwasi." },
+          { "question": "Programu hii inaweza kuchelewesha hedhi kwa ajili ya safari?", "answer": "Hapana. Programu hukadiria muda pekee. Ukitaka kujadili kuchelewesha hedhi, wasiliana mapema na mtaalamu wa afya aliyehitimu; chaguo zinazofaa hutegemea historia yako ya afya." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "kuelewa-mzunguko-wake",
+      "label": "Elewa mzunguko wake",
+      "meta": {
+        "title": "Dalili za kabla ya hedhi: elewa mzunguko wa mwenza | periods.day",
+        "description": "Jifunze awamu za mzunguko na dalili za kabla ya hedhi. Angalia tarehe anazoshiriki mwenza wako na jinsi ya kumsaidia bila kukisia hisia zake."
+      },
+      "hero": {
+        "title": "Ni dalili za kabla ya hedhi? Anza kwa kuzungumza.",
+        "body": "Mzunguko unaweza kutoa muktadha, lakini hauelezi jinsi anavyohisi. Jifunze awamu zake na uulize msaada anaoutaka kweli."
+      },
+      "calendar": {
+        "title": "Mzunguko wake, kwa chaguo lake",
+        "instruction": "Gusa kila siku aliyotokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Mwache achague anachotaka kushiriki",
+        "emptyBody": "Fungua kiungo anachotuma au ongeza siku za hedhi kwa ridhaa yake. Kalenda hukadiria awamu, si hisia."
+      },
+      "context": "Dalili za kabla ya hedhi zinaweza kutokea kabla ya damu kuanza, lakini hutofautiana. Hisia zake zinastahili heshima bila kujali awamu inayokadiriwa.",
+      "howTo": {
+        "title": "Tumia ufahamu kumjali zaidi",
+        "steps": [
+          { "title": "Heshimu faragha yake", "body": "Tumia tarehe anazochagua kushiriki tu. Kiungo cha faragha cha mzunguko kina taarifa nyeti; usikisambaze bila ruhusa." },
+          { "title": "Jifunze bila kudhania", "body": "Soma maelezo ya awamu. Dalili za kabla ya hedhi zinaweza kuanza kabla ya kutokwa damu, lakini si kila mtu huzipitia kwa namna ileile." },
+          { "title": "Uliza nini kingesaidia", "body": "Sikiliza uzoefu wake na utoe msaada wa vitendo. Mwache aamue kama atarekodi dalili au kuzungumza na mtaalamu wa afya." }
+        ]
+      },
+      "faq": {
+        "title": "Kumwelewa mwenza zaidi ya kalenda",
+        "body": "Ufahamu wa mzunguko unapaswa kusaidia mawasiliano, si kuchukua nafasi yake.",
+        "items": [
+          { "question": "Je, kalenda inaweza kueleza hisia zake au kubaini kama ana tatizo la dalili za kabla ya hedhi (PMS)?", "answer": "Kalenda haiwezi kueleza kwa nini mtu amekasirika au kutambua tatizo la dalili za kabla ya hedhi. Sikiliza bila kupuuza wasiwasi wake. Dalili zikiathiri maisha ya kila siku, msaidie kupata huduma ikiwa anataka.", "sourceLabel": "Jifunze kuhusu dalili za kabla ya hedhi na msaada" },
+          { "question": "Amekasirika kwa sababu ya hedhi?", "answer": "Huwezi kujua kutokana na tarehe za mzunguko. Hisia zina sababu nyingi na zinastahili kusikilizwa. Baadhi ya watu hupata dalili kabla ya hedhi, lakini hiyo si sababu ya kupuuza anachosema mwenza wako." },
+          { "question": "Dalili za kabla ya hedhi hutokea lini?", "answer": "Dalili hizi, zinazojulikana kama PMS, hutokea katika wiki zinazotangulia hedhi. Uzoefu hutofautiana kati ya watu na mizunguko. Kalenda haiwezi kutambua hali hii; kurekodi dalili kwa angalau mizunguko miwili kunaweza kusaidia mtaalamu wa afya kutathmini mpangilio wake." },
+          { "question": "Ni njia gani nzuri ya kumsaidia?", "answer": "Uliza, sikiliza na uheshimu jibu lake. Toa msaada anaoutaka, iwe msaada wa vitendo, nafasi ya kuwa peke yake au kuwa naye. Dalili zikiathiri maisha ya kila siku, mhimize kupata huduma bila kumfanyia uamuzi." }
+        ]
+      }
+    },
+    "period-calculator": {
+      "slug": "kikokotoo-cha-hedhi-mtandaoni",
+      "label": "Kikokotoo cha mzunguko wa hedhi mtandaoni",
+      "meta": {
+        "title": "Kikokotoo cha bure cha mzunguko na makadirio ya hedhi | periods.day",
+        "description": "Kikokotoo cha mzunguko wa hedhi mtandaoni bila malipo. Hesabu ya urefu wa mzunguko, tarehe za hedhi na awamu zake kutokana na siku za kutokwa damu zilizorekodiwa."
+      },
+      "hero": {
+        "title": "Kikokotoo cha mzunguko wa hedhi mtandaoni bila malipo",
+        "body": "Makadirio ya tarehe za hedhi zijazo, urefu na awamu za mzunguko kutokana na siku za kutokwa damu zilizorekodiwa. Rekodi hubaki kwenye kiungo cha faragha."
+      },
+      "calendar": {
+        "title": "Makadirio ya tarehe za hedhi",
+        "instruction": "Gusa kila siku ya kutokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Ingiza tarehe za kutokwa damu ya hedhi",
+        "emptyBody": "Siku za kutokwa damu zilizorekodiwa ndizo data ya kuingiza. Vipindi vya hedhi vya awali husaidia kukadiria urefu wa mzunguko kwa kutumia muda kati ya tarehe za kuanza."
+      },
+      "context": "Tarehe zinazokadiriwa si kamili. Mfumo huu wa kalenda haupimi kutolewa kwa yai, hautambui hali za kiafya wala kuchukua nafasi ya njia za kuzuia mimba.",
+      "howTo": {
+        "title": "Jinsi makadirio ya mzunguko wa hedhi yanavyofanya kazi",
+        "steps": [
+          { "title": "Kurekodi tarehe za hedhi", "body": "Kila siku ya kutokwa damu iliyorekodiwa huongeza historia ya hedhi. Muda kati ya tarehe za kuanza kwa hedhi hutumika kukadiria urefu wa mzunguko." },
+          { "title": "Kuchunguza tarehe zilizokokotolewa", "body": "Muhtasari unaonyesha awamu inayokadiriwa kwa tarehe ya sasa. Miezi ya kalenda na maelezo ya tarehe huonyesha kutokwa damu kulikorekodiwa na awamu za mzunguko zinazotabiriwa." },
+          { "title": "Kuhifadhi au kusasisha hesabu", "body": "Kiungo cha faragha huhifadhi tarehe zilizoingizwa. Rekodi mpya za kutokwa damu husasisha makadirio; kuhamisha matokeo kwenye kalenda huwezesha vikumbusho vya matukio yanayotabiriwa." }
+        ]
+      },
+      "faq": {
+        "title": "Kikokotoo cha mzunguko wa hedhi: njia ya hesabu na mipaka",
+        "body": "Data ya kuingiza, njia ya kukokotoa, tarehe zinazokadiriwa na faragha.",
+        "items": [
+          { "question": "Kikokotoo hiki cha bure cha mzunguko wa hedhi mtandaoni kinafanyaje kazi?", "answer": "Kikokotoo hupata urefu wa mzunguko kutokana na muda kati ya tarehe za kuanza kwa hedhi zilizorekodiwa, huku vipindi vya karibuni vinavyofaa kwa hesabu vikipewa uzito mkubwa. Bila kipindi kinachofaa kwa hesabu, hutumia kiwango cha awali cha siku 28. Muda wa kutokwa damu huwekwa kuwa siku tano hadi vipindi vya hedhi vilivyokamilika vya kutosha virekodiwe." },
+          { "question": "Tarehe za hedhi zilizokokotolewa zina usahihi gani?", "answer": "Matokeo ni makadirio, si tarehe kamili. Mabadiliko ya kawaida ya mzunguko, msongo wa mawazo na njia za homoni za kuzuia mimba vinaweza kubadili mwenendo wa kutokwa damu. Urefu wa mzunguko unaobadilika na makadirio ya mbali zaidi katika siku zijazo hupunguza uhakika.", "sourceLabel": "Mabadiliko ya mzunguko wa hedhi (NHS)" },
+          { "question": "Ni tarehe zipi zinazohesabiwa kama data ya kuingiza?", "answer": "Unaweza kuingiza tarehe za hedhi zilizopita au zijazo. Tarehe zilizopita hutumika kukokotoa mzunguko; zijazo husaidia kupanga na hubaki kuwa makadirio." },
+          { "question": "Makadirio haya ya hedhi yanaweza kuthibitisha kutolewa kwa yai au kuzuia mimba?", "answer": "Hapana. Makadirio ya kalenda hayapimi kutolewa kwa yai, hayatambui siku salama wala kubaini kama kuna ujauzito. Zana hii ya mtandaoni si njia ya kuzuia mimba, kipimo cha ujauzito au kifaa cha uchunguzi wa kitabibu." },
+          { "question": "Kikokotoo ni cha bure, na rekodi huhifadhiwa wapi?", "answer": "Kikokotoo cha mzunguko wa hedhi ni cha bure na hakihitaji akaunti. Tarehe zilizorekodiwa husimbwa kwenye kiungo cha faragha, bila kuhifadhi data kwenye akaunti au hifadhi ya kivinjari. Yeyote mwenye kiungo kamili anaweza kusoma rekodi." }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Lugha ya kikokotoo" },
+        "header": { "share": "Shiriki kiungo cha hesabu" },
+        "calendar": {
+          "logged": "Hedhi iliyorekodiwa",
+          "loggedMeaning": "Siku za kutokwa damu ya hedhi zilizorekodiwa",
+          "periodLegend": "Hedhi",
+          "predictedPeriod": "Hedhi inayokadiriwa",
+          "bleedingLogged": "Siku za kutokwa damu zilizorekodiwa",
+          "cycleLength": "Urefu wa mzunguko",
+          "bleedLength": "Muda wa hedhi",
+          "addHistory": "Rekodi kamili za angalau hedhi mbili huwezesha makadirio kutokana na vipindi vya mizunguko vilivyorekodiwa.",
+          "notEnoughData": "Data ya hedhi haitoshi"
+        },
+        "reminder": {
+          "action": "Hamisha kwenye kalenda",
+          "chooserTitle": "Hamisha tarehe zinazokadiriwa",
+          "optionsLabel": "Aina ya tukio",
+          "linkLabel": "Fungua hesabu",
+          "neutral": {
+            "title": "Hedhi inayokadiriwa",
+            "description": "Tarehe zinazokadiriwa za kutokwa damu ya hedhi. Rekodi za ziada zinaweza kubadili utabiri."
+          }
+        },
+        "privacy": {
+          "title": "Hakuna data inayohifadhiwa.",
+          "body": "periods.day haina akaunti, vidakuzi, uchanganuzi au data ya mzunguko iliyohifadhiwa. Rekodi zako zipo tu kwenye kiungo unachoweza kushiriki. Hakuna mtu mwingine anayeweza kuhariri rekodi zako.",
+          "warning": "Yeyote mwenye kiungo kamili anaweza kusoma rekodi. Data husimbwa kwa uwakilishaji, si kwa usimbaji fiche. Rekodi za hedhi zinapaswa kuingizwa au kushirikiwa tu kwa ridhaa ya mtu ambaye rekodi hizo zinamhusu."
+        },
+        "maker": {
+          "title": "Kuhusu kikokotoo hiki cha bure mtandaoni",
+          "body": "periods.day hukadiria muda wa mzunguko wa hedhi kutokana na tarehe za kutokwa damu zilizorekodiwa. Mfumo hukokotoa urefu wa mzunguko, hedhi inayotabiriwa na makadirio ya awamu za mzunguko; haupimi homoni wala kutoa utambuzi wa kitabibu."
+        },
+        "navigation": {
+          "title": "Zana nyingine za mzunguko",
+          "labels": {
+            "tracker": "Kalenda ya mzunguko ya faragha",
+            "pregnancy-risk": "Hatari ya mimba baada ya ngono bila kinga",
+            "partner-pregnancy": "Muda wa kushika mimba kwa wenzi",
+            "safer-sex": "Kujitoa na siku za rutuba",
+            "holiday": "Hedhi na safari",
+            "partner-cycle": "Awamu za mzunguko na kumsaidia mwenzi",
+            "period-calculator": "Kikokotoo cha mzunguko wa hedhi mtandaoni",
+            "body-planner": "Mpangaji wa mwili wangu"
+          }
+        }
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Mpangaji wa mwili wangu",
+      "meta": {
+        "title": "Mpangaji wa mwili wangu | periods.day",
+        "description": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
+      },
+      "hero": {
+        "title": "Panga siku zako kulingana na mwili wako.",
+        "body": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
+      },
+      "calendar": {
+        "title": "Mpangaji wa mwili wangu",
+        "instruction": "Gusa kila siku uliyotokwa damu ili kuiongeza au kuiondoa"
+      },
+      "tracker": {
+        "emptyTitle": "Gusa tarehe kwenye kalenda ili kuanza",
+        "emptyBody": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Mpangaji wa mwili wangu",
+        "steps": [
+          {
+            "title": "Siku za hedhi",
+            "body": "Gusa kila siku uliyotokwa damu. Ongeza hedhi za awali ili kupata makadirio yanayokufaa zaidi."
+          },
+          {
+            "title": "Urefu wa mzunguko unaokadiriwa",
+            "body": "Bofya muda mara mbili au gusa penseli kuuhariri."
+          },
+          {
+            "title": "Nikumbushe",
+            "body": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Maswali yanayoulizwa mara kwa mara",
+        "body": "Kile periods.day inakadiria, data yako ilipo na kile matokeo yanaweza — na hayawezi — kukuambia.",
+        "items": [
+          {
+            "question": "periods.day inakadiriaje mzunguko wangu?",
+            "answer": "periods.day hutumia siku za hedhi unazoingiza kukadiria mahali unapoweza kuwa katika mzunguko wako. Kadiri unavyoongeza hedhi za awali, ndivyo makadirio yanavyolingana zaidi na mpangilio wako. Bado ni makadirio tu."
+          },
+          {
+            "question": "Data ya mzunguko wangu huhifadhiwaje?",
+            "answer": "Tarehe zako za hedhi, lengo na mipangilio ya muda huwekwa kwa msimbo kwenye kiungo na kusomwa na kivinjari chako. periods.day haihifadhi data hiyo. Kila kiungo ni nakala huru ya data ya wakati huo: wanaoipokea wanaweza kubadilisha nakala yao, lakini si rekodi zako. Mabadiliko hayasawazishwi. Ukiongeza au kubadilisha data, unahitaji kushiriki kiungo kipya ili kutuma toleo lililosasishwa."
+          },
+          {
+            "question": "Naweza kutumia periods.day kuzuia mimba?",
+            "answer": "Hapana. Utabiri wa kalenda hauwezi kutambua siku salama na haupaswi kuchukua nafasi ya njia za kuzuia mimba. Mzunguko unaweza kubadilika, na mimba inaweza kutungwa nje ya kipindi kilichokadiriwa cha uwezekano mkubwa."
+          },
+          {
+            "question": "Kipindi cha kushika mimba kinamaanisha nini?",
+            "answer": "Ni makadirio ya siku ambazo ujauzito una uwezekano mkubwa zaidi. ACOG inaeleza kuwa kipindi hiki ni takriban siku tano kabla ya yai kutolewa hadi siku moja baada ya hapo. Siku ya kutolewa kwa yai yenyewe inaweza kubadilika kutoka mzunguko mmoja hadi mwingine."
+          },
+          {
+            "question": "Vipi ikiwa mizunguko yangu si ya kawaida?",
+            "answer": "Makadirio huwa na uhakika mdogo urefu wa mzunguko unapobadilika. Rekodi kila siku ya hedhi kadhaa ili kupata makadirio yanayokufaa zaidi, na zungumza na mtaalamu wa afya ikiwa una wasiwasi kuhusu mzunguko wako."
+          },
+          {
+            "question": "Nini hutokea ninaposhiriki kiungo changu?",
+            "answer": "Kiungo kamili kina tarehe na lengo ulizoingiza. Unayemshirikisha ataona makadirio yale yale na anaweza kuyabadilisha kwenye kivinjari chake. Kiungo ni cha faragha: data imewekewa msimbo, lakini haijalindwa kwa usimbaji fiche."
+          }
+        ]
+      }
+    }
+  }
+}

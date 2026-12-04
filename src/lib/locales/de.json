@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Privater Perioden- und Zykluskalender | periods.day",
+    "description": "Trage deine Periodentage ein, schätze Zyklusphasen und fruchtbare Tage und teile einen privaten Link. Ohne Konto, Cookies, Tracking oder gespeicherte Daten."
+  },
+  "banner": {
+    "prompt": "Wähle deine Sprache.",
+    "continue": "Weiter",
+    "dismiss": "Sprachvorschlag schließen",
+    "select": "Sprache auswählen"
+  },
+  "header": {
+    "descriptor": "Dein Zyklus und deine Periode. 100 % privat.",
+    "language": "Sprache",
+    "share": "Teile einen Link mit deinen eingetragenen Periodentagen, deinem Ziel und deinen Dauereinstellungen.",
+    "shareMessage": "Hier ist mein aktueller Zyklus",
+    "shareWebsite": "Teile einen Link zu dieser Seite.",
+    "mobileShare": "Teilen",
+    "copied": "Link kopiert",
+    "shareWarning": "Wer den vollständigen Link hat, kann deine Einträge sehen. Teile ihn deshalb nur mit vertrauten Menschen."
+  },
+  "hero": {
+    "title": "Behalte deinen Menstruationszyklus im Blick. Ganz privat.",
+    "body": "Teile deinen Zyklus mit den Menschen, die du auswählst – nicht mit Werbetreibenden.",
+    "noAccount": "Kein Konto",
+    "noStorage": "Keine Daten gespeichert",
+    "oneLink": "Ein Link zum Teilen"
+  },
+  "goal": {
+    "label": "Dein Ziel",
+    "conceive": "Kinderwunsch",
+    "avoid": "Kein Kinderwunsch",
+    "neutral": "Nur beobachten",
+    "conceiveMode": {
+      "highest": "Schwangerschaftschance: hoch",
+      "possible": "Schwangerschaftschance: mittel",
+      "lower": "Schwangerschaftschance: niedrig",
+      "body": "Die markierten Tage zeigen deine voraussichtlich fruchtbare Phase.",
+      "fertileWindow": "Fruchtbarste Tage",
+      "fertileLegend": "Fruchtbare Phase"
+    },
+    "avoidMode": {
+      "highest": "Schwangerschaftsrisiko: hoch",
+      "possible": "Schwangerschaftsrisiko: mittel",
+      "lower": "Schwangerschaftsrisiko: niedrig",
+      "body": "Diese Schätzung zeigt keine „sicheren“ Tage und ersetzt keine Verhütung.",
+      "fertileWindow": "Höheres Schwangerschaftsrisiko",
+      "fertileLegend": "Phase mit Schwangerschaftsrisiko"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Tippe auf ein Kalenderdatum, um zu starten",
+    "emptyBody": "Tippe auf alle Tage deiner letzten Periode. Wenn du eine frühere Periode hinzufügst, wird die Schätzung persönlicher.",
+    "dayOf": "Tag {day} von ~{length}",
+    "projected": "Basierend auf deiner letzten Periode",
+    "highest": "Schwangerschaftschance: hoch",
+    "possible": "Schwangerschaftschance: mittel",
+    "lower": "Schwangerschaftschance: niedrig",
+    "highestBody": "Dein Eisprung ist wahrscheinlich nicht mehr weit.",
+    "possibleBody": "Spermien können mehrere Tage vor dem Eisprung überleben.",
+    "lowerBody": "Niedrig heißt nicht null: Dein Zyklus kann sich verschieben.",
+    "phaseLabel": "Phase: {phase}",
+    "currentPhase": "Aktuelle Phase: {phase}",
+    "endOfBleeding": "Ende der Periode: {date}",
+    "nextBleeding": "Nächste Periode: {date}",
+    "nextPeriod": "Nächste Periode",
+    "fertileWindow": "Fruchtbare Phase"
+  },
+  "reminder": {
+    "action": "Erinnere mich",
+    "chooserTitle": "In deinen Kalender eintragen",
+    "dismiss": "Kalenderoptionen schließen",
+    "downloadFile": "Kalenderdatei herunterladen",
+    "googleCalendar": "Google Kalender",
+    "linkLabel": "Deine private Zyklusübersicht öffnen",
+    "options": {
+      "neutral": "Periode",
+      "conceive": "Nächste Phase hoher Fruchtbarkeit",
+      "avoid": "Nächste Phase niedriger Fruchtbarkeit"
+    },
+    "optionsLabel": "Erinnere mich an",
+    "conceive": {
+      "title": "Fruchtbarste Tage",
+      "description": "Das sind voraussichtlich deine fruchtbarsten Tage. Die Termine können sich ändern, wenn du weitere Zyklen einträgst."
+    },
+    "avoid": {
+      "title": "Phase niedriger Fruchtbarkeit",
+      "description": "An diesen Tagen ist deine Fruchtbarkeit voraussichtlich niedriger. Niedrig heißt nicht null, und diese Schätzung ersetzt keine Verhütung."
+    },
+    "neutral": {
+      "title": "Periode",
+      "description": "Das sind deine voraussichtlichen Periodentage. Die Termine können sich ändern, wenn du weitere Zyklen einträgst."
+    }
+  },
+  "calendar": {
+    "title": "Periodentage",
+    "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen",
+    "logged": "Eingetragene Periode",
+    "loggedMeaning": "Von dir eingetragene Blutungstage",
+    "periodLegend": "Periode",
+    "predictedPeriod": "Voraussichtliche Perioden",
+    "fertile": "Fruchtbare Phase",
+    "ovulation": "Eisprung",
+    "menstruationWindow": "Periode",
+    "lowFertilityWindow": "Phase niedriger Fruchtbarkeit",
+    "highFertilityWindow": "Phase hoher Fruchtbarkeit",
+    "highestFertilityWindow": "Fruchtbarste Tage",
+    "bleedingLogged": "Periodentage erfasst",
+    "recentCycleEstimate": "Aktuelle Zyklusschätzung",
+    "cycleLength": "Zykluslänge",
+    "logs": "Eingetragene Blutungstage: {count}",
+    "today": "Heute",
+    "baseline": "28-Tage-Standardwert",
+    "average": "Aktuelle Schätzung: {days} Tage",
+    "addHistory": "Trage alle Tage von mindestens zwei Perioden ein, um die Schätzungen zu personalisieren.",
+    "bleedLength": "Periodendauer",
+    "days": "{count} Tage",
+    "estimatedFromData": "Berücksichtigte Perioden: {count}",
+    "notEnoughData": "Trage Periodentage ein, um eine Schätzung zu erhalten",
+    "clear": "Löschen",
+    "previousMonth": "Vorheriger Monat",
+    "nextMonth": "Nächster Monat",
+    "dayForms": {
+      "one": "{count} Tag",
+      "other": "{count} Tage"
+    },
+    "monthLabel": "Monat",
+    "yearLabel": "Jahr",
+    "history": {
+      "title": "Zyklusverlauf",
+      "measured": "Erfasstes Intervall",
+      "estimated": "Geschätzter Zyklus",
+      "phaseEstimates": "Die Phasendauern sind Schätzungen.",
+      "gap": "Dieses Intervall kann nicht erfasste Zyklen enthalten."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstruation",
+      "description": "Deine Periode beginnt, und du hast vielleicht weniger Energie."
+    },
+    "follicular": {
+      "label": "Follikelphase",
+      "description": "Der Östrogenspiegel steigt, und deine Energie nimmt oft wieder zu."
+    },
+    "ovulatory": {
+      "label": "Ovulation",
+      "description": "Eisprung und höchste Fruchtbarkeit sind jetzt am wahrscheinlichsten."
+    },
+    "luteal": {
+      "label": "Lutealphase",
+      "description": "Der Progesteronspiegel steigt, und PMS-Symptome können auftreten."
+    }
+  },
+  "howTo": {
+    "title": "So nutzt du periods.day",
+    "steps": [
+      {
+        "title": "Periodentage eintragen",
+        "body": "Tippe auf jeden Blutungstag. Mit früheren Perioden wird die Schätzung persönlicher."
+      },
+      {
+        "title": "Zyklus verstehen und Link teilen",
+        "body": "Sieh dir deine geschätzte Phase, die fruchtbare Phase und die nächste Periode an. Teile den Link dann mit jemandem, dem du vertraust."
+      },
+      {
+        "title": "Link für spätere Updates speichern",
+        "body": "Speichere den Link als Lesezeichen oder an einem sicheren Ort, um später neue Tage einzutragen. periods.day speichert ihn nicht für dich."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Keine Daten gespeichert.",
+    "body": "periods.day verwendet keine Konten, Cookies oder Analysewerkzeuge und speichert keine Zyklusdaten. Deine Einträge befinden sich nur in einem Link, den du teilen kannst. Niemand sonst kann deine Einträge bearbeiten."
+  },
+  "maker": {
+    "title": "Für wen ist das?",
+    "body": "periods.day ist für alle, die einen Menstruationszyklus verstehen möchten – den eigenen oder den eines Menschen, der ihnen wichtig ist. Die Seite gibt es, weil Zyklustracking weder ein Konto noch die Weitergabe von Gesundheitsdaten an Werbetreibende erfordern sollte. Teile diese Website gerne, wenn du sie hilfreich findest!"
+  },
+  "faq": {
+    "title": "Häufig gestellte Fragen",
+    "body": "Hier erfährst du, wie periods.day deinen Zyklus schätzt, wo deine Daten bleiben und was die Ergebnisse bedeuten – und was nicht.",
+    "items": [
+      {
+        "question": "Wie schätzt periods.day meinen Zyklus ein?",
+        "answer": "periods.day schätzt anhand der Periodentage, die du einträgst, wo du gerade in deinem Zyklus sein könntest. Je mehr vergangene Perioden du ergänzt, desto besser passt die Schätzung zu deinem Rhythmus. Es bleibt trotzdem eine Schätzung.\n\nUnsere Schätzungen basieren auf",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Wie werden meine Zyklusdaten gespeichert?",
+        "answer": "Deine Periodendaten, dein Ziel und deine Dauereinstellungen werden im Link codiert und in deinem Browser gelesen. periods.day speichert sie nicht. Jeder Link ist eine unabhängige Momentaufnahme: Andere können ihre eigene Kopie ändern, aber nicht deine Einträge. Änderungen werden nicht synchronisiert. Wenn du Daten hinzufügst oder änderst, musst du einen neuen Link teilen, um die aktualisierte Version weiterzugeben."
+      },
+      {
+        "question": "Kann ich periods.day zur Verhütung verwenden?",
+        "answer": "Bitte nicht. Kalenderprognosen können keine sicheren Tage bestimmen und ersetzen keine Verhütung. Dein Zyklus kann sich verschieben, und eine Schwangerschaft ist auch außerhalb der vorhergesagten fruchtbaren Phase möglich."
+      },
+      {
+        "question": "Was bedeutet das fruchtbare Fenster?",
+        "answer": "Damit sind die Tage gemeint, an denen eine Schwangerschaft wahrscheinlicher ist. Laut ACOG reicht die fruchtbare Zeit ungefähr von fünf Tagen vor dem Eisprung bis zum Tag danach. Der Eisprung selbst kann sich von Zyklus zu Zyklus verschieben."
+      },
+      {
+        "question": "Was ist, wenn mein Zyklus unregelmäßig ist?",
+        "answer": "Wenn dein Zyklus unterschiedlich lang ist, sind Vorhersagen weniger zuverlässig. Trage die Periodentage mehrerer Zyklen ein, damit die Schätzung besser zu deinem Rhythmus passt. Wenn du dir Sorgen machst, sprich mit medizinischem Fachpersonal."
+      },
+      {
+        "question": "Was passiert, wenn ich den Link teile?",
+        "answer": "Der vollständige Link enthält deine eingetragenen Daten und dein Ziel. Wer ihn erhält, sieht dieselbe Schätzung und kann sie im eigenen Browser ändern. Behandle den Link wie eine private Information: Die Daten sind codiert, aber nicht verschlüsselt."
+      }
+    ]
+  },
+  "medical": {
+    "link": "ACOG-Hinweise zur Fruchtbarkeit lesen"
+  },
+  "planner": {
+    "ovulationDay": "Eisprungtag",
+    "cycleDay": "Tag {day}",
+    "edit": "Bearbeiten",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "automatic": "Berechneten Wert verwenden",
+    "editHint": "Dauer doppelt anklicken oder auf den Stift tippen.",
+    "fertility": "Fruchtbarkeitsscore: {percent}",
+    "previousWindow": "Vorheriger Zyklus",
+    "nextWindow": "Nächster Zyklus",
+    "thisWindow": "Aktueller / nächster Zyklus",
+    "laterWindow": "{count} Zyklen später",
+    "fertilityExplanation": "Diese Schätzungen nutzen Schwangerschaftsdaten von 221 Frauen, die aktiv ein Kind bekommen wollten und nicht mehr verhüteten. Sie notierten täglich, ob sie Geschlechtsverkehr hatten. Li, Wilcox und Dunson (2015, Tabelle 3) schätzten mit einem statistischen Modell die Wahrscheinlichkeit einer klinischen Schwangerschaft nach einem einzelnen Geschlechtsverkehr an einem bestimmten Zyklustag. Das bedeutet nicht, dass die Frauen jeden Tag einmal Sex hatten.\n\nDie Studie erfasste nicht, ob die Ejakulation in der Vagina stattfand. Diese Zahlen schätzen daher nicht das Risiko beim Herausziehen vor dem Samenerguss.\n\nUnser Kalender verschiebt die Studienkurve zum berechneten Eisprungtag oder zum von dir eingestellten Zyklustag. Das ist eine Näherung, keine validierte persönliche Vorhersage. Für Tage vor Beginn der Tabelle gilt deren erster Wert. Die Prozentwerte sind Schätzungen für eine Bevölkerungsgruppe, keine persönlichen Wahrscheinlichkeiten oder Verhütungsmethode.",
+    "fertilityQuestion": "Wie werden die Fruchtbarkeitsprozente berechnet?",
+    "fertilityTooltip": "Ein höherer Wert bedeutet eine höhere geschätzte Fruchtbarkeit an diesem Tag. Grundlage sind Schwangerschaftsdaten von Frauen mit Kinderwunsch ohne Verhütung. Details stehen in den FAQ."
+  }
+}

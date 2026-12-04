@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "私密经期与月经周期记录 | periods.day",
+    "description": "记录经期日期，了解预计的周期阶段、易孕期和下次月经时间。用私密链接分享给你信任的人，无需账号，不使用 Cookie、分析工具或浏览器存储。"
+  },
+  "banner": {
+    "prompt": "选择你的语言。",
+    "continue": "继续",
+    "dismiss": "关闭语言建议",
+    "select": "选择语言"
+  },
+  "header": {
+    "descriptor": "私密月经周期记录",
+    "language": "语言",
+    "share": "分享包含已记录经期日期、目标和时长设置的链接。",
+    "shareMessage": "这是我目前的月经周期",
+    "shareWebsite": "分享此页面的链接。",
+    "mobileShare": "分享",
+    "copied": "链接已复制",
+    "shareWarning": "任何拥有完整链接的人都能看到记录。请只分享给你信任的人。"
+  },
+  "hero": {
+    "title": "记录月经周期。保护你的隐私。",
+    "body": "记录并分享你的周期，只给你选择的人，而不是广告商。",
+    "noAccount": "无需账号",
+    "noStorage": "不存储数据",
+    "oneLink": "链接即可分享"
+  },
+  "goal": {
+    "label": "你的目标",
+    "conceive": "我想要孩子",
+    "avoid": "我不想要孩子",
+    "neutral": "无",
+    "conceiveMode": {
+      "highest": "受孕几率：高",
+      "possible": "受孕几率：中等",
+      "lower": "受孕几率：低",
+      "body": "高亮日期是预计较易受孕的时间。",
+      "fertileWindow": "适合尝试的时间",
+      "fertileLegend": "受孕窗口"
+    },
+    "avoidMode": {
+      "highest": "怀孕几率：高",
+      "possible": "怀孕几率：中等",
+      "lower": "怀孕几率：低",
+      "body": "此预测无法确定安全日，也不能替代避孕措施。",
+      "fertileWindow": "怀孕可能性较高",
+      "fertileLegend": "怀孕风险较高的时间"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "点击日历上的日期开始记录",
+    "emptyBody": "标记最近一次月经的每一天。再添加更早的经期，让预测更贴合你的周期。",
+    "dayOf": "第 {day} 天，周期约 {length} 天",
+    "projected": "根据最近一次月经估算",
+    "highest": "受孕几率：高",
+    "possible": "受孕几率：中等",
+    "lower": "受孕几率：低",
+    "highestBody": "排卵可能即将发生。",
+    "possibleBody": "精子可以在排卵前存活数天。",
+    "lowerBody": "几率低不代表为零；周期可能发生变化。",
+    "phaseLabel": "{phase}",
+    "currentPhase": "当前阶段：{phase}",
+    "endOfBleeding": "经期结束：{date}",
+    "nextBleeding": "下次月经：{date}",
+    "nextPeriod": "下次月经",
+    "fertileWindow": "易孕期"
+  },
+  "reminder": {
+    "action": "提醒我",
+    "chooserTitle": "添加到日历",
+    "dismiss": "关闭日历选项",
+    "downloadFile": "下载日历文件",
+    "googleCalendar": "Google 日历",
+    "linkLabel": "打开你的私密周期记录",
+    "options": {
+      "neutral": "经期",
+      "conceive": "下一个高受孕几率时段",
+      "avoid": "下一个低受孕几率时段"
+    },
+    "optionsLabel": "提醒内容",
+    "conceive": {
+      "title": "受孕几率最高的时段",
+      "description": "预计受孕几率最高的日期。随着你添加周期记录，这些日期可能发生变化。"
+    },
+    "avoid": {
+      "title": "受孕几率较低的时段",
+      "description": "预计受孕几率较低的日期。几率低不代表为零，此预测不能替代避孕措施。"
+    },
+    "neutral": {
+      "title": "经期",
+      "description": "预计的经期日期。随着你添加周期记录，这些日期可能发生变化。"
+    }
+  },
+  "calendar": {
+    "title": "经期日期",
+    "instruction": "点击每个出血日以添加或移除",
+    "logged": "已记录的经期",
+    "loggedMeaning": "你输入的出血日期",
+    "periodLegend": "经期",
+    "predictedPeriod": "预计经期",
+    "fertile": "易孕期",
+    "ovulation": "排卵",
+    "menstruationWindow": "经期",
+    "lowFertilityWindow": "受孕几率较低的时段",
+    "highFertilityWindow": "受孕几率较高的时段",
+    "highestFertilityWindow": "受孕几率最高的时段",
+    "bleedingLogged": "已记录的经期天数",
+    "recentCycleEstimate": "近期周期估计",
+    "cycleLength": "周期长度",
+    "logs": "已记录的经期天数：{count}",
+    "today": "今天",
+    "previousMonth": "上个月",
+    "nextMonth": "下个月",
+    "baseline": "以 28 天为基准",
+    "average": "近期估计：{days} 天",
+    "addHistory": "记录至少两次经期的每一天，让预测更贴合你的周期。",
+    "bleedLength": "经期长度",
+    "days": "{count} 天",
+    "dayForms": {
+      "other": "{count} 天"
+    },
+    "estimatedFromData": "已参考的经期记录：{count}",
+    "notEnoughData": "添加经期日期以获取预测",
+    "clear": "清除",
+    "monthLabel": "月份",
+    "yearLabel": "年份",
+    "history": {
+      "title": "周期记录",
+      "measured": "已记录的间隔",
+      "estimated": "预计周期",
+      "phaseEstimates": "各阶段时长为估计值。",
+      "gap": "此间隔可能包含未记录的周期。"
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "月经期",
+      "description": "月经开始，你可能会感到精力较低。"
+    },
+    "follicular": {
+      "label": "卵泡期",
+      "description": "雌激素水平上升，你的精力可能逐渐恢复。"
+    },
+    "ovulatory": {
+      "label": "排卵期",
+      "description": "此时最有可能发生排卵，受孕几率也最高。"
+    },
+    "luteal": {
+      "label": "黄体期",
+      "description": "孕激素水平上升，可能出现经前期综合征症状。"
+    }
+  },
+  "howTo": {
+    "title": "如何使用 periods.day",
+    "steps": [
+      {
+        "title": "输入经期日期",
+        "body": "点击每一个出血日。添加更早的经期记录，让预测更贴合你的周期。"
+      },
+      {
+        "title": "了解周期并分享链接",
+        "body": "查看预计的周期阶段、易孕期和下次月经时间，再将链接分享给你信任的人。"
+      },
+      {
+        "title": "保存链接，方便以后更新",
+        "body": "将链接加入书签或妥善保存，以便回来添加新日期。periods.day 不会替你保存链接。"
+      }
+    ]
+  },
+  "privacy": {
+    "title": "不存储数据。",
+    "body": "periods.day 没有账户、Cookie、分析工具，也不保存周期数据。你的记录仅存在于可分享的链接中。其他人无法修改你的记录。"
+  },
+  "maker": {
+    "title": "这个网站适合谁？",
+    "body": "periods.day 适合所有想了解月经周期的人——无论是自己的，还是身边重要之人的。这个网站之所以存在，是因为记录周期不应该需要注册账号，也不应该把健康数据交给广告商。如果你觉得这个网站有用，欢迎分享给其他人！"
+  },
+  "faq": {
+    "title": "常见问题",
+    "body": "了解 periods.day 如何预测、数据存放在哪里，以及预测能告诉你什么、不能告诉你什么。",
+    "items": [
+      {
+        "question": "periods.day 如何预测我的周期？",
+        "answer": "periods.day 根据你输入的经期日期，估计你可能处于周期的哪个阶段。添加越多过去的经期记录，预测就越贴合你的规律。但它始终只是估计。\n\n我们的估算依据是这篇研究：",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "我的周期数据是如何存储的？",
+        "answer": "你的经期日期、目标和时长设置会编码在链接中，由浏览器读取。periods.day 不会保存这些数据。每个链接都是独立的数据快照：收到链接的人可以修改自己的副本，但不能修改你的记录。更改不会同步。如果你添加或修改了数据，需要分享新链接才能传递更新后的版本。"
+      },
+      {
+        "question": "可以把 periods.day 当作避孕方法吗？",
+        "answer": "不可以。日历预测无法确定安全日，也不能替代避孕措施。周期时间可能变化，在预计的易孕期之外也可能怀孕。"
+      },
+      {
+        "question": "易孕期是什么意思？",
+        "answer": "它指预计更容易怀孕的日子。美国妇产科医师学会（ACOG）将易孕期描述为排卵前约五天至排卵后一天。每个周期的排卵时间也可能不同。"
+      },
+      {
+        "question": "如果我的周期不规律怎么办？",
+        "answer": "当周期长度变化时，预测的可靠性会降低。记录多次经期的每一天，让预测更贴合你的规律。如果你对周期感到担忧，请咨询医疗专业人士。"
+      },
+      {
+        "question": "分享链接后会发生什么？",
+        "answer": "完整网址包含你输入的日期和目标。收到链接的人会看到相同的预测，也可以在自己的浏览器中修改。请将链接视为私密信息：数据只是经过编码，并未加密。"
+      }
+    ]
+  },
+  "medical": {
+    "link": "阅读 ACOG 生育力指南"
+  },
+  "planner": {
+    "ovulationDay": "排卵日",
+    "cycleDay": "第{day}天",
+    "edit": "编辑",
+    "save": "保存",
+    "cancel": "取消",
+    "automatic": "使用计算值",
+    "editHint": "双击时长或点击铅笔进行修改。",
+    "fertility": "生育能力评分：{percent}",
+    "previousWindow": "上个周期",
+    "nextWindow": "下个周期",
+    "thisWindow": "当前或即将到来的周期",
+    "laterWindow": "{count} 个周期后",
+    "fertilityExplanation": "这些估算使用了221名积极备孕、已停止使用避孕措施的女性的妊娠数据。她们每天记录是否发生过性行为。Li、Wilcox和Dunson（2015年，表3）通过统计模型，估算在月经周期某一天发生一次性交后出现临床妊娠的概率。这并不意味着参与者每天都发生一次性交。\n\n研究没有记录是否在阴道内射精，因此这些数字不能用于估算体外射精的怀孕风险。\n\n日历将研究曲线平移至计算出的排卵日或你设置的周期日。这只是近似调整，不是经过验证的个人预测。早于表格起始日期的天数沿用表中的第一个数值。这些百分比是群体估算，不是你的个人怀孕概率，也不是避孕方法。",
+    "fertilityQuestion": "生育概率百分比是如何计算的？",
+    "fertilityTooltip": "分数越高，表示当天的预计生育力越高。它基于未使用避孕措施、正在备孕的女性的妊娠数据。详情见常见问题。"
+  }
+}

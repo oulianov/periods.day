@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Prywatny kalendarz miesiączki i cyklu | periods.day",
+    "description": "Zapisuj dni miesiączki, sprawdzaj przewidywane fazy cyklu i dni płodne. Udostępniaj prywatny link zaufanym osobom. Bez konta, śledzenia i zapisywania danych."
+  },
+  "banner": {
+    "prompt": "Wybierz język.",
+    "continue": "Kontynuuj",
+    "dismiss": "Zamknij sugestię języka",
+    "select": "Wybierz język"
+  },
+  "header": {
+    "descriptor": "Prywatny kalendarz cyklu",
+    "language": "Język",
+    "share": "Udostępnij link zawierający zapisane dni miesiączki, cel i ustawienia długości.",
+    "shareMessage": "Oto mój aktualny cykl",
+    "shareWebsite": "Udostępnij link do tej strony.",
+    "mobileShare": "Udostępnij",
+    "copied": "Link skopiowany",
+    "shareWarning": "Każdy, kto ma pełny link, może zobaczyć wpisy. Udostępniaj go tylko zaufanym osobom."
+  },
+  "hero": {
+    "title": "Śledź swój cykl miesiączkowy. Prywatnie.",
+    "body": "Śledź swój cykl i dziel się nim z wybranymi osobami. Nie z reklamodawcami.",
+    "noAccount": "Bez konta",
+    "noStorage": "Bez zapisywania danych",
+    "oneLink": "Link do udostępnienia"
+  },
+  "goal": {
+    "label": "Twój cel",
+    "conceive": "Chcę mieć dzieci",
+    "avoid": "Nie chcę mieć dzieci",
+    "neutral": "Brak",
+    "conceiveMode": {
+      "highest": "Szansa na poczęcie: wysoka",
+      "possible": "Szansa na poczęcie: średnia",
+      "lower": "Szansa na poczęcie: niska",
+      "body": "Wyróżnione dni to przewidywany okres sprzyjający poczęciu.",
+      "fertileWindow": "Najlepszy czas na starania",
+      "fertileLegend": "Okres sprzyjający poczęciu"
+    },
+    "avoidMode": {
+      "highest": "Szansa na ciążę: wysoka",
+      "possible": "Szansa na ciążę: średnia",
+      "lower": "Szansa na ciążę: niska",
+      "body": "Ta prognoza nie wskazuje bezpiecznych dni i nie zastępuje antykoncepcji.",
+      "fertileWindow": "Większe prawdopodobieństwo ciąży",
+      "fertileLegend": "Okres zwiększonego ryzyka ciąży"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Dotknij daty w kalendarzu, aby zacząć",
+    "emptyBody": "Zaznacz każdy dzień ostatniej miesiączki. Dodaj wcześniejszą miesiączkę, aby dopasować prognozę do siebie.",
+    "dayOf": "Dzień {day} z ok. {length}",
+    "projected": "Na podstawie ostatniej miesiączki",
+    "highest": "Płodność: wysoka",
+    "possible": "Płodność: średnia",
+    "lower": "Płodność: niska",
+    "highestBody": "Owulacja prawdopodobnie się zbliża.",
+    "possibleBody": "Plemniki mogą przeżyć kilka dni przed owulacją.",
+    "lowerBody": "Niska szansa nie oznacza zerowej; cykl może się przesunąć.",
+    "phaseLabel": "Faza: {phase}",
+    "currentPhase": "Obecna faza: {phase}",
+    "endOfBleeding": "Koniec miesiączki: {date}",
+    "nextBleeding": "Następna miesiączka: {date}",
+    "nextPeriod": "Następna miesiączka",
+    "fertileWindow": "Dni płodne"
+  },
+  "reminder": {
+    "action": "Przypomnij mi",
+    "chooserTitle": "Dodaj do kalendarza",
+    "dismiss": "Zamknij opcje kalendarza",
+    "downloadFile": "Pobierz plik kalendarza",
+    "googleCalendar": "Kalendarz Google",
+    "linkLabel": "Otwórz prywatny kalendarz cyklu",
+    "options": {
+      "neutral": "Miesiączka",
+      "conceive": "Najbliższy okres wysokiej płodności",
+      "avoid": "Najbliższy okres niskiej płodności"
+    },
+    "optionsLabel": "Przypomnij mi o",
+    "conceive": {
+      "title": "Okres najwyższej płodności",
+      "description": "Przewidywane dni najwyższej płodności. Daty mogą się zmieniać po dodaniu historii cykli."
+    },
+    "avoid": {
+      "title": "Okres niskiej płodności",
+      "description": "Przewidywane dni niższej płodności. Niska nie oznacza zerowej, a prognoza nie zastępuje antykoncepcji."
+    },
+    "neutral": {
+      "title": "Miesiączka",
+      "description": "Przewidywane dni krwawienia. Daty mogą się zmieniać po dodaniu historii cykli."
+    }
+  },
+  "calendar": {
+    "title": "Dni miesiączki",
+    "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć",
+    "logged": "Zapisana miesiączka",
+    "loggedMeaning": "Wprowadzone dni krwawienia",
+    "periodLegend": "Miesiączka",
+    "predictedPeriod": "Przewidywane miesiączki",
+    "fertile": "Dni płodne",
+    "ovulation": "Owulacja",
+    "menstruationWindow": "Miesiączka",
+    "lowFertilityWindow": "Okres niskiej płodności",
+    "highFertilityWindow": "Okres wysokiej płodności",
+    "highestFertilityWindow": "Okres najwyższej płodności",
+    "bleedingLogged": "Zapisane dni miesiączki",
+    "recentCycleEstimate": "Najnowsza prognoza cyklu",
+    "cycleLength": "Długość cyklu",
+    "logs": "Zapisane dni miesiączki: {count}",
+    "today": "Dzisiaj",
+    "previousMonth": "Poprzedni miesiąc",
+    "nextMonth": "Następny miesiąc",
+    "baseline": "Wartość bazowa: 28 dni",
+    "average": "Najnowsza prognoza: {days} dni",
+    "addHistory": "Zapisz wszystkie dni co najmniej dwóch miesiączek, aby dopasować prognozy.",
+    "bleedLength": "Długość miesiączki",
+    "days": "{count} dni",
+    "dayForms": {
+      "one": "{count} dzień",
+      "few": "{count} dni",
+      "many": "{count} dni",
+      "other": "{count} dnia"
+    },
+    "estimatedFromData": "Uwzględnione miesiączki: {count}",
+    "notEnoughData": "Dodaj dni miesiączki, aby uzyskać prognozę",
+    "clear": "Wyczyść",
+    "monthLabel": "Miesiąc",
+    "yearLabel": "Rok",
+    "history": {
+      "title": "Historia cykli",
+      "measured": "Zapisany odstęp",
+      "estimated": "Szacowany cykl",
+      "phaseEstimates": "Długości faz są szacunkowe.",
+      "gap": "Ten odstęp może obejmować niezapisane cykle."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstruacyjna",
+      "description": "Zaczyna się miesiączka i możesz mieć mniej energii."
+    },
+    "follicular": {
+      "label": "Folikularna",
+      "description": "Poziom estrogenu rośnie i możesz stopniowo odzyskiwać energię."
+    },
+    "ovulatory": {
+      "label": "Owulacyjna",
+      "description": "Owulacja i najwyższa płodność są teraz najbardziej prawdopodobne."
+    },
+    "luteal": {
+      "label": "Lutealna",
+      "description": "Poziom progesteronu rośnie i mogą pojawić się objawy napięcia przedmiesiączkowego."
+    }
+  },
+  "howTo": {
+    "title": "Jak korzystać z periods.day",
+    "steps": [
+      {
+        "title": "Wprowadź dni miesiączki",
+        "body": "Dotknij każdego dnia krwawienia. Dodaj wcześniejsze miesiączki, aby lepiej dopasować prognozę."
+      },
+      {
+        "title": "Poznaj swój cykl i udostępnij link",
+        "body": "Sprawdź przewidywaną fazę, dni płodne i następną miesiączkę. Udostępnij link zaufanej osobie."
+      },
+      {
+        "title": "Zachowaj link na później",
+        "body": "Dodaj link do zakładek lub zachowaj go, aby wrócić i uzupełnić daty. periods.day nie zapisuje go za Ciebie."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Nie przechowujemy danych.",
+    "body": "periods.day nie korzysta z kont, plików cookie ani analityki i nie zapisuje danych cyklu. Twoje wpisy istnieją tylko w linku, który możesz udostępnić. Nikt inny nie może edytować Twoich wpisów."
+  },
+  "maker": {
+    "title": "Dla kogo jest ta strona?",
+    "body": "periods.day jest dla wszystkich, którzy chcą zrozumieć cykl menstruacyjny – własny albo bliskiej osoby. Strona istnieje, bo śledzenie cyklu nie powinno wymagać zakładania konta ani przekazywania danych o zdrowiu reklamodawcom. Jeśli ta strona jest dla Ciebie przydatna, śmiało udostępnij ją innym!"
+  },
+  "faq": {
+    "title": "Najczęstsze pytania",
+    "body": "Co szacuje periods.day, gdzie znajdują się Twoje dane i co można — a czego nie można — wywnioskować z wyników.",
+    "items": [
+      {
+        "question": "Jak periods.day szacuje mój cykl?",
+        "answer": "periods.day wykorzystuje wprowadzone dni miesiączki, aby oszacować, w którym momencie cyklu możesz się znajdować. Im więcej wcześniejszych miesiączek dodasz, tym lepiej prognoza dopasuje się do Twojego rytmu. Nadal jest to tylko prognoza.\n\nNasze szacunki opieramy na badaniu",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Jak przechowywane są dane mojego cyklu?",
+        "answer": "Daty miesiączki, cel i ustawienia długości są zakodowane w linku i odczytywane w przeglądarce. periods.day ich nie zapisuje. Każdy link jest niezależną kopią danych: odbiorcy mogą zmieniać własną kopię, ale nie Twoje wpisy. Zmiany nie są synchronizowane. Jeśli dodasz lub zmienisz dane, musisz udostępnić nowy link, aby przekazać zaktualizowaną wersję."
+      },
+      {
+        "question": "Czy mogę używać periods.day jako antykoncepcji?",
+        "answer": "Nie. Prognozy kalendarza nie wskazują bezpiecznych dni i nie zastępują antykoncepcji. Cykl może się przesuwać, a ciąża jest możliwa również poza przewidywanymi dniami płodnymi."
+      },
+      {
+        "question": "Co oznaczają dni płodne?",
+        "answer": "To przewidywane dni, w których zajście w ciążę jest bardziej prawdopodobne. Według ACOG okres płodny obejmuje mniej więcej pięć dni przed owulacją i dzień po niej. Sama owulacja może przypadać w innym terminie w każdym cyklu."
+      },
+      {
+        "question": "Co jeśli moje cykle są nieregularne?",
+        "answer": "Prognozy są mniej wiarygodne, gdy długość cyklu się zmienia. Zapisuj wszystkie dni kilku miesiączek, aby lepiej dopasować prognozy, i porozmawiaj z lekarzem, jeśli Twój cykl Cię niepokoi."
+      },
+      {
+        "question": "Co się dzieje, gdy udostępniam link?",
+        "answer": "Pełny link zawiera wprowadzone daty i cel. Odbiorca zobaczy tę samą prognozę i może zmienić ją we własnej przeglądarce. Traktuj link jako prywatny: dane są zakodowane, ale nie zaszyfrowane."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Przeczytaj zalecenia ACOG dotyczące płodności"
+  },
+  "planner": {
+    "ovulationDay": "Dzień owulacji",
+    "cycleDay": "Dzień {day}",
+    "edit": "Edytuj",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "automatic": "Użyj obliczonej wartości",
+    "editHint": "Kliknij dwukrotnie czas trwania lub dotknij ołówka.",
+    "fertility": "Wskaźnik płodności: {percent}",
+    "previousWindow": "Poprzedni cykl",
+    "nextWindow": "Następny cykl",
+    "thisWindow": "Bieżący / najbliższy cykl",
+    "laterWindow": "Za {count} cykli",
+    "fertilityExplanation": "Te szacunki wykorzystują dane o ciążach 221 kobiet, które aktywnie starały się o dziecko i odstawiły antykoncepcję. Codziennie zapisywały, czy odbyły stosunek. Li, Wilcox i Dunson (2015, tabela 3) użyli modelu statystycznego do oszacowania prawdopodobieństwa ciąży klinicznej po jednym stosunku w danym dniu cyklu. Nie oznacza to, że kobiety współżyły raz każdego dnia.\n\nW badaniu nie zapisywano, czy wytrysk nastąpił w pochwie. Te liczby nie pozwalają więc oszacować ryzyka przy stosunku przerywanym.\n\nNasz kalendarz przesuwa krzywą z badania do obliczonego dnia owulacji lub ustawionego przez Ciebie dnia cyklu. To przybliżenie, a nie zweryfikowana indywidualna prognoza. Dni przed początkiem tabeli przyjmują jej pierwszą wartość. Procenty są szacunkami populacyjnymi, a nie Twoim osobistym prawdopodobieństwem ani metodą antykoncepcji.",
+    "fertilityQuestion": "Jak obliczane są procenty płodności?",
+    "fertilityTooltip": "Wyższy wynik oznacza wyższą szacowaną płodność tego dnia. Opiera się na danych o ciążach kobiet starających się o dziecko bez antykoncepcji. Szczegóły znajdziesz w FAQ."
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Privé menstruatie- en cycluskalender | periods.day",
+    "description": "Houd je menstruatie bij, bekijk geschatte cyclusfasen en vruchtbare dagen en deel een privélink met wie je vertrouwt. Zonder account, cookies of dataopslag."
+  },
+  "banner": {
+    "prompt": "Kies je taal.",
+    "continue": "Doorgaan",
+    "dismiss": "Taalsuggestie sluiten",
+    "select": "Taal kiezen"
+  },
+  "header": {
+    "descriptor": "Je cyclus, helemaal privé",
+    "language": "Taal",
+    "share": "Deel een link met je geregistreerde menstruatiedagen, doel en ingestelde duur.",
+    "shareMessage": "Dit is mijn huidige cyclus",
+    "shareWebsite": "Deel een link naar deze pagina.",
+    "mobileShare": "Delen",
+    "copied": "Link gekopieerd",
+    "shareWarning": "Iedereen met de volledige link kan de invoer bekijken. Deel de link alleen met mensen die je vertrouwt."
+  },
+  "hero": {
+    "title": "Volg je menstruatiecyclus. Privé.",
+    "body": "Volg je cyclus en deel hem met de mensen die jij kiest. Niet met adverteerders.",
+    "noAccount": "Geen account",
+    "noStorage": "Geen opgeslagen gegevens",
+    "oneLink": "Deelbare link"
+  },
+  "goal": {
+    "label": "Je doel",
+    "conceive": "Ik wil kinderen",
+    "avoid": "Ik wil geen kinderen",
+    "neutral": "Geen",
+    "conceiveMode": {
+      "highest": "Kans op bevruchting: hoog",
+      "possible": "Kans op bevruchting: gemiddeld",
+      "lower": "Kans op bevruchting: laag",
+      "body": "De gemarkeerde dagen vormen je geschatte vruchtbare periode.",
+      "fertileWindow": "Beste tijd om het te proberen",
+      "fertileLegend": "Periode voor bevruchting"
+    },
+    "avoidMode": {
+      "highest": "Kans op zwangerschap: hoog",
+      "possible": "Kans op zwangerschap: gemiddeld",
+      "lower": "Kans op zwangerschap: laag",
+      "body": "Deze schatting kan geen veilige dagen aanwijzen en vervangt geen anticonceptie.",
+      "fertileWindow": "Grotere kans op zwangerschap",
+      "fertileLegend": "Periode met zwangerschapsrisico"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Tik op een kalenderdatum om te beginnen",
+    "emptyBody": "Tik op elke dag van je laatste menstruatie. Voeg een eerdere menstruatie toe voor een persoonlijkere schatting.",
+    "dayOf": "Dag {day} van ongeveer {length}",
+    "projected": "Op basis van je laatste menstruatie",
+    "highest": "Vruchtbaarheid: hoog",
+    "possible": "Vruchtbaarheid: gemiddeld",
+    "lower": "Vruchtbaarheid: laag",
+    "highestBody": "Je eisprong is waarschijnlijk dichtbij.",
+    "possibleBody": "Zaadcellen kunnen enkele dagen vóór de eisprong overleven.",
+    "lowerBody": "Laag betekent niet nul: je cyclus kan verschuiven.",
+    "phaseLabel": "Fase: {phase}",
+    "currentPhase": "Huidige fase: {phase}",
+    "endOfBleeding": "Einde menstruatie: {date}",
+    "nextBleeding": "Volgende menstruatie: {date}",
+    "nextPeriod": "Volgende menstruatie",
+    "fertileWindow": "Vruchtbare periode"
+  },
+  "reminder": {
+    "action": "Herinner me",
+    "chooserTitle": "Aan je agenda toevoegen",
+    "dismiss": "Agendaopties sluiten",
+    "downloadFile": "Agendabestand downloaden",
+    "googleCalendar": "Google Agenda",
+    "linkLabel": "Open je privécycluskalender",
+    "options": {
+      "neutral": "Menstruatie",
+      "conceive": "Volgende hoogvruchtbare periode",
+      "avoid": "Volgende laagvruchtbare periode"
+    },
+    "optionsLabel": "Herinner me aan",
+    "conceive": {
+      "title": "Meest vruchtbare periode",
+      "description": "Geschatte dagen met de hoogste vruchtbaarheid. Datums kunnen veranderen als je meer cycli toevoegt."
+    },
+    "avoid": {
+      "title": "Laagvruchtbare periode",
+      "description": "Geschatte dagen met lagere vruchtbaarheid. Laag betekent niet nul en deze schatting vervangt geen anticonceptie."
+    },
+    "neutral": {
+      "title": "Menstruatie",
+      "description": "Geschatte dagen met bloedverlies. Datums kunnen veranderen als je meer cycli toevoegt."
+    }
+  },
+  "calendar": {
+    "title": "Menstruatiedagen",
+    "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen",
+    "logged": "Geregistreerde menstruatie",
+    "loggedMeaning": "Dagen met bloedverlies die je hebt ingevoerd",
+    "periodLegend": "Menstruatie",
+    "predictedPeriod": "Voorspelde menstruaties",
+    "fertile": "Vruchtbare periode",
+    "ovulation": "Eisprong",
+    "menstruationWindow": "Menstruatie",
+    "lowFertilityWindow": "Laagvruchtbare periode",
+    "highFertilityWindow": "Hoogvruchtbare periode",
+    "highestFertilityWindow": "Meest vruchtbare periode",
+    "bleedingLogged": "Menstruatiedagen ingevoerd",
+    "recentCycleEstimate": "Recente cyclusschatting",
+    "cycleLength": "Cyclusduur",
+    "logs": "Menstruatiedagen ingevoerd: {count}",
+    "today": "Vandaag",
+    "previousMonth": "Vorige maand",
+    "nextMonth": "Volgende maand",
+    "baseline": "Uitgangspunt: 28 dagen",
+    "average": "Recente schatting: {days} dagen",
+    "addHistory": "Registreer alle dagen van minstens twee menstruaties voor persoonlijkere schattingen.",
+    "bleedLength": "Menstruatieduur",
+    "days": "{count} dagen",
+    "dayForms": {
+      "one": "{count} dag",
+      "other": "{count} dagen"
+    },
+    "estimatedFromData": "Gebruikte menstruaties: {count}",
+    "notEnoughData": "Voeg menstruatiedagen toe voor een schatting",
+    "clear": "Wissen",
+    "monthLabel": "Maand",
+    "yearLabel": "Jaar",
+    "history": {
+      "title": "Cyclusgeschiedenis",
+      "measured": "Vastgelegd interval",
+      "estimated": "Geschatte cyclus",
+      "phaseEstimates": "De duur van de fasen is geschat.",
+      "gap": "Dit interval kan niet-geregistreerde cycli bevatten."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstruatie",
+      "description": "Je menstruatie begint en je hebt misschien minder energie."
+    },
+    "follicular": {
+      "label": "Folliculair",
+      "description": "Je oestrogeenspiegel stijgt en je energie kan weer toenemen."
+    },
+    "ovulatory": {
+      "label": "Ovulatoir",
+      "description": "De eisprong en de hoogste vruchtbaarheid zijn nu het waarschijnlijkst."
+    },
+    "luteal": {
+      "label": "Luteaal",
+      "description": "Je progesteronspiegel stijgt en PMS-klachten kunnen optreden."
+    }
+  },
+  "howTo": {
+    "title": "Zo gebruik je periods.day",
+    "steps": [
+      {
+        "title": "Voer je menstruatiedagen in",
+        "body": "Tik op elke dag met bloedverlies. Voeg eerdere menstruaties toe voor een persoonlijkere schatting."
+      },
+      {
+        "title": "Leer je cyclus kennen en deel de link",
+        "body": "Bekijk je geschatte fase, vruchtbare periode en volgende menstruatie. Deel de link daarna met iemand die je vertrouwt."
+      },
+      {
+        "title": "Bewaar de link voor later",
+        "body": "Sla de link op als bladwijzer of bewaar hem om later nieuwe dagen toe te voegen. periods.day bewaart hem niet voor je."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Geen gegevens opgeslagen.",
+    "body": "periods.day gebruikt geen accounts, cookies of analysehulpmiddelen en slaat geen cyclusgegevens op. Je invoer bestaat alleen in een link die je kunt delen. Niemand anders kan je invoer bewerken."
+  },
+  "maker": {
+    "title": "Voor wie is dit?",
+    "body": "periods.day is voor iedereen die een menstruatiecyclus wil begrijpen, die van jezelf of van iemand om wie je geeft. De site bestaat omdat je cyclus bijhouden geen account zou moeten vereisen en je gezondheidsgegevens niet bij adverteerders horen. Deel deze website gerust als je hem nuttig vindt!"
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "body": "Wat periods.day schat, waar je gegevens staan en wat de resultaten je wel en niet kunnen vertellen.",
+    "items": [
+      {
+        "question": "Hoe schat periods.day mijn cyclus?",
+        "answer": "periods.day gebruikt de menstruatiedagen die je invoert om te schatten waar je in je cyclus kunt zitten. Hoe meer eerdere menstruaties je toevoegt, hoe persoonlijker de schatting wordt. Het blijft een schatting.\n\nWe baseren onze schattingen op",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Hoe worden mijn cyclusgegevens opgeslagen?",
+        "answer": "Je menstruatiedatums, doel en ingestelde duur worden in de link gecodeerd en in je browser gelezen. periods.day slaat ze niet op. Elke link is een onafhankelijke momentopname: ontvangers kunnen hun eigen kopie wijzigen, maar niet jouw invoer. Wijzigingen worden niet gesynchroniseerd. Als je gegevens toevoegt of wijzigt, moet je een nieuwe link delen om de bijgewerkte versie door te geven."
+      },
+      {
+        "question": "Kan ik periods.day als anticonceptie gebruiken?",
+        "answer": "Nee. Kalendervoorspellingen kunnen geen veilige dagen bepalen en mogen anticonceptie niet vervangen. Je cyclus kan verschuiven en zwangerschap is ook buiten de voorspelde vruchtbare periode mogelijk."
+      },
+      {
+        "question": "Wat betekent de vruchtbare periode?",
+        "answer": "Dit is een schatting van de dagen waarop zwangerschap waarschijnlijker is. Volgens ACOG loopt deze periode ongeveer van vijf dagen vóór de eisprong tot één dag erna. De eisprong zelf kan per cyclus verschuiven."
+      },
+      {
+        "question": "Wat als mijn cyclus onregelmatig is?",
+        "answer": "Voorspellingen zijn minder betrouwbaar als de cyclusduur varieert. Registreer alle dagen van meerdere menstruaties voor persoonlijkere schattingen en bespreek zorgen over je cyclus met een zorgverlener."
+      },
+      {
+        "question": "Wat gebeurt er als ik mijn link deel?",
+        "answer": "De volledige URL bevat de datums en het doel die je hebt ingevoerd. De ontvanger ziet dezelfde schatting en kan die in de eigen browser aanpassen. Behandel de link als privé: de gegevens zijn gecodeerd, niet versleuteld."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Lees de ACOG-informatie over vruchtbaarheid"
+  },
+  "planner": {
+    "ovulationDay": "Ovulatiedag",
+    "cycleDay": "Dag {day}",
+    "edit": "Bewerken",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "automatic": "Berekende waarde gebruiken",
+    "editHint": "Dubbelklik op een duur of tik op het potlood.",
+    "fertility": "Vruchtbaarheidsscore: {percent}",
+    "previousWindow": "Vorige cyclus",
+    "nextWindow": "Volgende cyclus",
+    "thisWindow": "Huidige / volgende cyclus",
+    "laterWindow": "{count} cycli later",
+    "fertilityExplanation": "Deze schattingen gebruiken zwangerschapsgegevens van 221 vrouwen die actief zwanger probeerden te worden en met anticonceptie waren gestopt. Ze noteerden dagelijks of ze seks hadden gehad. Li, Wilcox en Dunson (2015, tabel 3) gebruikten een statistisch model om de kans op een klinische zwangerschap na één keer geslachtsgemeenschap op een bepaalde cyclusdag te schatten. Dat betekent niet dat de vrouwen elke dag één keer seks hadden.\n\nHet onderzoek registreerde niet of de zaadlozing in de vagina plaatsvond. Deze cijfers schatten dus niet het risico bij terugtrekken voor de zaadlozing.\n\nOnze kalender verschuift de onderzoekscurve naar de berekende ovulatiedag of de cyclusdag die je instelt. Dit is een benadering, geen gevalideerde persoonlijke voorspelling. Dagen vóór het begin van de tabel gebruiken de eerste waarde. De percentages zijn bevolkingsschattingen, geen persoonlijke kansen of anticonceptiemethode.",
+    "fertilityQuestion": "Hoe worden de vruchtbaarheidspercentages berekend?",
+    "fertilityTooltip": "Een hogere score betekent een hogere geschatte vruchtbaarheid op die dag. De score is gebaseerd op zwangerschapsgegevens van vrouwen die zonder anticonceptie zwanger probeerden te worden. Meer uitleg staat in de FAQ."
+  }
+}

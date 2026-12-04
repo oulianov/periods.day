@@ -1,0 +1,399 @@
+{
+  "navigation": {
+    "title": "Co chcesz lepiej zrozumieć?",
+    "home": "Prywatny kalendarz cyklu"
+  },
+  "estimates": {
+    "highest": "Szacowany szczyt płodności",
+    "possible": "Szacowana wyższa płodność",
+    "lower": "Szacowana niższa płodność",
+    "highestBody": "Model przewiduje owulację w pobliżu tych dni. Nie potwierdza jej ani nie oblicza prawdopodobieństwa ciąży po stosunku.",
+    "possibleBody": "Te dni mogą poprzedzać owulację, a plemniki mogą przeżyć kilka dni. Rzeczywisty okres płodny może się przesunąć.",
+    "lowerBody": "Niższa szacowana płodność nie oznacza braku ryzyka ciąży. Prognoza kalendarza nie wskazuje bezpiecznych dni.",
+    "fertileWindow": "Szacowane dni płodne",
+    "ovulation": "Szacowana owulacja",
+    "phaseDescriptions": {
+      "menstrual": "Krwawienie oznacza początek cyklu.",
+      "follicular": "Ta faza trwa od początku cyklu do owulacji.",
+      "ovulatory": "Kalendarz szacuje owulację w okolicach tych dni.",
+      "luteal": "Ta faza następuje po owulacji. U niektórych osób pojawiają się objawy przedmiesiączkowe."
+    }
+  },
+  "pages": {
+    "period-calculator": {
+      "slug": "kalkulator-miesiaczki-online",
+      "label": "Kalkulator cyklu menstruacyjnego online",
+      "meta": {
+        "title": "Darmowy kalkulator cyklu i prognoza miesiączki | periods.day",
+        "description": "Darmowy kalkulator cyklu menstruacyjnego i prognoza miesiączki online. Obliczanie długości cyklu, przewidywanych dat menstruacji i faz na podstawie zapisanych dni krwawienia."
+      },
+      "hero": {
+        "title": "Darmowy kalkulator cyklu menstruacyjnego online",
+        "body": "Szacowanie kolejnych dat menstruacji, długości cyklu i jego faz na podstawie zapisanych dni krwawienia. Wpisy pozostają w prywatnym linku."
+      },
+      "calendar": {
+        "title": "Szacowanie dat menstruacji",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Wprowadzanie dat krwawienia menstruacyjnego",
+        "emptyBody": "Zapisane dni krwawienia stanowią dane wejściowe. Wcześniejsze miesiączki pozwalają oszacować długość cyklu na podstawie odstępów między ich początkami."
+      },
+      "context": "Szacowane daty są przybliżone. Ten model kalendarzowy nie mierzy owulacji, nie diagnozuje chorób ani nie zastępuje antykoncepcji.",
+      "howTo": {
+        "title": "Jak działa szacowanie cyklu menstruacyjnego",
+        "steps": [
+          {
+            "title": "Zapisywanie dat menstruacji",
+            "body": "Każdy zapisany dzień krwawienia uzupełnia historię menstruacji. Odstępy między początkami miesiączek służą do oszacowania długości cyklu."
+          },
+          {
+            "title": "Przeglądanie obliczonych dat",
+            "body": "Podsumowanie pokazuje szacowaną fazę dla bieżącej daty. Miesiące kalendarza i podpowiedzi przy datach przedstawiają zapisane krwawienia i prognozowane fazy cyklu."
+          },
+          {
+            "title": "Zapis lub aktualizacja obliczeń",
+            "body": "Prywatny link zachowuje wprowadzone daty. Nowe zapisy krwawienia aktualizują szacunki, a eksport do kalendarza umożliwia przypomnienia o prognozowanych zdarzeniach."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Kalkulator cyklu menstruacyjnego: metoda i ograniczenia",
+        "body": "Dane wejściowe, metoda obliczeń, szacowane daty i prywatność.",
+        "items": [
+          {
+            "question": "Jak działa ten darmowy kalkulator cyklu menstruacyjnego online?",
+            "answer": "Kalkulator wyznacza długość cyklu na podstawie odstępów między zapisanymi początkami miesiączek, przypisując większą wagę nowszym odstępom nadającym się do obliczeń. Bez odpowiedniego odstępu przyjmuje wartość bazową 28 dni. Czas krwawienia domyślnie wynosi pięć dni, dopóki nie zostanie zapisana wystarczająca liczba zakończonych epizodów."
+          },
+          {
+            "question": "Jak dokładne są obliczone daty menstruacji?",
+            "answer": "Wyniki są przybliżone i nie wyznaczają dokładnych terminów. Naturalne wahania cyklu, stres i antykoncepcja hormonalna mogą zmieniać przebieg krwawień. Zmienna długość cyklu i prognozy dotyczące dalszej przyszłości zmniejszają pewność oszacowania.",
+            "sourceLabel": "Zmienność cyklu menstruacyjnego (NHS)"
+          },
+          {
+            "question": "Które daty stanowią dane wejściowe?",
+            "answer": "Możesz wpisywać przeszłe i przyszłe daty miesiączki. Przeszłe daty służą do obliczania rytmu; przyszłe pomagają w planowaniu i pozostają szacunkami."
+          },
+          {
+            "question": "Czy ta prognoza miesiączki może potwierdzić owulację lub zapobiec ciąży?",
+            "answer": "Nie. Szacunki kalendarzowe nie mierzą owulacji, nie wskazują bezpiecznych dni ani nie ustalają, czy doszło do ciąży. To narzędzie online nie jest metodą antykoncepcji, testem ciążowym ani urządzeniem diagnostycznym."
+          },
+          {
+            "question": "Czy kalkulator jest darmowy i gdzie przechowywane są wpisy?",
+            "answer": "Kalkulator cyklu menstruacyjnego jest darmowy i nie wymaga konta. Zapisane daty są zakodowane w prywatnym linku, bez zachowywania danych konta ani korzystania z pamięci przeglądarki. Każda osoba z pełnym linkiem może odczytać wpisy."
+          }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Język kalkulatora" },
+        "header": { "share": "Udostępnij link do obliczeń" },
+        "calendar": {
+          "logged": "Zapisana menstruacja",
+          "loggedMeaning": "Zapisane dni krwawienia menstruacyjnego",
+          "periodLegend": "Menstruacja",
+          "predictedPeriod": "Szacowana menstruacja",
+          "bleedingLogged": "Zapisane dni krwawienia",
+          "cycleLength": "Długość cyklu",
+          "bleedLength": "Długość miesiączki",
+          "addHistory": "Kompletne zapisy co najmniej dwóch miesiączek pozwalają oszacować cykl na podstawie zapisanych odstępów.",
+          "notEnoughData": "Za mało danych menstruacyjnych"
+        },
+        "reminder": {
+          "action": "Eksport do kalendarza",
+          "chooserTitle": "Eksport szacowanych dat",
+          "optionsLabel": "Typ zdarzenia",
+          "linkLabel": "Otwórz obliczenia",
+          "neutral": {
+            "title": "Szacowana menstruacja",
+            "description": "Szacowane daty krwawienia menstruacyjnego. Dodatkowe zapisy mogą zmienić prognozę."
+          }
+        },
+        "privacy": {
+          "title": "Nie przechowujemy danych.",
+          "body": "periods.day nie korzysta z kont, plików cookie ani analityki i nie zapisuje danych cyklu. Twoje wpisy istnieją tylko w linku, który możesz udostępnić. Nikt inny nie może edytować Twoich wpisów.",
+          "warning": "Każda osoba z pełnym linkiem może odczytać wpisy. Dane są zakodowane, ale nie zaszyfrowane. Zapisy menstruacyjne powinny być wprowadzane lub udostępniane wyłącznie za zgodą osoby, której dotyczą."
+        },
+        "maker": {
+          "title": "O tym darmowym kalkulatorze online",
+          "body": "periods.day szacuje terminy cyklu menstruacyjnego na podstawie zapisanych dni krwawienia. Model oblicza długość cyklu, przewidywane menstruacje i przybliżone fazy cyklu; nie mierzy hormonów ani nie stawia diagnozy klinicznej."
+        },
+        "navigation": {
+          "title": "Powiązane narzędzia dotyczące cyklu",
+          "labels": {
+            "tracker": "Prywatny kalendarz cyklu",
+            "pregnancy-risk": "Ryzyko ciąży po stosunku bez zabezpieczenia",
+            "partner-pregnancy": "Daty cyklu i ciąża: informacje dla partnerów",
+            "safer-sex": "Stosunek przerywany i dni płodne",
+            "holiday": "Menstruacja i podróże",
+            "partner-cycle": "Fazy cyklu i wsparcie partnerki",
+            "period-calculator": "Kalkulator cyklu menstruacyjnego online",
+            "body-planner": "Planer mojego ciała"
+          }
+        }
+      }
+    },
+    "pregnancy-risk": {
+      "slug": "ryzyko-ciazy-po-seksie-bez-zabezpieczenia",
+      "label": "Czy mogę być w ciąży?",
+      "meta": {
+        "title": "Ryzyko ciąży po seksie bez zabezpieczenia | periods.day",
+        "description": "Czy stosunek był blisko dni płodnych? Sprawdź szacowane daty cyklu, informacje o antykoncepcji awaryjnej i terminie testu. Prywatnie, bez konta."
+      },
+      "hero": {
+        "title": "Czy mogłam zajść w ciążę po seksie bez zabezpieczenia?",
+        "body": "Sprawdź szacowane dni płodne i możliwe kolejne kroki. Kalendarz nie może potwierdzić ani wykluczyć ciąży."
+      },
+      "calendar": {
+        "title": "Daty twojej miesiączki",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Zacznij od ostatniej miesiączki",
+        "emptyBody": "Wpisz dni krwawienia, nie datę stosunku. Potem sprawdź tę datę w kalendarzu."
+      },
+      "context": "To szacowanie dat cyklu, nie test ciążowy. Stosunek poza wyróżnionymi dniami również może prowadzić do ciąży.",
+      "howTo": {
+        "title": "Poznaj daty i granice prognozy",
+        "steps": [
+          { "title": "Wpisz dni miesiączki", "body": "Zaznacz każdy dzień ostatniej miesiączki. Wcześniejsze cykle pomagają dopasować model, lecz nie dają pewności." },
+          { "title": "Wróć do daty stosunku", "body": "Przejdź do właściwego miesiąca. Najedź na datę lub ją przytrzymaj, by zobaczyć szacowaną fazę. Podsumowanie cyklu pokazuje dzisiejszy dzień." },
+          { "title": "Zaplanuj test ciążowy", "body": "Zrób test od pierwszego dnia spóźniającej się miesiączki. Jeśli nie znasz jej terminu, odczekaj co najmniej 21 dni od ostatniego stosunku bez zabezpieczenia." }
+        ]
+      },
+      "faq": {
+        "title": "Pytania po seksie bez zabezpieczenia",
+        "body": "Co mogą powiedzieć daty cyklu i kiedy szukać pomocy.",
+        "items": [
+          { "question": "Co zrobić, jeśli niedawno uprawiałam seks bez zabezpieczenia?", "answer": "Jeśli minęło nie więcej niż 5 dni, zapytaj teraz farmaceutę lub poradnię zdrowia seksualnego o antykoncepcję awaryjną. Możliwości i terminy są różne; im wcześniej, tym lepiej. Nie czekaj na prognozę. Jeśli minęło więcej czasu, również zasięgnij porady.", "sourceLabel": "Informacje o antykoncepcji awaryjnej" },
+          { "question": "Czy ten kalendarz powie mi, czy jestem w ciąży?", "answer": "Nie. Szacuje fazy na podstawie dat miesiączek. Nie wie, kiedy rzeczywiście wystąpiła owulacja, czy doszło do zapłodnienia ani czy jesteś w ciąży. Zrób test ciążowy w odpowiednim terminie." },
+          { "question": "Czy mogę zajść w ciążę poza dniami płodnymi?", "answer": "Tak. Owulacja może się przesunąć nawet przy regularnych cyklach, a plemniki mogą przeżyć kilka dni. Dzień o niższej szacowanej płodności nie wyklucza ciąży." },
+          { "question": "Kiedy zrobić test ciążowy?", "answer": "Od pierwszego dnia spóźniającej się miesiączki, a jeśli nie znasz jej terminu — co najmniej 21 dni po ostatnim stosunku bez zabezpieczenia. Wczesny wynik ujemny może wymagać powtórzenia testu. Jeśli miesiączka nadal nie przychodzi, zasięgnij porady lekarskiej." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "czy-ona-jest-w-ciazy",
+      "label": "Czy ona jest w ciąży?",
+      "meta": {
+        "title": "Czy ona jest w ciąży? Co dalej | periods.day",
+        "description": "Niepokój po seksie bez zabezpieczenia? Sprawdźcie dobrowolnie udostępnione daty cyklu, ograniczenia prognoz, antykoncepcję awaryjną i terminy testów."
+      },
+      "hero": {
+        "title": "Czy ona jest w ciąży?",
+        "body": "Przyjrzyjcie się datom razem, korzystając z tego, czym chce się podzielić."
+      },
+      "calendar": {
+        "title": "Udostępnione przez nią daty miesiączki",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Zacznij od dat, którymi się dzieli",
+        "emptyBody": "Zapytaj o daty miesiączki lub otwórz przesłany przez nią link."
+      },
+      "context": "Udostępnione daty dają kontekst, nie wynik testu ciążowego. O swojej opiece zdrowotnej decyduje ona sama.",
+      "howTo": {
+        "title": "Poradźcie sobie z obawami razem",
+        "steps": [
+          { "title": "Pytaj, nie zakładaj", "body": "Korzystaj tylko z dat, które chce udostępnić. Wpisuj dni krwawienia, nie dzień stosunku." },
+          { "title": "Sprawdź ten dzień", "body": "Najedź na datę stosunku lub ją przytrzymaj, by zobaczyć szacowaną fazę. Niższa płodność nie daje pewności; podsumowanie dotyczy dziś." },
+          { "title": "Wesprzyj kolejny krok", "body": "Jeśli chce, pomóż jej uzyskać poradę lub test. Test wykonuje się od spóźnienia miesiączki, a przy nieznanym terminie — co najmniej 21 dni po ostatnim stosunku bez zabezpieczenia." }
+        ]
+      },
+      "faq": {
+        "title": "Wspólne obawy, wzajemny szacunek",
+        "body": "Praktyczne odpowiedzi dla partnerów po seksie bez zabezpieczenia.",
+        "items": [
+          { "question": "Jak mogę jej pomóc, jeśli niedawno uprawialiśmy seks bez zabezpieczenia?", "answer": "Seks bez zabezpieczenia w ostatnich 5 dniach? Porozmawiajcie niezwłocznie z farmaceutą lub poradnią zdrowia seksualnego o antykoncepcji awaryjnej. Możliwości i terminy są różne. Nie czekajcie na kalendarz; uszanuj jej wybór.", "sourceLabel": "Dowiedz się o antykoncepcji awaryjnej" },
+          { "question": "Czy po jej cyklu poznam, czy jest w ciąży?", "answer": "Nie. Nawet dokładne daty miesiączek nie potwierdzają dnia owulacji ani ciąży. Kalendarz daje kontekst; potrzebny jest test ciążowy we właściwym terminie." },
+          { "question": "A jeśli wycofałem się przed wytryskiem?", "answer": "Stosunek przerywany może zawieść i nie wyklucza ciąży. Jeśli ciąża nie jest planowana, szybko zapytajcie o antykoncepcję awaryjną zamiast polegać na datach cyklu." },
+          { "question": "Jak pomóc bez wywierania presji?", "answer": "Zapytaj, jakiego wsparcia potrzebuje, wysłuchaj i zaoferuj pomoc w uzyskaniu porady lub testu. Korzystaj z danych cyklu i udostępniaj je tylko za jej zgodą. Decyzje dotyczące jej ciała należą do niej." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "stosunek-przerywany-a-dni-plodne",
+      "label": "Stosunek przerywany i dni płodne",
+      "meta": {
+        "title": "Stosunek przerywany a dni płodne i ryzyko ciąży | periods.day",
+        "description": "Czy są bezpieczne dni na stosunek przerywany? Poznaj szacowane dni płodne, ograniczenia wycofania i powody, dla których kalendarz nie zastępuje antykoncepcji."
+      },
+      "hero": {
+        "title": "Stosunek przerywany? Poznaj ryzyko.",
+        "body": "Sprawdźcie szacowane dni płodne razem. Żadna data nie sprawia, że stosunek przerywany staje się niezawodny, a seks bez zabezpieczenia — wolny od ryzyka."
+      },
+      "calendar": {
+        "title": "Poznaj daty cyklu",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Najpierw zrozum cykl",
+        "emptyBody": "Korzystaj z dat, którymi partnerka chce się podzielić. Niższa szacowana płodność nigdy nie jest zielonym światłem na seks bez zabezpieczenia."
+      },
+      "context": "Nie wybieraj terminu stosunku przerywanego na podstawie niższej szacowanej płodności. Stosuj antykoncepcję, jeśli chcesz uniknąć ciąży.",
+      "howTo": {
+        "title": "Planujcie bliskość świadomie",
+        "steps": [
+          { "title": "Korzystaj z udostępnionych dat", "body": "Wpisuj dni miesiączki za zgodą partnerki. Model pokazuje szacowane fazy, a nie zmierzone poziomy hormonów." },
+          { "title": "Uwzględnij niepewność", "body": "Najedź na datę lub ją przytrzymaj. Owulacja może się przesunąć, a plemniki przeżyć kilka dni. Niższe ryzyko nie oznacza zerowego." },
+          { "title": "Uzgodnijcie zabezpieczenie", "body": "Porozmawiajcie o antykoncepcji i prezerwatywach. Kalendarz nie zastępuje skutecznej ochrony przed ciążą ani zgody przez cały czas zbliżenia." }
+        ]
+      },
+      "faq": {
+        "title": "Stosunek przerywany i tak zwane bezpieczne dni",
+        "body": "Poznaj ograniczenia przed podjęciem decyzji.",
+        "items": [
+          { "question": "Czy stosunek przerywany chroni przed ciążą lub infekcjami przenoszonymi drogą płciową?", "answer": "Stosunek przerywany może zawieść. Ani on, ani śledzenie cyklu nie chronią przed infekcjami przenoszonymi drogą płciową; prezerwatywy zmniejszają ryzyko. Jeśli seks bez zabezpieczenia już się odbył, szybko zapytaj o antykoncepcję awaryjną.", "sourceLabel": "O obserwacji płodności i stosunku przerywanym" },
+          { "question": "Kiedy stosunek przerywany jest bezpieczny?", "answer": "Żadna data nie gwarantuje, że stosunek przerywany zapobiegnie ciąży. Prognozy miesiączki nie potwierdzają owulacji, a samo wycofanie może zawieść. Stosuj antykoncepcję, jeśli chcesz uniknąć ciąży." },
+          { "question": "Czy miesiączka chroni przed ciążą podczas seksu?", "answer": "Nie. Krótkie lub zmienne cykle i czas przeżycia plemników sprawiają, że ciąża po stosunku podczas krwawienia jest możliwa. Samo krwawienie nie potwierdza bezpiecznego dnia." },
+          { "question": "Czy to metoda antykoncepcji oparta na obserwacji płodności?", "answer": "Nie. Takie metody wymagają nauki i określonych obserwacji, np. temperatury i śluzu szyjkowego. Ta aplikacja jedynie szacuje cykl z dat miesiączek i nie może służyć jako antykoncepcja." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "okres-na-wakacjach",
+      "label": "Czy okres wypadnie podczas wyjazdu?",
+      "meta": {
+        "title": "Czy dostanę okres na wakacjach? Kalendarz | periods.day",
+        "description": "Planujesz wakacje lub weekend poza domem? Sprawdź szacowane daty okresu, spakuj środki higieniczne i zostaw margines na zmiany cyklu. Bez konta."
+      },
+      "hero": {
+        "title": "Czy okres pojedzie z tobą na wakacje?",
+        "body": "Spójrz na termin podróży, festiwalu lub weekendu poza domem. Oszacuj możliwy początek okresu i pakuj się spokojniej."
+      },
+      "calendar": {
+        "title": "Twój kalendarz miesiączki i podróży",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Planuj od ostatniej miesiączki",
+        "emptyBody": "Dodaj ostatnie dni krwawienia. Następnie przejdź do miesiąca wyjazdu i sprawdź możliwe nakładanie się terminów."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Odrobina przygotowań przed wyjazdem",
+        "steps": [
+          { "title": "Zapisz ostatnie miesiączki", "body": "Możesz wpisywać przeszłe i przyszłe daty miesiączki. Przeszłe daty służą do obliczania rytmu; przyszłe pomagają w planowaniu i pozostają szacunkami." },
+          { "title": "Sprawdź daty podróży", "body": "Przejdź do wyjazdu i zobacz przewidywane krwawienie. Najedź na datę lub ją przytrzymaj, aby zobaczyć szczegóły; podsumowanie pozostaje przy dzisiejszym dniu." },
+          { "title": "Przygotuj się i zachowaj link", "body": "Spakuj środki higieniczne i zostaw kilka dni marginesu. Zapisz prywatny link lub dodaj przypomnienie o miesiączce w opcjach kalendarza." }
+        ]
+      },
+      "faq": {
+        "title": "Miesiączka, wakacje i weekendy poza domem",
+        "body": "Planuj z pomocą prognoz, nie traktując dat jako pewników.",
+        "items": [
+          { "question": "Jak się przygotować, jeśli okres może wypaść podczas wyjazdu?", "answer": "Przewidywane daty mogą się przesunąć. Spakuj ulubione środki higieniczne, nawet gdy kalendarz nie pokazuje zbieżności, i zachowaj elastyczność. Jeśli miesiączki się zmieniają lub cię niepokoją, zasięgnij porady lekarskiej.", "sourceLabel": "Poznaj przyczyny nieregularnych miesiączek" },
+          { "question": "Czy mogę sprawdzić, czy okres wypadnie na wakacjach?", "answer": "Możesz zobaczyć możliwe nakładanie się dat podróży i przewidywanego krwawienia. To nie gwarancja: długość cyklu się zmienia, a dalsze prognozy są mniej wiarygodne." },
+          { "question": "Co jeśli moje cykle są nieregularne?", "answer": "Średnia może ukrywać duże różnice długości cykli. Zostaw większy margines, spakuj środki higieniczne i nie opieraj rezerwacji na jednej dokładnej dacie. Jeśli zmiany cię niepokoją, skonsultuj się z lekarzem." },
+          { "question": "Czy aplikacja opóźni miesiączkę na czas podróży?", "answer": "Nie, tylko szacuje terminy. Jeśli chcesz porozmawiać o opóźnieniu miesiączki, wcześniej skonsultuj się z wykwalifikowanym pracownikiem ochrony zdrowia. Dostępne możliwości zależą od twojej historii medycznej." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "zrozumiec-jej-cykl",
+      "label": "Zrozum jej cykl",
+      "meta": {
+        "title": "PMS: zrozum cykl i wspieraj partnerkę | periods.day",
+        "description": "Poznaj fazy cyklu i możliwe objawy PMS. Korzystaj z dat, którymi partnerka chce się dzielić, i wspieraj ją bez założeń na temat jej nastroju."
+      },
+      "hero": {
+        "title": "Czy to PMS? Zacznij od rozmowy.",
+        "body": "Cykl daje kontekst, ale nie wyjaśnia jej uczuć. Poznaj fazy i zapytaj, jakiego wsparcia naprawdę potrzebuje."
+      },
+      "calendar": {
+        "title": "Jej cykl, udostępniony z własnej woli",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Pozwól jej wybrać, czym się podzieli",
+        "emptyBody": "Otwórz jej link lub dodaj dni miesiączki za jej zgodą. Kalendarz szacuje fazy, nie emocje."
+      },
+      "context": "PMS może występować przed miesiączką, ale objawy są różne. Jej uczucia są ważne bez względu na szacowaną fazę.",
+      "howTo": {
+        "title": "Przekuj wiedzę w troskę",
+        "steps": [
+          { "title": "Szanuj jej prywatność", "body": "Używaj tylko dat, którymi chce się dzielić. Prywatny link do cyklu zawiera wrażliwe informacje; nie przekazuj go bez pozwolenia." },
+          { "title": "Poznawaj, nie zakładaj", "body": "Czytaj podpowiedzi o fazach. Objawy przedmiesiączkowe mogą wystąpić przed krwawieniem, ale nie każdy doświadcza ich tak samo." },
+          { "title": "Zapytaj, co pomoże", "body": "Wysłuchaj jej doświadczeń i zaoferuj praktyczne wsparcie. To ona decyduje, czy chce zapisywać objawy lub skonsultować się z lekarzem." }
+        ]
+      },
+      "faq": {
+        "title": "Zrozum partnerkę, nie tylko kalendarz",
+        "body": "Wiedza o cyklu powinna wspierać rozmowę, nie ją zastępować.",
+        "items": [
+          { "question": "Czy kalendarz może wyjaśnić jej nastrój lub rozpoznać PMS?", "answer": "Kalendarz nie wyjaśnia czyjejś złości i nie rozpoznaje PMS. Słuchaj, nie bagatelizując jej obaw. Jeśli objawy utrudniają codzienne życie, wesprzyj ją w szukaniu pomocy, jeśli tego chce.", "sourceLabel": "O objawach PMS i wsparciu" },
+          { "question": "Czy jest zła z powodu okresu?", "answer": "Nie da się tego odczytać z dat cyklu. Uczucia mają wiele przyczyn i zasługują na wysłuchanie. Niektóre osoby mają PMS przed miesiączką, ale nie jest to powód do lekceważenia słów partnerki." },
+          { "question": "Kiedy pojawiają się objawy PMS?", "answer": "PMS to objawy w tygodniach poprzedzających miesiączkę. Różnią się między osobami i cyklami. Kalendarz nie stawia diagnozy; zapisy objawów przez co najmniej dwa cykle mogą pomóc lekarzowi ocenić wzorzec." },
+          { "question": "Jak mogę ją wspierać?", "answer": "Zapytaj, wysłuchaj i uszanuj odpowiedź. Zaoferuj to, czego potrzebuje: praktyczną pomoc, przestrzeń lub towarzystwo. Jeśli objawy utrudniają codzienność, zachęć do szukania pomocy, nie decydując za nią." }
+        ]
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Planer mojego ciała",
+      "meta": {
+        "title": "Planer mojego ciała | periods.day",
+        "description": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
+      },
+      "hero": {
+        "title": "Planuj dni w rytmie swojego ciała.",
+        "body": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
+      },
+      "calendar": {
+        "title": "Planer mojego ciała",
+        "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć"
+      },
+      "tracker": {
+        "emptyTitle": "Dotknij daty w kalendarzu, aby zacząć",
+        "emptyBody": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Planer mojego ciała",
+        "steps": [
+          {
+            "title": "Dni miesiączki",
+            "body": "Dotknij każdego dnia krwawienia. Dodaj wcześniejsze miesiączki, aby lepiej dopasować prognozę."
+          },
+          {
+            "title": "Przewidywana długość cyklu",
+            "body": "Kliknij dwukrotnie czas trwania lub dotknij ołówka."
+          },
+          {
+            "title": "Przypomnij mi",
+            "body": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Najczęstsze pytania",
+        "body": "Co szacuje periods.day, gdzie znajdują się Twoje dane i co można — a czego nie można — wywnioskować z wyników.",
+        "items": [
+          {
+            "question": "Jak periods.day szacuje mój cykl?",
+            "answer": "periods.day wykorzystuje wprowadzone dni miesiączki, aby oszacować, w którym momencie cyklu możesz się znajdować. Im więcej wcześniejszych miesiączek dodasz, tym lepiej prognoza dopasuje się do Twojego rytmu. Nadal jest to tylko prognoza."
+          },
+          {
+            "question": "Jak przechowywane są dane mojego cyklu?",
+            "answer": "Daty miesiączki, cel i ustawienia długości są zakodowane w linku i odczytywane w przeglądarce. periods.day ich nie zapisuje. Każdy link jest niezależną kopią danych: odbiorcy mogą zmieniać własną kopię, ale nie Twoje wpisy. Zmiany nie są synchronizowane. Jeśli dodasz lub zmienisz dane, musisz udostępnić nowy link, aby przekazać zaktualizowaną wersję."
+          },
+          {
+            "question": "Czy mogę używać periods.day jako antykoncepcji?",
+            "answer": "Nie. Prognozy kalendarza nie wskazują bezpiecznych dni i nie zastępują antykoncepcji. Cykl może się przesuwać, a ciąża jest możliwa również poza przewidywanymi dniami płodnymi."
+          },
+          {
+            "question": "Co oznaczają dni płodne?",
+            "answer": "To przewidywane dni, w których zajście w ciążę jest bardziej prawdopodobne. Według ACOG okres płodny obejmuje mniej więcej pięć dni przed owulacją i dzień po niej. Sama owulacja może przypadać w innym terminie w każdym cyklu."
+          },
+          {
+            "question": "Co jeśli moje cykle są nieregularne?",
+            "answer": "Prognozy są mniej wiarygodne, gdy długość cyklu się zmienia. Zapisuj wszystkie dni kilku miesiączek, aby lepiej dopasować prognozy, i porozmawiaj z lekarzem, jeśli Twój cykl Cię niepokoi."
+          },
+          {
+            "question": "Co się dzieje, gdy udostępniam link?",
+            "answer": "Pełny link zawiera wprowadzone daty i cel. Odbiorca zobaczy tę samą prognozę i może zmienić ją we własnej przeglądarce. Traktuj link jako prywatny: dane są zakodowane, ale nie zaszyfrowane."
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Calendário menstrual privado | periods.day",
+    "description": "Regista a menstruação, estima as fases do ciclo e os dias férteis. Partilha uma ligação privada com quem confias. Sem conta, cookies ou dados guardados."
+  },
+  "banner": {
+    "prompt": "Escolhe o teu idioma.",
+    "continue": "Continuar",
+    "dismiss": "Fechar sugestão de idioma",
+    "select": "Escolher idioma"
+  },
+  "header": {
+    "descriptor": "O teu ciclo, em privado",
+    "language": "Idioma",
+    "share": "Partilhe um link com os dias de menstruação registados, o seu objetivo e as durações definidas.",
+    "shareMessage": "Este é o meu ciclo atual",
+    "shareWebsite": "Partilhe um link para esta página.",
+    "mobileShare": "Partilhar",
+    "copied": "Ligação copiada",
+    "shareWarning": "Qualquer pessoa com a ligação completa pode ver os registos. Partilha-a apenas com pessoas em quem confias."
+  },
+  "hero": {
+    "title": "Acompanha o teu ciclo menstrual. Em privado.",
+    "body": "Acompanha o teu ciclo e partilha-o com as pessoas que escolhes. Não com anunciantes.",
+    "noAccount": "Sem conta",
+    "noStorage": "Sem dados guardados",
+    "oneLink": "Ligação partilhável"
+  },
+  "goal": {
+    "label": "O teu objetivo",
+    "conceive": "Quero ter filhos",
+    "avoid": "Não quero ter filhos",
+    "neutral": "Nenhum",
+    "conceiveMode": {
+      "highest": "Probabilidade de conceção: alta",
+      "possible": "Probabilidade de conceção: média",
+      "lower": "Probabilidade de conceção: baixa",
+      "body": "Os dias destacados são o período estimado mais favorável à conceção.",
+      "fertileWindow": "Melhor altura para tentar",
+      "fertileLegend": "Período favorável à conceção"
+    },
+    "avoidMode": {
+      "highest": "Probabilidade de gravidez: alta",
+      "possible": "Probabilidade de gravidez: média",
+      "lower": "Probabilidade de gravidez: baixa",
+      "body": "Esta estimativa não identifica dias seguros nem substitui a contraceção.",
+      "fertileWindow": "Maior probabilidade de gravidez",
+      "fertileLegend": "Período de risco de gravidez"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Toca numa data do calendário para começar",
+    "emptyBody": "Toca em todos os dias da tua última menstruação. Acrescenta uma menstruação anterior para uma estimativa mais pessoal.",
+    "dayOf": "Dia {day} de cerca de {length}",
+    "projected": "Com base na tua última menstruação",
+    "highest": "Fertilidade: alta",
+    "possible": "Fertilidade: média",
+    "lower": "Fertilidade: baixa",
+    "highestBody": "A ovulação estará provavelmente próxima.",
+    "possibleBody": "Os espermatozoides podem sobreviver vários dias antes da ovulação.",
+    "lowerBody": "Baixa não significa zero: o ciclo pode mudar.",
+    "phaseLabel": "Fase {phase}",
+    "currentPhase": "Fase atual: {phase}",
+    "endOfBleeding": "Fim da menstruação: {date}",
+    "nextBleeding": "Próxima menstruação: {date}",
+    "nextPeriod": "Próxima menstruação",
+    "fertileWindow": "Período fértil"
+  },
+  "reminder": {
+    "action": "Lembrar-me",
+    "chooserTitle": "Adicionar ao calendário",
+    "dismiss": "Fechar opções do calendário",
+    "downloadFile": "Descarregar ficheiro de calendário",
+    "googleCalendar": "Google Calendário",
+    "linkLabel": "Abrir o teu mapa privado do ciclo",
+    "options": {
+      "neutral": "Menstruação",
+      "conceive": "Próximo período de alta fertilidade",
+      "avoid": "Próximo período de baixa fertilidade"
+    },
+    "optionsLabel": "Lembrar-me de",
+    "conceive": {
+      "title": "Período de fertilidade máxima",
+      "description": "Dias estimados de fertilidade máxima. As datas podem mudar à medida que acrescentas mais ciclos."
+    },
+    "avoid": {
+      "title": "Período de baixa fertilidade",
+      "description": "Dias estimados de fertilidade mais baixa. Baixa não significa zero e esta estimativa não substitui a contraceção."
+    },
+    "neutral": {
+      "title": "Menstruação",
+      "description": "Dias de menstruação previstos. As datas podem mudar à medida que acrescentas mais ciclos."
+    }
+  },
+  "calendar": {
+    "title": "Dias de menstruação",
+    "instruction": "Toca em cada dia em que sangraste para o adicionar ou remover",
+    "logged": "Menstruação registada",
+    "loggedMeaning": "Dias de sangramento que introduziste",
+    "periodLegend": "Menstruação",
+    "predictedPeriod": "Menstruações previstas",
+    "fertile": "Período fértil",
+    "ovulation": "Ovulação",
+    "menstruationWindow": "Menstruação",
+    "lowFertilityWindow": "Período de baixa fertilidade",
+    "highFertilityWindow": "Período de alta fertilidade",
+    "highestFertilityWindow": "Período de fertilidade máxima",
+    "bleedingLogged": "Dias registados",
+    "recentCycleEstimate": "Estimativa recente do ciclo",
+    "cycleLength": "Duração do ciclo",
+    "logs": "Dias de menstruação registados: {count}",
+    "today": "Hoje",
+    "previousMonth": "Mês anterior",
+    "nextMonth": "Mês seguinte",
+    "baseline": "Referência de 28 dias",
+    "average": "Estimativa recente: {days} dias",
+    "addHistory": "Regista todos os dias de pelo menos duas menstruações para personalizar as estimativas.",
+    "bleedLength": "Duração da menstruação",
+    "days": "{count} dias",
+    "dayForms": {
+      "one": "{count} dia",
+      "other": "{count} dias"
+    },
+    "estimatedFromData": "Menstruações consideradas: {count}",
+    "notEnoughData": "Adiciona dias de menstruação para obter uma estimativa",
+    "clear": "Limpar",
+    "monthLabel": "Mês",
+    "yearLabel": "Ano",
+    "history": {
+      "title": "Histórico dos ciclos",
+      "measured": "Intervalo registado",
+      "estimated": "Ciclo estimado",
+      "phaseEstimates": "As durações das fases são estimativas.",
+      "gap": "Este intervalo pode incluir ciclos não registados."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstrual",
+      "description": "A menstruação começa e podes sentir menos energia."
+    },
+    "follicular": {
+      "label": "Folicular",
+      "description": "Os estrogénios aumentam e podes começar a recuperar energia."
+    },
+    "ovulatory": {
+      "label": "Ovulatória",
+      "description": "É agora que a ovulação e o pico de fertilidade são mais prováveis."
+    },
+    "luteal": {
+      "label": "Lútea",
+      "description": "A progesterona aumenta e podem surgir sintomas pré-menstruais."
+    }
+  },
+  "howTo": {
+    "title": "Como usar o periods.day",
+    "steps": [
+      {
+        "title": "Introduz os dias de menstruação",
+        "body": "Toca em cada dia em que sangraste. Adiciona menstruações anteriores para uma estimativa mais pessoal."
+      },
+      {
+        "title": "Conhece o teu ciclo e partilha a ligação",
+        "body": "Vê a fase estimada, o período fértil e a próxima menstruação. Depois, partilha a ligação com alguém em quem confias."
+      },
+      {
+        "title": "Guarda a ligação para atualizar mais tarde",
+        "body": "Adiciona a ligação aos favoritos ou guarda-a para voltares e acrescentares novos dias. O periods.day não a guarda por ti."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Nenhum dado armazenado.",
+    "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os seus registos existem apenas num link que pode partilhar. Mais ninguém pode editar os seus registos."
+  },
+  "maker": {
+    "title": "Para quem é este site?",
+    "body": "O periods.day é para qualquer pessoa que queira compreender um ciclo menstrual, o seu ou o de alguém que lhe é próximo. Existe porque acompanhar o ciclo não deveria exigir uma conta nem entregar os seus dados de saúde a anunciantes. Se achar este site útil, sinta-se à vontade para o partilhar!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "body": "O que o periods.day estima, onde ficam os teus dados e o que os resultados podem — e não podem — dizer-te.",
+    "items": [
+      {
+        "question": "Como é que o periods.day estima o meu ciclo?",
+        "answer": "O periods.day usa os dias de menstruação que introduzes para estimar em que fase do ciclo poderás estar. Quanto mais menstruações passadas acrescentares, mais a estimativa se adapta ao teu ritmo. Continua a ser apenas uma estimativa.\n\nBaseamos as nossas estimativas no estudo",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Como são armazenados os dados do meu ciclo?",
+        "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no seu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os seus registos. As alterações não são sincronizadas. Se adicionar ou alterar dados, precisa de partilhar um novo link para enviar a versão atualizada."
+      },
+      {
+        "question": "Posso usar o periods.day como método contracetivo?",
+        "answer": "Não. As previsões do calendário não identificam dias seguros nem substituem a contraceção. O ciclo pode mudar e uma gravidez é possível fora do período fértil previsto."
+      },
+      {
+        "question": "O que significa período fértil?",
+        "answer": "É uma estimativa dos dias em que uma gravidez é mais provável. Segundo o ACOG, esse período vai aproximadamente dos cinco dias anteriores à ovulação até ao dia seguinte. A própria ovulação pode mudar de um ciclo para outro."
+      },
+      {
+        "question": "E se os meus ciclos forem irregulares?",
+        "answer": "As previsões são menos fiáveis quando a duração do ciclo varia. Regista todos os dias de várias menstruações para obter estimativas mais pessoais e fala com um profissional de saúde se estiveres preocupada com o teu ciclo."
+      },
+      {
+        "question": "O que acontece quando partilho a ligação?",
+        "answer": "A ligação completa inclui as datas e o objetivo que introduziste. Quem a recebe vê a mesma estimativa e pode alterá-la no seu próprio navegador. Trata a ligação como informação privada: os dados são codificados, não encriptados."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Ler as orientações do ACOG sobre fertilidade"
+  },
+  "planner": {
+    "ovulationDay": "Dia da ovulação",
+    "cycleDay": "Dia {day}",
+    "edit": "Editar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "automatic": "Usar valor calculado",
+    "editHint": "Faça duplo clique na duração ou toque no lápis.",
+    "fertility": "Pontuação de fertilidade: {percent}",
+    "previousWindow": "Ciclo anterior",
+    "nextWindow": "Ciclo seguinte",
+    "thisWindow": "Ciclo atual / próximo",
+    "laterWindow": "Daqui a {count} ciclos",
+    "fertilityExplanation": "Estas estimativas usam dados de gravidez de 221 mulheres que estavam a tentar engravidar e tinham deixado de usar contraceção. Registavam diariamente se tinham tido relações sexuais. Li, Wilcox e Dunson (2015, tabela 3) usaram um modelo estatístico para estimar a probabilidade de uma gravidez clínica após uma única relação num determinado dia do ciclo. Isto não significa que as mulheres tivessem uma relação todos os dias.\n\nO estudo não registou se a ejaculação ocorreu dentro da vagina. Por isso, estes valores não estimam o risco com o coito interrompido.\n\nO calendário desloca a curva do estudo para o dia da ovulação calculado ou para o dia do ciclo que definires. É uma aproximação, não uma previsão pessoal validada. Os dias anteriores ao início da tabela usam o seu primeiro valor. As percentagens são estimativas populacionais, não probabilidades pessoais nem um método contracetivo.",
+    "fertilityQuestion": "Como são calculadas as percentagens de fertilidade?",
+    "fertilityTooltip": "Uma pontuação maior indica maior fertilidade estimada nesse dia. Baseia-se em dados de gravidez de mulheres que tentavam engravidar sem contraceção. Consulta os detalhes nas perguntas frequentes."
+  }
+}

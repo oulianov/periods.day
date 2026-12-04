@@ -1,0 +1,17 @@
+{
+  "name": "periods.day — Private menstrual cycle tracker",
+  "short_name": "periods.day",
+  "description": "Track your menstrual cycle privately and share it with people you trust.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f5",
+  "theme_color": "#fbf8f5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

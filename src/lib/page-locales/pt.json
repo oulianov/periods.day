@@ -1,0 +1,374 @@
+{
+  "navigation": {
+    "title": "O que gostarias de compreender?",
+    "home": "Calendário menstrual privado"
+  },
+  "estimates": {
+    "highest": "Pico de fertilidade estimado",
+    "possible": "Fertilidade estimada mais alta",
+    "lower": "Fertilidade estimada mais baixa",
+    "highestBody": "O modelo situa a ovulação perto destes dias. Não a pode confirmar nem calcular a probabilidade de gravidez após uma relação sexual.",
+    "possibleBody": "Estes dias podem anteceder a ovulação, quando os espermatozoides conseguem sobreviver vários dias. O período fértil real pode mudar.",
+    "lowerBody": "Uma fertilidade estimada mais baixa não significa ausência de risco de gravidez. As previsões do calendário não identificam dias seguros.",
+    "fertileWindow": "Período fértil estimado",
+    "ovulation": "Ovulação estimada",
+    "phaseDescriptions": {
+      "menstrual": "A menstruação marca o início do ciclo.",
+      "follicular": "Esta fase vai do início do ciclo até à ovulação.",
+      "ovulatory": "O calendário estima a ovulação por volta destes dias.",
+      "luteal": "Esta fase segue-se à ovulação. Algumas pessoas têm sintomas pré-menstruais."
+    }
+  },
+  "pages": {
+    "pregnancy-risk": {
+      "slug": "risco-gravidez-relacao-desprotegida",
+      "label": "Posso estar grávida?",
+      "meta": {
+        "title": "Risco de gravidez após sexo desprotegido | periods.day",
+        "description": "A relação desprotegida foi perto dos dias férteis? Explora estimativas do ciclo, contraceção de emergência e quando fazer um teste. Em privado, sem conta."
+      },
+      "hero": {
+        "title": "Posso estar grávida após uma relação desprotegida?",
+        "body": "Revê os teus dias férteis estimados e compreende os próximos passos. Um calendário não pode confirmar nem excluir uma gravidez."
+      },
+      "calendar": {
+        "title": "As datas da tua menstruação",
+        "instruction": "Toca em cada dia em que sangraste para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Começa pela última menstruação",
+        "emptyBody": "Introduz os dias de sangramento, não a data da relação. Depois, consulta essa data no calendário."
+      },
+      "context": "Isto é uma estimativa do ciclo, não um teste de gravidez. As relações fora dos dias destacados também podem resultar numa gravidez.",
+      "howTo": {
+        "title": "Compreende as datas e os limites",
+        "steps": [
+          { "title": "Introduz os dias de menstruação", "body": "Marca cada dia da última menstruação. As menstruações anteriores ajudam a personalizar o modelo, mas não lhe dão certezas." },
+          { "title": "Revê a data da relação", "body": "Vai a esse mês e passa o cursor pela data ou mantém-na premida para veres a fase estimada. O resumo do ciclo refere-se a hoje." },
+          { "title": "Planeia um teste de gravidez", "body": "Faz o teste a partir do primeiro dia de atraso menstrual. Se não souberes quando a menstruação é esperada, faz o teste pelo menos 21 dias após a relação desprotegida mais recente." }
+        ]
+      },
+      "faq": {
+        "title": "Dúvidas após uma relação desprotegida",
+        "body": "O que as datas do ciclo podem indicar e quando pedir ajuda.",
+        "items": [
+          { "question": "O que devo fazer se tive uma relação desprotegida recentemente?", "answer": "Se foi nos últimos 5 dias, pede já aconselhamento numa farmácia ou serviço de saúde sexual sobre contraceção de emergência. As opções e os prazos variam; quanto mais cedo, melhor. Não esperes por esta estimativa. Mesmo que tenha passado mais tempo, procura aconselhamento.", "sourceLabel": "Orientações sobre contraceção de emergência" },
+          { "question": "Este calendário pode dizer-me se estou grávida?", "answer": "Não. O calendário estima as fases a partir das datas da menstruação. Não sabe quando ovulaste realmente, se houve fecundação ou se estás grávida. Usa um teste de gravidez no momento adequado." },
+          { "question": "Posso engravidar fora do período fértil?", "answer": "Sim. A ovulação pode mudar, mesmo com ciclos regulares, e os espermatozoides podem sobreviver vários dias. Um dia com fertilidade estimada mais baixa não exclui uma gravidez." },
+          { "question": "Quando devo fazer um teste de gravidez?", "answer": "A partir do primeiro dia de atraso menstrual ou, se não souberes quando a menstruação é esperada, pelo menos 21 dias após a relação desprotegida mais recente. Um resultado negativo precoce pode ter de ser repetido. Procura aconselhamento médico se a menstruação continuar sem aparecer." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "ela-esta-gravida",
+      "label": "Ela está grávida?",
+      "meta": {
+        "title": "Ela está grávida? Ciclo e próximos passos | periods.day",
+        "description": "Preocupado após sexo desprotegido? Explora as datas que a tua parceira decide partilhar, os limites das estimativas, contraceção de emergência e testes."
+      },
+      "hero": {
+        "title": "Ela está grávida?",
+        "body": "Compreendam as datas em conjunto, usando apenas as que ela decide partilhar."
+      },
+      "calendar": {
+        "title": "As datas da menstruação que ela partilhou",
+        "instruction": "Toca em cada dia em que ela sangrou para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Começa pelas datas que ela partilha",
+        "emptyBody": "Pede-lhe as datas da menstruação ou abre uma ligação do ciclo que ela te enviou."
+      },
+      "context": "As datas partilhadas dão contexto, não um resultado de gravidez. As decisões sobre os cuidados de saúde dela continuam a ser dela.",
+      "howTo": {
+        "title": "Lidem com a preocupação em conjunto",
+        "steps": [
+          { "title": "Pergunta, não pressuponhas", "body": "Usa apenas as datas da menstruação que ela aceita partilhar. Introduz os dias de sangramento, não o dia em que tiveram relações." },
+          { "title": "Explora esse dia", "body": "Passa o cursor pela data da relação ou mantém-na premida para veres a fase estimada. Fertilidade mais baixa não é sinal de segurança; o resumo mostra hoje." },
+          { "title": "Apoia o próximo passo", "body": "Ajuda-a a obter aconselhamento ou um teste, se ela quiser. O teste pode ser feito desde o primeiro dia de atraso ou, se a data esperada for desconhecida, pelo menos 21 dias após a relação desprotegida mais recente." }
+        ]
+      },
+      "faq": {
+        "title": "Dúvidas sobre gravidez, partilhadas com respeito",
+        "body": "Respostas práticas para parceiros após uma relação desprotegida.",
+        "items": [
+          { "question": "Como posso ajudá-la se tivemos uma relação desprotegida recentemente?", "answer": "Relação desprotegida nos últimos 5 dias? Falem rapidamente sobre contraceção de emergência com um farmacêutico ou serviço de saúde sexual. As opções e os prazos variam. Não esperem pelo calendário; apoia a escolha dela.", "sourceLabel": "Saber mais sobre contraceção de emergência" },
+          { "question": "Posso saber pelo ciclo dela se ela está grávida?", "answer": "Não. Mesmo datas menstruais exatas não estabelecem o dia preciso da ovulação nem se houve gravidez. O calendário dá contexto; é necessário um teste de gravidez no momento certo." },
+          { "question": "E se retirei antes de ejacular?", "answer": "O coito interrompido pode falhar e não exclui uma gravidez. Se não desejam uma gravidez, procurem rapidamente aconselhamento sobre contraceção de emergência, sem depender das datas do ciclo." },
+          { "question": "Como posso ajudar sem a pressionar?", "answer": "Pergunta que apoio ela quer, escuta e oferece ajuda prática para obter aconselhamento ou um teste. Usa e partilha informações do ciclo apenas com o consentimento dela. As decisões de saúde sobre o corpo dela são dela." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "coito-interrompido-dias-ferteis",
+      "label": "Coito interrompido e dias férteis",
+      "meta": {
+        "title": "Coito interrompido e dias férteis: os riscos | periods.day",
+        "description": "Há dias mais seguros para o coito interrompido? Compreende os dias férteis estimados, as falhas deste método e por que o calendário não é contraceção."
+      },
+      "hero": {
+        "title": "Pensas no coito interrompido? Conhece os limites.",
+        "body": "Explorem os dias férteis estimados em conjunto. Nenhuma data neste calendário torna o coito interrompido fiável ou uma relação desprotegida isenta de risco."
+      },
+      "calendar": {
+        "title": "Explora as fases do ciclo",
+        "instruction": "Toca em cada dia de sangramento para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Começa por compreender o ciclo",
+        "emptyBody": "Usa os dias de menstruação que a tua parceira decide partilhar. Uma fertilidade estimada mais baixa nunca é luz verde para relações desprotegidas."
+      },
+      "context": "Não uses uma estimativa de fertilidade mais baixa para escolher quando confiar no coito interrompido. Usa contraceção se queres evitar uma gravidez.",
+      "howTo": {
+        "title": "Planeiem a intimidade com mais informação",
+        "steps": [
+          { "title": "Usa datas partilhadas", "body": "Introduz dias de menstruação com o consentimento da tua parceira. O modelo destaca fases estimadas do ciclo, não níveis hormonais medidos." },
+          { "title": "Considera a incerteza", "body": "Passa o cursor por uma data ou mantém-na premida para mais contexto. A ovulação pode mudar e os espermatozoides sobreviver vários dias; mais baixo não significa zero." },
+          { "title": "Combinem a proteção", "body": "Conversem sobre contraceção e preservativos. Um calendário não substitui um plano fiável para prevenir a gravidez nem o consentimento ao longo de toda a relação." }
+        ]
+      },
+      "faq": {
+        "title": "Coito interrompido e os chamados dias seguros",
+        "body": "Conhece os limites antes de decidires.",
+        "items": [
+          { "question": "O coito interrompido protege contra a gravidez ou infeções sexualmente transmissíveis?", "answer": "O coito interrompido pode falhar. Nem este método nem o acompanhamento do ciclo protegem de infeções sexualmente transmissíveis; os preservativos reduzem esse risco. Se já houve uma relação desprotegida, procurem rapidamente aconselhamento sobre contraceção de emergência.", "sourceLabel": "Ler sobre métodos de perceção da fertilidade e coito interrompido" },
+          { "question": "Quando é seguro usar o coito interrompido?", "answer": "Nenhuma data do calendário garante que o coito interrompido evite uma gravidez. As previsões menstruais não confirmam a ovulação e o próprio método pode falhar. Usa contraceção se queres evitar uma gravidez." },
+          { "question": "Ter relações durante a menstruação impede uma gravidez?", "answer": "Não. Ciclos mais curtos ou variáveis e a sobrevivência dos espermatozoides podem permitir uma gravidez após relações durante o sangramento. Sangrar não prova que um dia seja seguro." },
+          { "question": "Esta app é um método contracetivo baseado na fertilidade?", "answer": "Não. Os métodos de perceção da fertilidade exigem orientação e acompanhamento específicos, como a temperatura e o muco cervical. Esta app usa apenas datas menstruais e não deve ser usada como contraceção." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "menstruacao-nas-ferias",
+      "label": "Vou ter a menstruação na viagem?",
+      "meta": {
+        "title": "Vou ter a menstruação nas férias? Planeador | periods.day",
+        "description": "A planear férias ou um fim de semana fora? Explora as datas menstruais estimadas, prepara o necessário e deixa margem para mudanças do ciclo. Sem conta."
+      },
+      "hero": {
+        "title": "A menstruação também vai de férias?",
+        "body": "Pensa na próxima viagem, festival ou fim de semana fora. Estima quando a menstruação poderá chegar e prepara a mala com um pouco mais de tranquilidade."
+      },
+      "calendar": {
+        "title": "O teu calendário de menstruação e viagens",
+        "instruction": "Toca em cada dia em que sangraste para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Planeia a partir da última menstruação",
+        "emptyBody": "Adiciona os dias de sangramento recentes. Depois, avança até ao mês das férias para veres se as datas podem coincidir."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Um pouco de preparação antes de partir",
+        "steps": [
+          { "title": "Regista menstruações recentes", "body": "Pode inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os seus planos e continuam a ser estimativas." },
+          { "title": "Consulta as datas da viagem", "body": "Vai ao período da viagem e verifica a menstruação prevista. Passa o cursor por uma data ou mantém-na premida para detalhes; o resumo do ciclo continua a mostrar hoje." },
+          { "title": "Prepara-te e guarda a ligação", "body": "Leva o necessário e deixa alguns dias de margem. Guarda a ligação privada ou adiciona um lembrete menstrual nas opções do calendário." }
+        ]
+      },
+      "faq": {
+        "title": "Menstruação, viagens e fins de semana fora",
+        "body": "Planeia com estimativas sem as tratar como datas fixas.",
+        "items": [
+          { "question": "Como me devo preparar se a menstruação puder coincidir com a minha viagem?", "answer": "As datas previstas podem mudar. Leva os produtos menstruais que preferes mesmo que não haja coincidência de datas e mantém os planos flexíveis. Se a menstruação mudar ou te preocupar, procura aconselhamento médico.", "sourceLabel": "Compreender a menstruação irregular" },
+          { "question": "Posso saber se a menstruação vai coincidir com as férias?", "answer": "Podes ver uma possível coincidência entre as datas da viagem e a menstruação prevista. Não é uma garantia: a duração do ciclo varia e as estimativas mais distantes são menos fiáveis." },
+          { "question": "E se os meus ciclos forem irregulares?", "answer": "Uma média recente pode esconder grandes diferenças na duração dos ciclos. Deixa mais margem, leva produtos menstruais e evita reservar com base numa única data exata. Procura aconselhamento médico se as mudanças te preocuparem." },
+          { "question": "Esta app pode adiar a menstruação para uma viagem?", "answer": "Não. A app apenas estima datas. Se queres discutir a possibilidade de adiar a menstruação, consulta previamente um profissional de saúde qualificado; as opções adequadas dependem do teu historial clínico." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "compreender-o-ciclo-dela",
+      "label": "Compreender o ciclo dela",
+      "meta": {
+        "title": "Síndrome pré-menstrual: compreender o ciclo dela | periods.day",
+        "description": "Conhece as fases do ciclo e possíveis sintomas pré-menstruais. Explora as datas que a tua parceira partilha e como apoiá-la sem pressupor o seu estado de espírito."
+      },
+      "hero": {
+        "title": "Será síndrome pré-menstrual? Começa por conversar.",
+        "body": "O ciclo pode dar contexto, mas não explica como ela se sente. Conhece as fases e pergunta de que apoio ela precisa."
+      },
+      "calendar": {
+        "title": "O ciclo dela, partilhado por escolha",
+        "instruction": "Toca em cada dia em que ela sangrou para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Deixa-a escolher o que partilhar",
+        "emptyBody": "Abre uma ligação que ela te envie ou adiciona dias de menstruação com o consentimento dela. O calendário estima fases, não emoções."
+      },
+      "context": "Os sintomas pré-menstruais podem surgir antes da menstruação, mas variam. O que ela sente merece respeito em qualquer fase estimada.",
+      "howTo": {
+        "title": "Transforma a informação em atenção",
+        "steps": [
+          { "title": "Respeita a privacidade dela", "body": "Usa apenas as datas que ela decide partilhar. Uma ligação privada do ciclo contém informação sensível; não a reencaminhes sem autorização." },
+          { "title": "Aprende sem fazer suposições", "body": "Lê as explicações das fases. Os sintomas pré-menstruais podem surgir antes do sangramento, mas nem todas as pessoas os vivem da mesma forma." },
+          { "title": "Pergunta o que ajudaria", "body": "Escuta a experiência dela e oferece apoio prático. Deixa-a decidir se quer registar sintomas ou falar com um profissional de saúde." }
+        ]
+      },
+      "faq": {
+        "title": "Compreender a parceira para além do calendário",
+        "body": "Conhecer o ciclo deve apoiar a comunicação, não substituí-la.",
+        "items": [
+          { "question": "Um calendário pode explicar o estado de espírito dela ou diagnosticar a síndrome pré-menstrual?", "answer": "Um calendário não explica por que alguém está zangado nem diagnostica síndrome pré-menstrual. Escuta sem desvalorizar as preocupações dela. Se os sintomas afetarem a vida diária, apoia-a a procurar cuidados se ela quiser.", "sourceLabel": "Saber mais sobre sintomas pré-menstruais e apoio" },
+          { "question": "Ela está zangada por causa da menstruação?", "answer": "Não podes sabê-lo pelas datas do ciclo. As emoções têm muitas causas e merecem ser ouvidas. Algumas pessoas têm sintomas pré-menstruais antes da menstruação, mas isso não é motivo para desvalorizar o que a tua parceira diz." },
+          { "question": "Quando surgem os sintomas pré-menstruais?", "answer": "A síndrome pré-menstrual descreve sintomas nas semanas anteriores à menstruação. A experiência varia entre pessoas e ciclos. Um calendário não a pode diagnosticar; registar sintomas durante pelo menos dois ciclos pode ajudar um profissional de saúde a avaliar um padrão." },
+          { "question": "Como posso apoiá-la de forma útil?", "answer": "Pergunta, escuta e respeita a resposta. Oferece o apoio que ela quer, seja ajuda prática, espaço ou companhia. Se os sintomas afetarem a vida diária, incentiva o acesso a cuidados sem decidir por ela." }
+        ]
+      }
+    },
+    "period-calculator": {
+      "slug": "calculadora-menstrual-online",
+      "label": "Calculadora do ciclo menstrual online",
+      "meta": {
+        "title": "Calculadora gratuita do ciclo menstrual e da menstruação | periods.day",
+        "description": "Calculadora gratuita do ciclo menstrual online. Calcula a duração do ciclo, datas estimadas da menstruação e fases do ciclo a partir dos dias de sangramento registados."
+      },
+      "hero": {
+        "title": "Calculadora gratuita do ciclo menstrual online",
+        "body": "Estimativa das próximas datas de menstruação, da duração e das fases do ciclo a partir dos dias de sangramento registados. Os registos ficam na ligação privada."
+      },
+      "calendar": {
+        "title": "Estimativa das datas de menstruação",
+        "instruction": "Toca em cada dia de sangramento para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Introdução das datas de sangramento menstrual",
+        "emptyBody": "Os dias de sangramento registados constituem os dados de entrada. Os episódios menstruais anteriores ajudam a estimar a duração do ciclo a partir dos intervalos entre datas de início."
+      },
+      "context": "As datas estimadas são aproximadas. Este modelo de calendário não mede a ovulação, não diagnostica condições clínicas nem substitui a contraceção.",
+      "howTo": {
+        "title": "Como funciona a estimativa do ciclo menstrual",
+        "steps": [
+          { "title": "Registo das datas de menstruação", "body": "Cada dia de sangramento registado contribui para o histórico menstrual. Os intervalos entre os inícios das menstruações servem de base à estimativa da duração do ciclo." },
+          { "title": "Consulta das datas calculadas", "body": "O resumo mostra a fase estimada para a data atual. Os meses do calendário e as informações de cada data mostram o sangramento registado e as fases previstas do ciclo." },
+          { "title": "Guardar ou atualizar um cálculo", "body": "A ligação privada conserva as datas introduzidas. Novos registos de sangramento atualizam as estimativas; a exportação para o calendário permite criar lembretes para eventos previstos." }
+        ]
+      },
+      "faq": {
+        "title": "Calculadora do ciclo menstrual: método e limitações",
+        "body": "Dados de entrada, método de cálculo, datas estimadas e privacidade.",
+        "items": [
+          { "question": "Como funciona esta calculadora gratuita do ciclo menstrual online?", "answer": "A calculadora obtém a duração do ciclo a partir dos intervalos entre os inícios das menstruações registadas, atribuindo maior peso aos intervalos recentes utilizáveis. Sem um intervalo utilizável, recorre a uma referência de 28 dias. A duração do sangramento é de cinco dias por predefinição até haver episódios concluídos suficientes nos registos." },
+          { "question": "Qual é a precisão das datas de menstruação calculadas?", "answer": "Os resultados são aproximados, não datas exatas. As variações normais do ciclo, o stress e a contraceção hormonal podem alterar os padrões de sangramento. Durações de ciclo variáveis e projeções mais distantes no futuro reduzem a certeza.", "sourceLabel": "Variações do ciclo menstrual (NHS)" },
+          { "question": "Que datas contam como dados de entrada?", "answer": "Pode inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os seus planos e continuam a ser estimativas." },
+          { "question": "Esta estimativa menstrual pode confirmar a ovulação ou prevenir uma gravidez?", "answer": "Não. As estimativas do calendário não medem a ovulação, não identificam dias seguros nem determinam a existência de uma gravidez. Esta ferramenta online não é um método contracetivo, um teste de gravidez ou um dispositivo de diagnóstico." },
+          { "question": "A calculadora é gratuita e onde ficam guardados os registos?", "answer": "A calculadora do ciclo menstrual é gratuita e não exige conta. As datas registadas são codificadas na ligação privada, sem dados guardados numa conta nem no armazenamento do navegador. Qualquer pessoa com a ligação completa pode ler os registos." }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Idioma da calculadora" },
+        "header": { "share": "Partilhar ligação do cálculo" },
+        "calendar": {
+          "logged": "Menstruação registada",
+          "loggedMeaning": "Dias de sangramento menstrual registados",
+          "periodLegend": "Menstruação",
+          "predictedPeriod": "Menstruação estimada",
+          "bleedingLogged": "Dias de sangramento registados",
+          "cycleLength": "Duração do ciclo",
+          "bleedLength": "Duração da menstruação",
+          "addHistory": "Registos completos de pelo menos duas menstruações permitem uma estimativa baseada nos intervalos dos ciclos registados.",
+          "notEnoughData": "Dados menstruais insuficientes"
+        },
+        "reminder": {
+          "action": "Exportar para o calendário",
+          "chooserTitle": "Exportar datas estimadas",
+          "optionsLabel": "Tipo de evento",
+          "linkLabel": "Abrir cálculo",
+          "neutral": {
+            "title": "Menstruação estimada",
+            "description": "Datas estimadas de sangramento menstrual. Novos registos podem alterar a previsão."
+          }
+        },
+        "privacy": {
+          "title": "Nenhum dado armazenado.",
+          "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os seus registos existem apenas num link que pode partilhar. Mais ninguém pode editar os seus registos.",
+          "warning": "Qualquer pessoa com a ligação completa pode ler os registos. Os dados são codificados, não encriptados. Os registos menstruais só devem ser introduzidos ou partilhados com o consentimento da pessoa a quem pertencem."
+        },
+        "maker": {
+          "title": "Sobre esta calculadora gratuita online",
+          "body": "O periods.day estima o calendário do ciclo menstrual a partir das datas de sangramento registadas. O modelo calcula a duração do ciclo, a menstruação prevista e as fases aproximadas do ciclo; não mede hormonas nem estabelece um diagnóstico clínico."
+        },
+        "navigation": {
+          "title": "Outras ferramentas do ciclo",
+          "labels": {
+            "tracker": "Calendário privado do ciclo",
+            "pregnancy-risk": "Risco de gravidez após sexo desprotegido",
+            "partner-pregnancy": "Datas de gravidez para parceiros",
+            "safer-sex": "Coito interrompido e dias férteis",
+            "holiday": "Menstruação e viagens",
+            "partner-cycle": "Fases do ciclo e apoio à parceira",
+            "period-calculator": "Calculadora do ciclo menstrual online",
+            "body-planner": "O planeador do meu corpo"
+          }
+        }
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "O planeador do meu corpo",
+      "meta": {
+        "title": "O planeador do meu corpo | periods.day",
+        "description": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+      },
+      "hero": {
+        "title": "Planeie os seus dias ao ritmo do seu corpo.",
+        "body": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+      },
+      "calendar": {
+        "title": "O planeador do meu corpo",
+        "instruction": "Toca em cada dia em que sangraste para o adicionar ou remover"
+      },
+      "tracker": {
+        "emptyTitle": "Toca numa data do calendário para começar",
+        "emptyBody": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+      },
+      "context": "",
+      "howTo": {
+        "title": "O planeador do meu corpo",
+        "steps": [
+          {
+            "title": "Dias de menstruação",
+            "body": "Toca em cada dia em que sangraste. Adiciona menstruações anteriores para uma estimativa mais pessoal."
+          },
+          {
+            "title": "Duração estimada do ciclo",
+            "body": "Faça duplo clique na duração ou toque no lápis."
+          },
+          {
+            "title": "Lembrar-me",
+            "body": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Perguntas frequentes",
+        "body": "O que o periods.day estima, onde ficam os teus dados e o que os resultados podem — e não podem — dizer-te.",
+        "items": [
+          {
+            "question": "Como é que o periods.day estima o meu ciclo?",
+            "answer": "O periods.day usa os dias de menstruação que introduzes para estimar em que fase do ciclo poderás estar. Quanto mais menstruações passadas acrescentares, mais a estimativa se adapta ao teu ritmo. Continua a ser apenas uma estimativa."
+          },
+          {
+            "question": "Como são armazenados os dados do meu ciclo?",
+            "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no seu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os seus registos. As alterações não são sincronizadas. Se adicionar ou alterar dados, precisa de partilhar um novo link para enviar a versão atualizada."
+          },
+          {
+            "question": "Posso usar o periods.day como método contracetivo?",
+            "answer": "Não. As previsões do calendário não identificam dias seguros nem substituem a contraceção. O ciclo pode mudar e uma gravidez é possível fora do período fértil previsto."
+          },
+          {
+            "question": "O que significa período fértil?",
+            "answer": "É uma estimativa dos dias em que uma gravidez é mais provável. Segundo o ACOG, esse período vai aproximadamente dos cinco dias anteriores à ovulação até ao dia seguinte. A própria ovulação pode mudar de um ciclo para outro."
+          },
+          {
+            "question": "E se os meus ciclos forem irregulares?",
+            "answer": "As previsões são menos fiáveis quando a duração do ciclo varia. Regista todos os dias de várias menstruações para obter estimativas mais pessoais e fala com um profissional de saúde se estiveres preocupada com o teu ciclo."
+          },
+          {
+            "question": "O que acontece quando partilho a ligação?",
+            "answer": "A ligação completa inclui as datas e o objetivo que introduziste. Quem a recebe vê a mesma estimativa e pode alterá-la no seu próprio navegador. Trata a ligação como informação privada: os dados são codificados, não encriptados."
+          }
+        ]
+      }
+    }
+  }
+}

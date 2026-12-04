@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Calendario mestruale privato | periods.day",
+    "description": "Registra le mestruazioni, stima le fasi del ciclo e i giorni fertili. Condividi un link privato con chi vuoi. Senza account, cookie o dati salvati."
+  },
+  "banner": {
+    "prompt": "Scegli la tua lingua.",
+    "continue": "Continua",
+    "dismiss": "Chiudi il suggerimento sulla lingua",
+    "select": "Scegli la lingua"
+  },
+  "header": {
+    "descriptor": "Il tuo ciclo, in privato",
+    "language": "Lingua",
+    "share": "Condividi un link con i giorni di mestruazione registrati, il tuo obiettivo e le durate impostate.",
+    "shareMessage": "Ecco il mio ciclo attuale",
+    "shareWebsite": "Condividi un link a questa pagina.",
+    "mobileShare": "Condividi",
+    "copied": "Link copiato",
+    "shareWarning": "Chiunque abbia il link completo può vedere le registrazioni. Condividilo solo con persone di fiducia."
+  },
+  "hero": {
+    "title": "Segui il tuo ciclo mestruale. In privato.",
+    "body": "Segui il tuo ciclo e condividilo con le persone che scegli. Non con gli inserzionisti.",
+    "noAccount": "Nessun account",
+    "noStorage": "Nessun dato salvato",
+    "oneLink": "Link condivisibile"
+  },
+  "goal": {
+    "label": "Il tuo obiettivo",
+    "conceive": "Voglio figli",
+    "avoid": "Non voglio figli",
+    "neutral": "Nessuno",
+    "conceiveMode": {
+      "highest": "Probabilità di concepimento: alta",
+      "possible": "Probabilità di concepimento: media",
+      "lower": "Probabilità di concepimento: bassa",
+      "body": "I giorni evidenziati sono il periodo stimato più favorevole al concepimento.",
+      "fertileWindow": "Il momento migliore per provare",
+      "fertileLegend": "Finestra di concepimento"
+    },
+    "avoidMode": {
+      "highest": "Probabilità di gravidanza: alta",
+      "possible": "Probabilità di gravidanza: media",
+      "lower": "Probabilità di gravidanza: bassa",
+      "body": "Questa stima non identifica giorni sicuri e non sostituisce la contraccezione.",
+      "fertileWindow": "Maggiore probabilità di gravidanza",
+      "fertileLegend": "Periodo a rischio di gravidanza"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Tocca una data sul calendario per iniziare",
+    "emptyBody": "Tocca ogni giorno delle ultime mestruazioni. Aggiungi un ciclo precedente per una stima più personale.",
+    "dayOf": "Giorno {day} di circa {length}",
+    "projected": "In base alle ultime mestruazioni",
+    "highest": "Fertilità: alta",
+    "possible": "Fertilità: media",
+    "lower": "Fertilità: bassa",
+    "highestBody": "L’ovulazione è probabilmente vicina.",
+    "possibleBody": "Gli spermatozoi possono sopravvivere per diversi giorni prima dell’ovulazione.",
+    "lowerBody": "Bassa non significa zero: il ciclo può cambiare.",
+    "phaseLabel": "Fase {phase}",
+    "currentPhase": "Fase attuale: {phase}",
+    "endOfBleeding": "Fine delle mestruazioni: {date}",
+    "nextBleeding": "Prossime mestruazioni: {date}",
+    "nextPeriod": "Prossime mestruazioni",
+    "fertileWindow": "Finestra fertile"
+  },
+  "reminder": {
+    "action": "Ricordamelo",
+    "chooserTitle": "Aggiungi al calendario",
+    "dismiss": "Chiudi le opzioni del calendario",
+    "downloadFile": "Scarica il file del calendario",
+    "googleCalendar": "Google Calendar",
+    "linkLabel": "Apri la tua mappa privata del ciclo",
+    "options": {
+      "neutral": "Mestruazioni",
+      "conceive": "Prossimo periodo di alta fertilità",
+      "avoid": "Prossimo periodo di bassa fertilità"
+    },
+    "optionsLabel": "Ricordami",
+    "conceive": {
+      "title": "Periodo di massima fertilità",
+      "description": "Giorni di fertilità massima stimata. Le date possono cambiare aggiungendo altri cicli."
+    },
+    "avoid": {
+      "title": "Periodo di bassa fertilità",
+      "description": "Giorni di fertilità più bassa stimata. Bassa non significa zero e questa stima non sostituisce la contraccezione."
+    },
+    "neutral": {
+      "title": "Mestruazioni",
+      "description": "Giorni di sanguinamento previsti. Le date possono cambiare aggiungendo altri cicli."
+    }
+  },
+  "calendar": {
+    "title": "Giorni delle mestruazioni",
+    "instruction": "Tocca ogni giorno di sanguinamento per aggiungerlo o rimuoverlo",
+    "logged": "Mestruazioni registrate",
+    "loggedMeaning": "Giorni di sanguinamento che hai inserito",
+    "periodLegend": "Mestruazioni",
+    "predictedPeriod": "Mestruazioni previste",
+    "fertile": "Finestra fertile",
+    "ovulation": "Ovulazione",
+    "menstruationWindow": "Mestruazioni",
+    "lowFertilityWindow": "Periodo di bassa fertilità",
+    "highFertilityWindow": "Periodo di alta fertilità",
+    "highestFertilityWindow": "Periodo di massima fertilità",
+    "bleedingLogged": "Giorni registrati",
+    "recentCycleEstimate": "Stima recente del ciclo",
+    "cycleLength": "Durata del ciclo",
+    "logs": "Giorni delle mestruazioni registrati: {count}",
+    "today": "Oggi",
+    "previousMonth": "Mese precedente",
+    "nextMonth": "Mese successivo",
+    "baseline": "Riferimento di 28 giorni",
+    "average": "Stima recente: {days} giorni",
+    "addHistory": "Registra tutti i giorni di almeno due mestruazioni per personalizzare le stime.",
+    "bleedLength": "Durata delle mestruazioni",
+    "days": "{count} giorni",
+    "dayForms": {
+      "one": "{count} giorno",
+      "other": "{count} giorni"
+    },
+    "estimatedFromData": "Mestruazioni considerate: {count}",
+    "notEnoughData": "Aggiungi giorni per ottenere una stima",
+    "clear": "Cancella",
+    "monthLabel": "Mese",
+    "yearLabel": "Anno",
+    "history": {
+      "title": "Storico dei cicli",
+      "measured": "Intervallo registrato",
+      "estimated": "Ciclo stimato",
+      "phaseEstimates": "Le durate delle fasi sono stime.",
+      "gap": "Questo intervallo può includere cicli non registrati."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Mestruale",
+      "description": "Iniziano le mestruazioni e potresti avere meno energia."
+    },
+    "follicular": {
+      "label": "Follicolare",
+      "description": "Gli estrogeni aumentano e potresti iniziare a sentirti più energica."
+    },
+    "ovulatory": {
+      "label": "Ovulatoria",
+      "description": "L’ovulazione e il picco di fertilità sono più probabili in questo momento."
+    },
+    "luteal": {
+      "label": "Luteale",
+      "description": "Il progesterone aumenta e possono comparire sintomi premestruali."
+    }
+  },
+  "howTo": {
+    "title": "Come usare periods.day",
+    "steps": [
+      {
+        "title": "Inserisci i giorni delle mestruazioni",
+        "body": "Tocca ogni giorno di sanguinamento. Aggiungi le mestruazioni precedenti per una stima più personale."
+      },
+      {
+        "title": "Scopri il tuo ciclo e condividi il link",
+        "body": "Guarda la fase stimata, la finestra fertile e le prossime mestruazioni, poi condividi il link con una persona di fiducia."
+      },
+      {
+        "title": "Conserva il link per aggiornarlo",
+        "body": "Salva il link tra i preferiti o conservalo per tornare e aggiungere nuovi giorni. periods.day non lo salva per te."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Nessun dato memorizzato.",
+    "body": "periods.day non usa account, cookie o strumenti di analisi e non salva dati sul ciclo. Le tue registrazioni esistono solo in un link che puoi condividere. Nessun altro può modificarle."
+  },
+  "maker": {
+    "title": "Per chi è questo sito?",
+    "body": "periods.day è per chiunque voglia capire un ciclo mestruale, il proprio o quello di una persona cara. Esiste perché monitorare il ciclo non dovrebbe richiedere un account né consegnare i propri dati sanitari agli inserzionisti. Se trovi utile questo sito, condividilo pure!"
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "body": "Cosa stima periods.day, dove si trovano i tuoi dati e cosa possono — e non possono — dirti i risultati.",
+    "items": [
+      {
+        "question": "Come fa periods.day a stimare il mio ciclo?",
+        "answer": "periods.day usa i giorni delle mestruazioni che inserisci per stimare in quale fase del ciclo potresti trovarti. Più mestruazioni passate aggiungi, più la stima si adatta al tuo ritmo. Resta comunque una stima.\n\nBasiamo le nostre stime sullo studio",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Come vengono conservati i dati del mio ciclo?",
+        "answer": "Le date delle mestruazioni, il tuo obiettivo e le durate impostate sono codificati nel link e letti nel browser. periods.day non li salva. Ogni link è una copia indipendente: chi lo riceve può modificare la propria copia, ma non le tue registrazioni. Le modifiche non vengono sincronizzate. Se aggiungi o modifichi dati, devi condividere un nuovo link per inviare la versione aggiornata."
+      },
+      {
+        "question": "Posso usare periods.day come metodo contraccettivo?",
+        "answer": "No. Le previsioni del calendario non identificano giorni sicuri e non sostituiscono la contraccezione. Il ciclo può cambiare e una gravidanza è possibile anche fuori dalla finestra fertile prevista."
+      },
+      {
+        "question": "Cosa significa finestra fertile?",
+        "answer": "È una stima dei giorni in cui una gravidanza è più probabile. Secondo ACOG, il periodo fertile va all’incirca dai cinque giorni prima dell’ovulazione al giorno dopo. Anche l’ovulazione può spostarsi da un ciclo all’altro."
+      },
+      {
+        "question": "E se il mio ciclo è irregolare?",
+        "answer": "Le previsioni sono meno affidabili se la durata del ciclo cambia. Registra tutti i giorni di più mestruazioni per stime più personali e rivolgiti a un professionista sanitario se il tuo ciclo ti preoccupa."
+      },
+      {
+        "question": "Cosa succede quando condivido il link?",
+        "answer": "Il link completo contiene le date e l’obiettivo che hai inserito. Chi lo riceve vede la stessa stima e può modificarla nel proprio browser. Considera il link un’informazione privata: i dati sono codificati, non crittografati."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Leggi le indicazioni ACOG sulla fertilità"
+  },
+  "planner": {
+    "ovulationDay": "Giorno di ovulazione",
+    "cycleDay": "Giorno {day}",
+    "edit": "Modifica",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "automatic": "Usa il valore calcolato",
+    "editHint": "Fai doppio clic sulla durata o tocca la matita.",
+    "fertility": "Punteggio di fertilità: {percent}",
+    "previousWindow": "Ciclo precedente",
+    "nextWindow": "Ciclo successivo",
+    "thisWindow": "Ciclo attuale / prossimo",
+    "laterWindow": "Tra {count} cicli",
+    "fertilityExplanation": "Queste stime usano i dati sulle gravidanze di 221 donne che cercavano attivamente un figlio e avevano smesso di usare contraccettivi. Ogni giorno annotavano se avevano avuto rapporti. Li, Wilcox e Dunson (2015, tabella 3) hanno usato un modello statistico per stimare la probabilità di una gravidanza clinica dopo un solo rapporto in un determinato giorno del ciclo. Questo non significa che le donne avessero un rapporto ogni giorno.\n\nLo studio non registrava se l’eiaculazione fosse avvenuta in vagina. Questi valori non stimano quindi il rischio con il coito interrotto.\n\nIl calendario sposta la curva dello studio sul giorno di ovulazione calcolato o sul giorno del ciclo che imposti. È un’approssimazione, non una previsione personale validata. I giorni precedenti all’inizio della tabella usano il suo primo valore. Le percentuali sono stime di popolazione, non probabilità personali né un metodo contraccettivo.",
+    "fertilityQuestion": "Come vengono calcolate le percentuali di fertilità?",
+    "fertilityTooltip": "Un punteggio più alto indica una maggiore fertilità stimata quel giorno. Si basa sui dati di gravidanza di donne che cercavano un figlio senza contraccezione. I dettagli sono nelle FAQ."
+  }
+}

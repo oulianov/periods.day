@@ -1,0 +1,374 @@
+{
+  "navigation": {
+    "title": "What would you like to understand?",
+    "home": "Private cycle tracker"
+  },
+  "estimates": {
+    "highest": "Estimated peak fertility",
+    "possible": "Estimated higher fertility",
+    "lower": "Estimated lower fertility",
+    "highestBody": "The model places ovulation near these days. It cannot confirm ovulation or calculate the chance of pregnancy from sex.",
+    "possibleBody": "These days may fall before ovulation, when sperm can survive for several days. Actual fertile timing can shift.",
+    "lowerBody": "Lower estimated fertility does not mean no pregnancy risk. Calendar predictions cannot identify safe days.",
+    "fertileWindow": "Estimated fertile window",
+    "ovulation": "Estimated ovulation",
+    "phaseDescriptions": {
+      "menstrual": "Bleeding marks the start of a cycle.",
+      "follicular": "This phase runs from the start of the cycle towards ovulation.",
+      "ovulatory": "The calendar estimates ovulation around these days.",
+      "luteal": "This phase follows ovulation. Some people have premenstrual symptoms."
+    }
+  },
+  "pages": {
+    "pregnancy-risk": {
+      "slug": "pregnancy-risk-after-unprotected-sex",
+      "label": "Could I be pregnant?",
+      "meta": {
+        "title": "Pregnancy Risk After Unprotected Sex | periods.day",
+        "description": "Was unprotected sex near your fertile window? Explore estimated cycle timing, emergency contraception and when to test. Private, with no account."
+      },
+      "hero": {
+        "title": "Could I be pregnant after unprotected sex?",
+        "body": "Look back at your estimated fertile days and understand your next steps. A calendar cannot confirm or rule out pregnancy."
+      },
+      "calendar": {
+        "title": "Your period dates",
+        "instruction": "Tap every day you bled to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Start with your last period",
+        "emptyBody": "Enter your bleeding days, not the date of sex. Then explore that date on the calendar."
+      },
+      "context": "This is cycle timing, not a pregnancy test. Sex outside the highlighted days can still lead to pregnancy.",
+      "howTo": {
+        "title": "Understand the timing. Know the limits.",
+        "steps": [
+          { "title": "Enter period days", "body": "Mark each day of your last period. Earlier periods help personalize the model, but cannot make it certain." },
+          { "title": "Look back at the date of sex", "body": "Navigate to that month, then hover or hold the date for an estimated phase. The cycle summary shows today." },
+          { "title": "Plan a pregnancy test", "body": "Test from the first day of a missed period. If you do not know when it is due, test at least 21 days after the most recent unprotected sex." }
+        ]
+      },
+      "faq": {
+        "title": "Questions after unprotected sex",
+        "body": "What cycle timing can tell you, and when to get help.",
+        "items": [
+          { "question": "What should I do after recent unprotected sex?", "answer": "If it was within the last 5 days, ask a pharmacist or sexual-health service about emergency contraception now. Options and time limits vary; sooner is better. Do not wait for this estimate. If it was longer ago, still seek advice.", "sourceLabel": "Emergency contraception guidance" },
+          { "question": "Can this tell me whether I am pregnant?", "answer": "No. The calendar estimates timing from period dates. It does not know when you actually ovulated, whether fertilization occurred, or whether you are pregnant. Use a pregnancy test at the appropriate time." },
+          { "question": "Can I get pregnant outside the fertile window?", "answer": "Yes. Ovulation can shift, even with regular cycles, and sperm can survive for several days. A predicted lower-fertility day does not rule out pregnancy." },
+          { "question": "When should I take a pregnancy test?", "answer": "From the first day of a missed period, or at least 21 days after the most recent unprotected sex if you do not know when your period is due. An early negative result may need repeating. Seek medical advice if your period remains absent." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "is-she-pregnant",
+      "label": "Is she pregnant?",
+      "meta": {
+        "title": "Is She Pregnant? Timing & Next Steps | periods.day",
+        "description": "Worried after unprotected sex? Explore cycle dates your partner chooses to share, the limits of fertility estimates, emergency contraception and testing."
+      },
+      "hero": {
+        "title": "Is she pregnant?",
+        "body": "Understand the timing together, using dates she chooses to share."
+      },
+      "calendar": {
+        "title": "Period dates she shared",
+        "instruction": "Tap every day she bled to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Start with dates she shares",
+        "emptyBody": "Ask for her period dates, or open a cycle link she sent."
+      },
+      "context": "Shared cycle dates offer context, not a pregnancy result. Decisions about her healthcare remain hers.",
+      "howTo": {
+        "title": "Work through the worry together",
+        "steps": [
+          { "title": "Ask, do not assume", "body": "Use only period dates she agrees to share. Enter bleeding days, not the day you had sex." },
+          { "title": "Explore that day", "body": "Hover or hold the date of sex to see its estimated phase. A lower-fertility label is not an all-clear; the summary shows today." },
+          { "title": "Support the next step", "body": "Help arrange advice or a test if she wants. Test from a missed period, or at least 21 days after the most recent unprotected sex if the due date is unknown." }
+        ]
+      },
+      "faq": {
+        "title": "Pregnancy worries, shared responsibly",
+        "body": "Practical answers for partners after unprotected sex.",
+        "items": [
+          { "question": "How can I help after recent unprotected sex?", "answer": "Unprotected sex within the last 5 days? Discuss emergency contraception promptly with her and a pharmacist or sexual-health service. Options and time limits vary. Do not wait for the calendar; support her choice.", "sourceLabel": "Learn about emergency contraception" },
+          { "question": "Can I tell if she is pregnant from her cycle?", "answer": "No. Even accurate period dates do not establish the exact day of ovulation or whether pregnancy occurred. A calendar offers context; a pregnancy test at the right time is needed." },
+          { "question": "What if I pulled out?", "answer": "Withdrawal can fail and does not rule out pregnancy. If pregnancy is not wanted, seek prompt advice about emergency contraception instead of relying on cycle timing." },
+          { "question": "How can I help without pressuring her?", "answer": "Ask what support she wants, listen, and offer practical help getting advice or a test. Use and share cycle information only with her agreement. Healthcare decisions about her body are hers." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "pull-out-method-fertile-days",
+      "label": "Pulling out & fertile days",
+      "meta": {
+        "title": "Pulling Out & Fertile Days: Pregnancy Risk | periods.day",
+        "description": "Is there a safer day to pull out? Understand estimated fertile days, why withdrawal can fail, and why cycle timing cannot replace contraception."
+      },
+      "hero": {
+        "title": "Thinking of pulling out? Know the limits.",
+        "body": "Explore estimated fertile days together. No date on this calendar makes withdrawal reliable or unprotected sex risk-free."
+      },
+      "calendar": {
+        "title": "Explore cycle timing",
+        "instruction": "Tap each bleeding day to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Understand the cycle first",
+        "emptyBody": "Use period days your partner chooses to share. Lower estimated fertility is never a green light for unprotected sex."
+      },
+      "context": "Do not use a lower-fertility estimate to choose when to rely on withdrawal. Use contraception if you want to avoid pregnancy.",
+      "howTo": {
+        "title": "Plan intimacy with better information",
+        "steps": [
+          { "title": "Use shared dates", "body": "Enter period days with your partner’s agreement. The model highlights estimated cycle phases, not measured hormone levels." },
+          { "title": "Read the uncertainty", "body": "Hover or hold a date for context. Ovulation can move, and sperm can survive for days; lower does not mean zero." },
+          { "title": "Agree on protection", "body": "Discuss contraception and condoms together. A calendar cannot replace a reliable pregnancy-prevention plan or ongoing consent." }
+        ]
+      },
+      "faq": {
+        "title": "Withdrawal and so-called safe days",
+        "body": "Understand the limits before making a decision.",
+        "items": [
+          { "question": "Does pulling out protect against pregnancy or STIs?", "answer": "Withdrawal can fail. Neither pulling out nor cycle tracking protects against sexually transmitted infections; condoms reduce STI risk. If unprotected sex has already happened, seek prompt advice about emergency contraception.", "sourceLabel": "Read about fertility awareness and withdrawal" },
+          { "question": "When is it safe to pull out?", "answer": "There is no calendar date that guarantees withdrawal will prevent pregnancy. Period predictions cannot confirm ovulation, and withdrawal itself can fail. Use contraception if avoiding pregnancy matters to you." },
+          { "question": "Is sex during a period pregnancy-proof?", "answer": "No. Shorter or shifting cycles and sperm survival can allow pregnancy from sex during bleeding. Bleeding is not proof of a safe day." },
+          { "question": "Is this a fertility-awareness contraceptive method?", "answer": "No. Fertility-awareness methods require specific instruction and monitoring, such as temperature and cervical mucus. This app only models period dates and must not be used as contraception." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "period-on-holiday",
+      "label": "Will my period overlap my trip?",
+      "meta": {
+        "title": "Will My Period Come on Holiday? Period Planner | periods.day",
+        "description": "Planning a holiday or weekend away? Explore estimated period dates around your trip, prepare supplies and keep a buffer for cycle changes. No account."
+      },
+      "hero": {
+        "title": "Will my period join the holiday?",
+        "body": "Look ahead to a trip, festival or weekend away. Estimate when your period might arrive and pack with a little more peace of mind."
+      },
+      "calendar": {
+        "title": "Your period & travel calendar",
+        "instruction": "Tap every day you bled to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Plan from your last period",
+        "emptyBody": "Add your recent bleeding days. Then move to the month of your holiday to look for a possible overlap."
+      },
+      "context": "",
+      "howTo": {
+        "title": "A little prep before you go",
+        "steps": [
+          { "title": "Log recent periods", "body": "You can enter past or future period dates. Past dates inform the calculated rhythm; future entries anchor your plans and remain estimates." },
+          { "title": "Browse your travel dates", "body": "Move the calendar to your trip and check predicted bleeding. Hover or hold a date for details; the cycle summary stays on today." },
+          { "title": "Prepare and save your link", "body": "Pack supplies and leave a few flexible days. Save the private link, or add a period reminder using the calendar options." }
+        ]
+      },
+      "faq": {
+        "title": "Periods, trips and weekends away",
+        "body": "Plan around estimates without treating them as fixed dates.",
+        "items": [
+          { "question": "How should I prepare if my period might overlap my trip?", "answer": "Predicted period dates can move. Bring your preferred supplies even if no overlap is shown, and keep plans flexible. If your periods change or worry you, seek medical advice.", "sourceLabel": "Understand irregular periods" },
+          { "question": "Can I tell if my period will overlap my holiday?", "answer": "You can see a possible overlap between your travel dates and predicted bleeding. It is not a guarantee: cycle length varies, and estimates further into the future are less dependable." },
+          { "question": "What if my cycles are irregular?", "answer": "A recent average may hide a wide range of cycle lengths. Keep a larger buffer, pack supplies and avoid booking around one exact date. Seek medical advice if you are concerned about changes." },
+          { "question": "Can this app delay my period for a trip?", "answer": "No. The app only estimates timing. If you want to discuss delaying a period, consult a qualified healthcare professional beforehand; suitable options depend on your medical history." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "understand-her-cycle",
+      "label": "Understand her cycle",
+      "meta": {
+        "title": "PMS & Your Partner: Understand Her Cycle | periods.day",
+        "description": "Learn about menstrual phases and possible PMS symptoms. Explore dates your partner shares and ways to support her without making assumptions about mood."
+      },
+      "hero": {
+        "title": "Is it PMS? Start with a conversation.",
+        "body": "A cycle can offer context, but it cannot explain how she feels. Learn about the phases and ask what support she actually wants."
+      },
+      "calendar": {
+        "title": "Her cycle, shared by choice",
+        "instruction": "Tap every day she bled to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Let her choose what to share",
+        "emptyBody": "Open a link she sends or add period days with her agreement. The calendar estimates phases, not emotions."
+      },
+      "context": "PMS can occur before a period, but symptoms vary. Her feelings are valid whatever the estimated phase.",
+      "howTo": {
+        "title": "Turn context into consideration",
+        "steps": [
+          { "title": "Respect her privacy", "body": "Use only dates she chooses to share. A private cycle link contains sensitive information; do not forward it without permission." },
+          { "title": "Learn, without assuming", "body": "Read the phase tooltips. Premenstrual symptoms can happen before bleeding, but not everyone experiences them the same way." },
+          { "title": "Ask what would help", "body": "Listen to her experience and offer practical support. Let her decide whether to track symptoms or speak with a clinician." }
+        ]
+      },
+      "faq": {
+        "title": "Understanding a partner, beyond a calendar",
+        "body": "Cycle awareness should support communication, not replace it.",
+        "items": [
+          { "question": "Can a calendar explain her mood or diagnose PMS?", "answer": "A calendar cannot tell you why someone is angry or diagnose PMS. Listen without dismissing her concerns. If symptoms disrupt daily life, support her in seeking care if she wants it.", "sourceLabel": "Learn about PMS symptoms and support" },
+          { "question": "Is she angry because of her period?", "answer": "You cannot tell from cycle dates. Feelings have many causes and deserve to be heard. Some people experience PMS before a period, but it is not a reason to dismiss what your partner says." },
+          { "question": "When do PMS symptoms happen?", "answer": "PMS describes symptoms in the weeks before a period. Experiences differ between people and cycles. A calendar cannot diagnose it; recording symptoms over at least two cycles can help a clinician assess a pattern." },
+          { "question": "What is a helpful way to support her?", "answer": "Ask, listen and respect her answer. Offer the support she wants, whether that is practical help, space or company. If symptoms affect daily life, encourage access to care without deciding for her." }
+        ]
+      }
+    },
+    "period-calculator": {
+      "slug": "online-period-day-calculator",
+      "label": "Online menstrual cycle calculator",
+      "meta": {
+        "title": "Free Menstrual Cycle Calculator & Period Estimator | periods.day",
+        "description": "Free online menstrual cycle calculator and period estimator. Calculate cycle length, estimated menstruation dates and cycle phases from recorded bleeding days."
+      },
+      "hero": {
+        "title": "Free online menstrual cycle calculator",
+        "body": "Estimate upcoming menstruation dates, cycle length and cycle phases from recorded bleeding days. Entries stay in the private link."
+      },
+      "calendar": {
+        "title": "Menstruation date estimator",
+        "instruction": "Tap each bleeding day to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Enter menstrual bleeding dates",
+        "emptyBody": "Recorded bleeding days are the input data. Earlier menstrual episodes help estimate cycle length from start-to-start intervals."
+      },
+      "context": "Estimated dates are approximate. This calendar model does not measure ovulation, diagnose conditions or replace contraception.",
+      "howTo": {
+        "title": "How the menstrual cycle estimator works",
+        "steps": [
+          { "title": "Record menstrual dates", "body": "Each recorded bleeding day contributes to the menstrual history. Intervals between period starts inform the cycle-length estimate." },
+          { "title": "Inspect calculated dates", "body": "The summary shows the estimated phase for the current date. Calendar months and date tooltips display recorded bleeding and projected cycle phases." },
+          { "title": "Save or update a calculation", "body": "The private link retains the input dates. New bleeding records update the estimates; calendar exports provide reminders for projected events." }
+        ]
+      },
+      "faq": {
+        "title": "Menstrual cycle calculator: method and limitations",
+        "body": "Input data, calculation method, estimated dates and privacy.",
+        "items": [
+          { "question": "How does this free online menstrual cycle calculator work?", "answer": "The estimator derives cycle length from intervals between recorded period starts, giving more weight to recent usable intervals. Without a usable interval, it uses a 28-day baseline. Bleeding duration defaults to five days until enough completed episodes are recorded." },
+          { "question": "How accurate are calculated menstruation dates?", "answer": "Results are approximate, not exact dates. Normal cycle variation, stress and hormonal contraception can shift bleeding patterns. Variable cycle lengths and projections further into the future reduce certainty.", "sourceLabel": "Menstrual cycle variation (NHS)" },
+          { "question": "Which dates count as input data?", "answer": "You can enter past or future period dates. Past dates inform the calculated rhythm; future entries anchor your plans and remain estimates." },
+          { "question": "Can this period estimator confirm ovulation or prevent pregnancy?", "answer": "No. Calendar estimates do not measure ovulation, identify safe days or establish pregnancy status. This online tool is not a contraceptive method, pregnancy test or diagnostic device." },
+          { "question": "Is the calculator free, and where are the entries stored?", "answer": "The menstrual cycle calculator is free and requires no account. Recorded dates are encoded in the private link, with no saved account data or browser storage. Anyone with the complete link can read the entries." }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Calculator language" },
+        "header": { "share": "Share calculation link" },
+        "calendar": {
+          "logged": "Recorded menstruation",
+          "loggedMeaning": "Recorded menstrual bleeding days",
+          "periodLegend": "Menstruation",
+          "predictedPeriod": "Estimated menstruation",
+          "bleedingLogged": "Bleeding days recorded",
+          "cycleLength": "Cycle length",
+          "bleedLength": "Period length",
+          "addHistory": "Complete records for at least two periods allow estimation from recorded cycle intervals.",
+          "notEnoughData": "Insufficient menstrual data"
+        },
+        "reminder": {
+          "action": "Calendar export",
+          "chooserTitle": "Export estimated dates",
+          "optionsLabel": "Event type",
+          "linkLabel": "Open calculation",
+          "neutral": {
+            "title": "Estimated menstruation",
+            "description": "Estimated menstrual bleeding dates. Additional recorded history can change the forecast."
+          }
+        },
+        "privacy": {
+          "title": "No data stored.",
+          "body": "periods.day has no accounts, cookies, analytics, or saved cycle data. Your entries live only in a link you can share. Nobody else can edit your entries.",
+          "warning": "Anyone with the complete link can read the entries. The data is encoded, not encrypted. Menstrual records should only be entered or shared with the recorded person's consent."
+        },
+        "maker": {
+          "title": "About this free online calculator",
+          "body": "periods.day estimates menstrual cycle timing from recorded bleeding dates. The model calculates cycle length, projected menstruation and approximate cycle phases; it does not measure hormones or establish a clinical diagnosis."
+        },
+        "navigation": {
+          "title": "Related cycle tools",
+          "labels": {
+            "tracker": "Private cycle tracker",
+            "pregnancy-risk": "Pregnancy risk after unprotected sex",
+            "partner-pregnancy": "Pregnancy timing for partners",
+            "safer-sex": "Withdrawal and fertile days",
+            "holiday": "Menstruation and travel",
+            "partner-cycle": "Cycle phases and partner support",
+            "period-calculator": "Online menstrual cycle calculator",
+            "body-planner": "My body planner"
+          }
+        }
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "My body planner",
+      "meta": {
+        "title": "My body planner | periods.day",
+        "description": "Make room for rest, travel, work and everything else. Map your period dates, adjust your rhythm and choose which upcoming cycle to add to your calendar."
+      },
+      "hero": {
+        "title": "Plan your days around your body.",
+        "body": "Make room for rest, travel, work and everything else. Map your period dates, adjust your rhythm and choose which upcoming cycle to add to your calendar."
+      },
+      "calendar": {
+        "title": "My body planner",
+        "instruction": "Tap every day you bled to add or remove it"
+      },
+      "tracker": {
+        "emptyTitle": "Tap a calendar date to get started",
+        "emptyBody": "Make room for rest, travel, work and everything else. Map your period dates, adjust your rhythm and choose which upcoming cycle to add to your calendar."
+      },
+      "context": "Use the dates as a flexible guide for your plans. Your energy, symptoms and preferences are personal; cycle phases do not dictate what you can do.",
+      "howTo": {
+        "title": "My body planner",
+        "steps": [
+          {
+            "title": "Map your rhythm",
+            "body": "Add past or future period dates. Double-click the cycle or period duration to use your own estimate."
+          },
+          {
+            "title": "Make room for your plans",
+            "body": "Browse upcoming months to plan travel, busy weeks or downtime with your expected period in view."
+          },
+          {
+            "title": "Remember the cycle you choose",
+            "body": "Open a reminder and use the arrows to choose this cycle, the next one or a later cycle. Add it to your calendar."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Frequently asked questions",
+        "body": "What periods.day estimates, where your data lives, and what the results can—and cannot—tell you.",
+        "items": [
+          {
+            "question": "How does periods.day estimate my cycle?",
+            "answer": "periods.day uses the period days you enter to estimate where you may be in your cycle. The more past periods you add, the more personal the estimate becomes. It’s still only an estimate."
+          },
+          {
+            "question": "How is my cycle data stored?",
+            "answer": "Your period dates, goal and duration settings are encoded in the link and read in your browser. periods.day does not save them. Each link is an independent snapshot: people you share it with can change their own copy, but they cannot edit your entries. Changes are not synced. If you add or change data, you need to share a new link to send the updated version."
+          },
+          {
+            "question": "Can I use periods.day as birth control?",
+            "answer": "Don't be silly. Calendar predictions cannot identify safe days and should not replace contraception. Cycle timing can change, and pregnancy can occur outside a predicted fertile window."
+          },
+          {
+            "question": "What does the fertile window mean?",
+            "answer": "It is an estimate of the days when pregnancy is more likely. ACOG describes the fertile period as roughly the five days before ovulation through one day after; ovulation itself can shift from cycle to cycle."
+          },
+          {
+            "question": "What if my cycles are irregular?",
+            "answer": "Predictions are less reliable when cycle length varies. Log every day of several periods for more personal estimates, and talk to a clinician if you are worried about your cycle."
+          },
+          {
+            "question": "What happens when I share my link?",
+            "answer": "The full URL includes the dates and tracking goal you entered. Anyone you share it with sees the same estimate and can change it in their own browser. Treat the link as private: the data is encoded, not encrypted."
+          }
+        ]
+      }
+    }
+  }
+}

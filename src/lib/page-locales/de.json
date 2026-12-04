@@ -1,0 +1,399 @@
+{
+  "navigation": {
+    "title": "Was möchtest du besser verstehen?",
+    "home": "Privater Zykluskalender"
+  },
+  "estimates": {
+    "highest": "Geschätzte höchste Fruchtbarkeit",
+    "possible": "Geschätzte höhere Fruchtbarkeit",
+    "lower": "Geschätzte geringere Fruchtbarkeit",
+    "highestBody": "Das Modell vermutet den Eisprung in der Nähe dieser Tage. Es bestätigt ihn nicht und berechnet keine Schwangerschaftswahrscheinlichkeit nach Sex.",
+    "possibleBody": "Diese Tage können vor dem Eisprung liegen. Spermien können mehrere Tage überleben; die tatsächliche fruchtbare Phase kann sich verschieben.",
+    "lowerBody": "Eine geringere geschätzte Fruchtbarkeit bedeutet nicht, dass eine Schwangerschaft ausgeschlossen ist. Ein Kalender zeigt keine sicheren Tage.",
+    "fertileWindow": "Geschätzte fruchtbare Phase",
+    "ovulation": "Geschätzter Eisprung",
+    "phaseDescriptions": {
+      "menstrual": "Die Blutung markiert den Beginn eines Zyklus.",
+      "follicular": "Diese Phase reicht vom Zyklusbeginn bis zum Eisprung.",
+      "ovulatory": "Der Kalender schätzt den Eisprung um diese Tage herum.",
+      "luteal": "Diese Phase folgt auf den Eisprung. Manche Menschen haben prämenstruelle Beschwerden."
+    }
+  },
+  "pages": {
+    "period-calculator": {
+      "slug": "periodenrechner-online",
+      "label": "Online-Zyklusrechner",
+      "meta": {
+        "title": "Kostenloser Zyklusrechner und Periodenprognose | periods.day",
+        "description": "Kostenloser Online-Zyklusrechner mit Periodenprognose. Zykluslänge, voraussichtliche Menstruationstermine und Zyklusphasen aus erfassten Blutungstagen berechnen."
+      },
+      "hero": {
+        "title": "Kostenloser Online-Zyklusrechner",
+        "body": "Künftige Menstruationstermine, Zykluslänge und Zyklusphasen anhand erfasster Blutungstage schätzen. Die Einträge bleiben im privaten Link."
+      },
+      "calendar": {
+        "title": "Menstruationstermine schätzen",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Menstruationsblutungstage eingeben",
+        "emptyBody": "Erfasste Blutungstage bilden die Eingabedaten. Frühere Menstruationen ermöglichen eine Schätzung der Zykluslänge anhand der Abstände zwischen den Periodenbeginnen."
+      },
+      "context": "Die geschätzten Termine sind Näherungswerte. Dieses Kalendermodell misst keinen Eisprung, stellt keine Diagnosen und ersetzt keine Verhütung.",
+      "howTo": {
+        "title": "So funktioniert die Zyklusschätzung",
+        "steps": [
+          {
+            "title": "Menstruationstage erfassen",
+            "body": "Jeder erfasste Blutungstag ergänzt den Menstruationsverlauf. Die Abstände zwischen den Periodenbeginnen fließen in die Schätzung der Zykluslänge ein."
+          },
+          {
+            "title": "Berechnete Termine ansehen",
+            "body": "Die Zusammenfassung zeigt die geschätzte Phase am aktuellen Datum. Die Kalendermonate und Datumshinweise zeigen erfasste Blutungen und prognostizierte Zyklusphasen."
+          },
+          {
+            "title": "Eine Berechnung speichern oder aktualisieren",
+            "body": "Der private Link enthält die eingegebenen Daten. Neue Blutungseinträge aktualisieren die Schätzungen; Kalenderexporte ermöglichen Erinnerungen für prognostizierte Ereignisse."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Zyklusrechner: Methode und Grenzen",
+        "body": "Eingabedaten, Berechnungsmethode, geschätzte Termine und Datenschutz.",
+        "items": [
+          {
+            "question": "Wie funktioniert dieser kostenlose Online-Zyklusrechner?",
+            "answer": "Der Rechner leitet die Zykluslänge aus den Abständen zwischen erfassten Periodenbeginnen ab. Neuere verwertbare Abstände werden stärker gewichtet. Ohne verwertbaren Abstand gilt ein Ausgangswert von 28 Tagen. Die Blutungsdauer beträgt standardmäßig fünf Tage, bis genügend abgeschlossene Blutungsepisoden erfasst sind."
+          },
+          {
+            "question": "Wie genau sind berechnete Menstruationstermine?",
+            "answer": "Die Ergebnisse sind Näherungswerte, keine exakten Termine. Normale Zyklusschwankungen, Stress und hormonelle Verhütung können Blutungsmuster verändern. Schwankende Zykluslängen und Prognosen für weiter entfernte Termine verringern die Sicherheit der Schätzung.",
+            "sourceLabel": "Schwankungen des Menstruationszyklus (NHS)"
+          },
+          {
+            "question": "Welche Daten gelten als Eingabedaten?",
+            "answer": "Du kannst vergangene oder zukünftige Periodentage eingeben. Vergangene Daten bestimmen den berechneten Rhythmus; zukünftige Einträge dienen der Planung und bleiben Schätzungen."
+          },
+          {
+            "question": "Kann diese Periodenprognose einen Eisprung bestätigen oder eine Schwangerschaft verhindern?",
+            "answer": "Nein. Kalenderschätzungen messen keinen Eisprung, bestimmen keine sicheren Tage und stellen nicht fest, ob eine Schwangerschaft vorliegt. Dieses Online-Tool ist weder Verhütungsmethode noch Schwangerschaftstest oder Diagnosegerät."
+          },
+          {
+            "question": "Ist der Rechner kostenlos und wo bleiben die Einträge?",
+            "answer": "Der Zyklusrechner ist kostenlos und benötigt kein Konto. Erfasste Daten sind im privaten Link codiert, ohne gespeicherte Kontodaten oder Browserspeicherung. Alle Personen mit dem vollständigen Link können die Einträge lesen."
+          }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Sprache des Rechners" },
+        "header": { "share": "Berechnungslink teilen" },
+        "calendar": {
+          "logged": "Erfasste Menstruation",
+          "loggedMeaning": "Erfasste Menstruationsblutungstage",
+          "periodLegend": "Menstruation",
+          "predictedPeriod": "Geschätzte Menstruation",
+          "bleedingLogged": "Erfasste Blutungstage",
+          "cycleLength": "Zykluslänge",
+          "bleedLength": "Periodendauer",
+          "addHistory": "Vollständige Aufzeichnungen von mindestens zwei Perioden ermöglichen eine Schätzung aus den erfassten Zyklusabständen.",
+          "notEnoughData": "Unzureichende Menstruationsdaten"
+        },
+        "reminder": {
+          "action": "Kalenderexport",
+          "chooserTitle": "Geschätzte Termine exportieren",
+          "optionsLabel": "Ereignistyp",
+          "linkLabel": "Berechnung öffnen",
+          "neutral": {
+            "title": "Geschätzte Menstruation",
+            "description": "Geschätzte Menstruationsblutungstage. Zusätzliche Aufzeichnungen können die Vorhersage verändern."
+          }
+        },
+        "privacy": {
+          "title": "Keine Daten gespeichert.",
+          "body": "periods.day verwendet keine Konten, Cookies oder Analysewerkzeuge und speichert keine Zyklusdaten. Deine Einträge befinden sich nur in einem Link, den du teilen kannst. Niemand sonst kann deine Einträge bearbeiten.",
+          "warning": "Alle Personen mit dem vollständigen Link können die Einträge lesen. Die Daten sind codiert, nicht verschlüsselt. Menstruationsdaten dürfen nur mit Einverständnis der betroffenen Person eingetragen oder geteilt werden."
+        },
+        "maker": {
+          "title": "Über diesen kostenlosen Online-Rechner",
+          "body": "periods.day schätzt den zeitlichen Ablauf des Menstruationszyklus anhand erfasster Blutungstage. Das Modell berechnet Zykluslänge, voraussichtliche Menstruationen und ungefähre Zyklusphasen; es misst keine Hormone und stellt keine klinische Diagnose."
+        },
+        "navigation": {
+          "title": "Weitere Zyklus-Tools",
+          "labels": {
+            "tracker": "Privater Zykluskalender",
+            "pregnancy-risk": "Schwangerschaftsrisiko nach ungeschütztem Sex",
+            "partner-pregnancy": "Zyklusdaten und Schwangerschaft für Partner",
+            "safer-sex": "Coitus interruptus und fruchtbare Tage",
+            "holiday": "Menstruation und Reisen",
+            "partner-cycle": "Zyklusphasen und Unterstützung in der Partnerschaft",
+            "period-calculator": "Online-Zyklusrechner",
+            "body-planner": "Mein Körperplaner"
+          }
+        }
+      }
+    },
+    "pregnancy-risk": {
+      "slug": "schwangerschaftsrisiko-nach-ungeschuetztem-sex",
+      "label": "Könnte ich schwanger sein?",
+      "meta": {
+        "title": "Schwangerschaftsrisiko nach ungeschütztem Sex | periods.day",
+        "description": "War ungeschützter Sex nahe deiner fruchtbaren Phase? Prüfe geschätzte Zyklusdaten, Notfallverhütung und den Zeitpunkt für einen Test. Privat, ohne Konto."
+      },
+      "hero": {
+        "title": "Könnte ich nach ungeschütztem Sex schwanger sein?",
+        "body": "Sieh dir deine geschätzten fruchtbaren Tage und mögliche nächste Schritte an. Ein Kalender kann eine Schwangerschaft weder bestätigen noch ausschließen."
+      },
+      "calendar": {
+        "title": "Deine Periodentage",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Beginne mit deiner letzten Periode",
+        "emptyBody": "Trage die Blutungstage ein, nicht den Tag des Sex. Sieh dir diesen Tag danach im Kalender an."
+      },
+      "context": "Das ist eine Zyklusschätzung, kein Schwangerschaftstest. Auch Sex außerhalb der markierten Tage kann zu einer Schwangerschaft führen.",
+      "howTo": {
+        "title": "Den Zeitpunkt verstehen, die Grenzen kennen",
+        "steps": [
+          { "title": "Periodentage eintragen", "body": "Markiere jeden Tag deiner letzten Periode. Frühere Perioden passen das Modell an dich an, machen die Schätzung aber nicht sicher." },
+          { "title": "Den Tag des Sex ansehen", "body": "Gehe zum entsprechenden Monat. Zeige auf das Datum oder halte es gedrückt, um die geschätzte Phase zu sehen. Die Zyklusübersicht bezieht sich auf heute." },
+          { "title": "Einen Schwangerschaftstest planen", "body": "Teste ab dem ersten Tag der ausgebliebenen Periode. Ist ihr erwarteter Beginn unbekannt, teste frühestens 21 Tage nach dem letzten ungeschützten Sex." }
+        ]
+      },
+      "faq": {
+        "title": "Fragen nach ungeschütztem Sex",
+        "body": "Was Zyklusdaten zeigen können und wann du Rat suchen solltest.",
+        "items": [
+          { "question": "Was sollte ich tun, wenn ich vor Kurzem ungeschützten Sex hatte?", "answer": "Liegt er höchstens 5 Tage zurück, frage jetzt in einer Apotheke oder bei einer Stelle für sexuelle Gesundheit nach Notfallverhütung. Möglichkeiten und Fristen unterscheiden sich; früher ist besser. Warte nicht auf die Schätzung. Lass dich auch beraten, wenn es länger her ist.", "sourceLabel": "Informationen zur Notfallverhütung" },
+          { "question": "Kann ich hier herausfinden, ob ich schwanger bin?", "answer": "Nein. Der Kalender schätzt den Zyklus anhand von Periodendaten. Er kennt weder deinen tatsächlichen Eisprung noch eine mögliche Befruchtung oder Schwangerschaft. Nutze einen Schwangerschaftstest zum passenden Zeitpunkt." },
+          { "question": "Kann ich außerhalb der fruchtbaren Phase schwanger werden?", "answer": "Ja. Der Eisprung kann sich auch bei regelmäßigen Zyklen verschieben, und Spermien überleben mehrere Tage. Ein Tag mit geringer geschätzter Fruchtbarkeit schließt eine Schwangerschaft nicht aus." },
+          { "question": "Wann sollte ich einen Schwangerschaftstest machen?", "answer": "Ab dem ersten Tag der ausgebliebenen Periode. Ist ihr erwarteter Beginn unbekannt, frühestens 21 Tage nach dem letzten ungeschützten Sex. Ein früher negativer Test muss gegebenenfalls wiederholt werden. Bleibt die Periode weiter aus, hole ärztlichen Rat ein." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "ist-sie-schwanger",
+      "label": "Ist sie schwanger?",
+      "meta": {
+        "title": "Ist sie schwanger? Zeitpunkt und nächste Schritte | periods.day",
+        "description": "Sorge nach ungeschütztem Sex? Nutze freiwillig geteilte Zyklusdaten und erfahre mehr über Schätzungen, Notfallverhütung und Schwangerschaftstests."
+      },
+      "hero": {
+        "title": "Ist sie schwanger?",
+        "body": "Versteht den Zeitpunkt gemeinsam, mit Daten, die sie freiwillig teilt."
+      },
+      "calendar": {
+        "title": "Von ihr geteilte Periodentage",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Beginne mit freiwillig geteilten Daten",
+        "emptyBody": "Frage nach ihren Periodentagen oder öffne einen Link, den sie dir geschickt hat."
+      },
+      "context": "Geteilte Zyklusdaten geben Kontext, kein Testergebnis. Über ihre Gesundheitsversorgung entscheidet sie selbst.",
+      "howTo": {
+        "title": "Mit der Sorge gemeinsam umgehen",
+        "steps": [
+          { "title": "Fragen statt vermuten", "body": "Nutze nur Periodendaten, die sie teilen möchte. Trage Blutungstage ein, nicht den Tag, an dem ihr Sex hattet." },
+          { "title": "Den betreffenden Tag ansehen", "body": "Zeige auf den Tag des Sex oder halte ihn gedrückt. Geringere geschätzte Fruchtbarkeit ist keine Entwarnung; die Übersicht zeigt heute." },
+          { "title": "Den nächsten Schritt unterstützen", "body": "Hilf bei Beratung oder einem Test, wenn sie das möchte. Testen ist ab Ausbleiben der Periode sinnvoll, bei unbekanntem Beginn frühestens 21 Tage nach dem letzten ungeschützten Sex." }
+        ]
+      },
+      "faq": {
+        "title": "Schwangerschaftssorgen respektvoll teilen",
+        "body": "Praktische Antworten für Partner nach ungeschütztem Sex.",
+        "items": [
+          { "question": "Wie kann ich sie unterstützen, wenn wir vor Kurzem ungeschützten Sex hatten?", "answer": "Ungeschützter Sex in den letzten 5 Tagen? Besprecht Notfallverhütung zeitnah mit einer Apotheke oder einer Stelle für sexuelle Gesundheit. Möglichkeiten und Fristen variieren. Wartet nicht auf den Kalender; unterstütze ihre Entscheidung.", "sourceLabel": "Mehr über Notfallverhütung erfahren" },
+          { "question": "Zeigt ihr Zyklus, ob sie schwanger ist?", "answer": "Nein. Selbst genaue Periodendaten belegen weder den exakten Eisprung noch eine Schwangerschaft. Der Kalender gibt Kontext; ein Schwangerschaftstest zum richtigen Zeitpunkt ist nötig." },
+          { "question": "Was, wenn ich rechtzeitig rausgezogen habe?", "answer": "Rausziehen kann scheitern und schließt eine Schwangerschaft nicht aus. Ist eine Schwangerschaft nicht gewünscht, sucht zeitnah Rat zur Notfallverhütung, statt euch auf Zyklusdaten zu verlassen." },
+          { "question": "Wie kann ich helfen, ohne Druck zu machen?", "answer": "Frage, welche Unterstützung sie möchte, höre zu und biete praktische Hilfe bei Beratung oder einem Test an. Nutze und teile Zyklusdaten nur mit ihrem Einverständnis. Entscheidungen über ihren Körper trifft sie selbst." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "rausziehen-und-fruchtbare-tage",
+      "label": "Rausziehen und fruchtbare Tage",
+      "meta": {
+        "title": "Rausziehen und fruchtbare Tage: Schwangerschaftsrisiko | periods.day",
+        "description": "Gibt es sichere Tage zum Rausziehen? Verstehe geschätzte fruchtbare Tage, die Grenzen des Coitus interruptus und warum ein Kalender keine Verhütung ersetzt."
+      },
+      "hero": {
+        "title": "Du willst rausziehen? Kenne die Grenzen.",
+        "body": "Erkundet geschätzte fruchtbare Tage gemeinsam. Kein Datum macht Rausziehen zuverlässig oder ungeschützten Sex risikofrei."
+      },
+      "calendar": {
+        "title": "Zyklusdaten verstehen",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Verstehe zuerst den Zyklus",
+        "emptyBody": "Nutze Daten, die deine Partnerin freiwillig teilt. Geringere geschätzte Fruchtbarkeit ist nie grünes Licht für ungeschützten Sex."
+      },
+      "context": "Wähle keinen Tag zum Rausziehen anhand einer geringeren Fruchtbarkeitsschätzung. Nutze Verhütung, wenn du eine Schwangerschaft vermeiden möchtest.",
+      "howTo": {
+        "title": "Intimität informiert planen",
+        "steps": [
+          { "title": "Geteilte Daten verwenden", "body": "Trage Periodentage mit ihrem Einverständnis ein. Das Modell zeigt geschätzte Zyklusphasen, keine gemessenen Hormonwerte." },
+          { "title": "Unsicherheit beachten", "body": "Zeige auf ein Datum oder halte es gedrückt. Der Eisprung kann sich verschieben, Spermien überleben Tage: geringer bedeutet nicht null." },
+          { "title": "Schutz gemeinsam vereinbaren", "body": "Sprecht über Verhütung und Kondome. Ein Kalender ersetzt weder zuverlässigen Schutz vor Schwangerschaft noch das fortlaufende Einverständnis beim Sex." }
+        ]
+      },
+      "faq": {
+        "title": "Rausziehen und vermeintlich sichere Tage",
+        "body": "Kenne die Grenzen, bevor du entscheidest.",
+        "items": [
+          { "question": "Schützt Rausziehen vor einer Schwangerschaft oder sexuell übertragbaren Infektionen?", "answer": "Rausziehen kann scheitern. Weder Rausziehen noch Zyklustracking schützen vor sexuell übertragbaren Infektionen; Kondome senken das Risiko. Nach ungeschütztem Sex solltest du zeitnah Rat zur Notfallverhütung suchen.", "sourceLabel": "Mehr zu Fruchtbarkeitsbeobachtung und Rausziehen" },
+          { "question": "Wann ist Rausziehen sicher?", "answer": "Kein Kalendertag garantiert, dass Rausziehen eine Schwangerschaft verhindert. Periodenvorhersagen bestätigen keinen Eisprung, und Rausziehen selbst kann scheitern. Nutze Verhütung, wenn du eine Schwangerschaft vermeiden willst." },
+          { "question": "Schützt die Periode beim Sex vor einer Schwangerschaft?", "answer": "Nein. Kurze oder verschobene Zyklen und die Überlebensdauer von Spermien können eine Schwangerschaft nach Sex während einer Blutung ermöglichen. Eine Blutung beweist keinen sicheren Tag." },
+          { "question": "Ist das eine Methode zur natürlichen Empfängnisverhütung?", "answer": "Nein. Methoden der Fruchtbarkeitsbeobachtung erfordern gezielte Anleitung und Beobachtung, etwa von Temperatur und Zervixschleim. Diese App modelliert nur Periodendaten und darf nicht zur Verhütung verwendet werden." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "periode-im-urlaub",
+      "label": "Bekomme ich im Urlaub meine Periode?",
+      "meta": {
+        "title": "Periode im Urlaub? Dein Periodenplaner | periods.day",
+        "description": "Urlaub oder Wochenendtrip geplant? Prüfe geschätzte Periodentage rund um deine Reise, packe passende Produkte ein und halte einen Puffer frei. Ohne Konto."
+      },
+      "hero": {
+        "title": "Kommt deine Periode mit in den Urlaub?",
+        "body": "Blicke auf deine Reise, ein Festival oder einen Wochenendtrip voraus. Schätze den möglichen Beginn deiner Periode und packe entspannter."
+      },
+      "calendar": {
+        "title": "Dein Perioden- und Reisekalender",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Plane ab deiner letzten Periode",
+        "emptyBody": "Trage deine letzten Blutungstage ein. Gehe dann zum Urlaubsmonat und suche nach einer möglichen Überschneidung."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Ein wenig Vorbereitung vor der Reise",
+        "steps": [
+          { "title": "Letzte Perioden eintragen", "body": "Du kannst vergangene oder zukünftige Periodentage eingeben. Vergangene Daten bestimmen den berechneten Rhythmus; zukünftige Einträge dienen der Planung und bleiben Schätzungen." },
+          { "title": "Reisetermine ansehen", "body": "Gehe im Kalender zur Reise und prüfe vorhergesagte Blutungen. Zeige auf einen Tag oder halte ihn gedrückt; die Zyklusübersicht bleibt bei heute." },
+          { "title": "Vorbereiten und Link speichern", "body": "Packe Periodenprodukte ein und plane einige Tage Puffer. Speichere den privaten Link oder füge über die Kalenderoptionen eine Periodenerinnerung hinzu." }
+        ]
+      },
+      "faq": {
+        "title": "Periode, Urlaub und Wochenendtrips",
+        "body": "Mit Schätzungen planen, ohne sie als feste Termine zu behandeln.",
+        "items": [
+          { "question": "Wie bereite ich mich vor, wenn meine Periode mit meiner Reise zusammenfallen könnte?", "answer": "Vorhergesagte Periodentage können sich verschieben. Packe deine bevorzugten Produkte auch ohne angezeigte Überschneidung ein und bleibe flexibel. Bei Veränderungen oder Sorgen hole ärztlichen Rat ein.", "sourceLabel": "Unregelmäßige Perioden verstehen" },
+          { "question": "Kann ich erkennen, ob meine Periode in den Urlaub fällt?", "answer": "Du kannst eine mögliche Überschneidung von Reisetagen und vorhergesagter Blutung sehen. Eine Garantie ist das nicht: Zykluslängen schwanken, und weiter entfernte Vorhersagen sind weniger verlässlich." },
+          { "question": "Was, wenn meine Zyklen unregelmäßig sind?", "answer": "Ein Durchschnitt kann große Schwankungen verbergen. Plane mehr Puffer, packe Periodenprodukte ein und richte Buchungen nicht nach einem einzigen Datum aus. Bei beunruhigenden Veränderungen hole ärztlichen Rat ein." },
+          { "question": "Kann die App meine Periode für eine Reise verschieben?", "answer": "Nein, sie schätzt nur den Zeitpunkt. Wenn du deine Periode verschieben möchtest, lass dich vorher medizinisch beraten. Geeignete Möglichkeiten hängen von deiner gesundheitlichen Vorgeschichte ab." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "ihren-zyklus-verstehen",
+      "label": "Ihren Zyklus verstehen",
+      "meta": {
+        "title": "PMS: Den Zyklus deiner Partnerin verstehen | periods.day",
+        "description": "Lerne Zyklusphasen und mögliche PMS-Beschwerden kennen. Nutze freiwillig geteilte Daten und unterstütze deine Partnerin, ohne ihre Stimmung zu deuten."
+      },
+      "hero": {
+        "title": "Ist es PMS? Fang mit einem Gespräch an.",
+        "body": "Ein Zyklus gibt Kontext, erklärt aber nicht ihre Gefühle. Lerne die Phasen kennen und frage, welche Unterstützung sie sich wünscht."
+      },
+      "calendar": {
+        "title": "Ihr Zyklus, freiwillig geteilt",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Sie entscheidet, was sie teilt",
+        "emptyBody": "Öffne ihren Link oder trage Periodentage mit ihrem Einverständnis ein. Der Kalender schätzt Phasen, keine Gefühle."
+      },
+      "context": "PMS kann vor der Periode auftreten, Beschwerden variieren jedoch. Ihre Gefühle sind ernst zu nehmen, unabhängig von der geschätzten Phase.",
+      "howTo": {
+        "title": "Verständnis in Rücksicht umsetzen",
+        "steps": [
+          { "title": "Ihre Privatsphäre respektieren", "body": "Nutze nur Daten, die sie freiwillig teilt. Ein privater Zykluslink enthält sensible Informationen. Leite ihn nicht ohne Erlaubnis weiter." },
+          { "title": "Lernen, ohne zu unterstellen", "body": "Lies die Hinweise zu den Phasen. Prämenstruelle Beschwerden können vor der Blutung auftreten, werden aber unterschiedlich erlebt." },
+          { "title": "Fragen, was helfen würde", "body": "Höre zu und biete praktische Unterstützung an. Sie entscheidet, ob sie Beschwerden dokumentieren oder ärztlichen Rat suchen möchte." }
+        ]
+      },
+      "faq": {
+        "title": "Die Partnerin verstehen, über den Kalender hinaus",
+        "body": "Zykluswissen sollte Gespräche unterstützen, nicht ersetzen.",
+        "items": [
+          { "question": "Kann ein Kalender ihre Stimmung erklären oder PMS diagnostizieren?", "answer": "Ein Kalender erklärt nicht, warum jemand wütend ist, und diagnostiziert kein PMS. Höre zu, ohne ihre Anliegen abzuwerten. Belasten Beschwerden ihren Alltag, unterstütze sie auf Wunsch dabei, Hilfe zu finden.", "sourceLabel": "Mehr über PMS und Unterstützung erfahren" },
+          { "question": "Ist sie wegen ihrer Periode wütend?", "answer": "Das lässt sich aus Zyklusdaten nicht erkennen. Gefühle haben viele Ursachen und verdienen Gehör. Manche Menschen haben vor der Periode PMS, doch das rechtfertigt nicht, die Aussagen deiner Partnerin abzuwerten." },
+          { "question": "Wann treten PMS-Beschwerden auf?", "answer": "PMS beschreibt Beschwerden in den Wochen vor der Periode. Sie unterscheiden sich je nach Person und Zyklus. Ein Kalender kann keine Diagnose stellen. Beschwerden über mindestens zwei Zyklen zu dokumentieren, kann bei der ärztlichen Beurteilung helfen." },
+          { "question": "Wie kann ich sie sinnvoll unterstützen?", "answer": "Frage, höre zu und respektiere ihre Antwort. Biete die gewünschte Unterstützung an: praktische Hilfe, Freiraum oder Gesellschaft. Beeinträchtigen Beschwerden ihren Alltag, ermutige sie, Hilfe zu suchen, ohne für sie zu entscheiden." }
+        ]
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Mein Körperplaner",
+      "meta": {
+        "title": "Mein Körperplaner | periods.day",
+        "description": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
+      },
+      "hero": {
+        "title": "Plane deine Tage im Rhythmus deines Körpers.",
+        "body": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
+      },
+      "calendar": {
+        "title": "Mein Körperplaner",
+        "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen"
+      },
+      "tracker": {
+        "emptyTitle": "Tippe auf ein Kalenderdatum, um zu starten",
+        "emptyBody": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Mein Körperplaner",
+        "steps": [
+          {
+            "title": "Periodentage",
+            "body": "Tippe auf jeden Blutungstag. Mit früheren Perioden wird die Schätzung persönlicher."
+          },
+          {
+            "title": "Geschätzte Zykluslänge",
+            "body": "Dauer doppelt anklicken oder auf den Stift tippen."
+          },
+          {
+            "title": "Erinnere mich",
+            "body": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Häufig gestellte Fragen",
+        "body": "Hier erfährst du, wie periods.day deinen Zyklus schätzt, wo deine Daten bleiben und was die Ergebnisse bedeuten – und was nicht.",
+        "items": [
+          {
+            "question": "Wie schätzt periods.day meinen Zyklus ein?",
+            "answer": "periods.day schätzt anhand der Periodentage, die du einträgst, wo du gerade in deinem Zyklus sein könntest. Je mehr vergangene Perioden du ergänzt, desto besser passt die Schätzung zu deinem Rhythmus. Es bleibt trotzdem eine Schätzung."
+          },
+          {
+            "question": "Wie werden meine Zyklusdaten gespeichert?",
+            "answer": "Deine Periodendaten, dein Ziel und deine Dauereinstellungen werden im Link codiert und in deinem Browser gelesen. periods.day speichert sie nicht. Jeder Link ist eine unabhängige Momentaufnahme: Andere können ihre eigene Kopie ändern, aber nicht deine Einträge. Änderungen werden nicht synchronisiert. Wenn du Daten hinzufügst oder änderst, musst du einen neuen Link teilen, um die aktualisierte Version weiterzugeben."
+          },
+          {
+            "question": "Kann ich periods.day zur Verhütung verwenden?",
+            "answer": "Bitte nicht. Kalenderprognosen können keine sicheren Tage bestimmen und ersetzen keine Verhütung. Dein Zyklus kann sich verschieben, und eine Schwangerschaft ist auch außerhalb der vorhergesagten fruchtbaren Phase möglich."
+          },
+          {
+            "question": "Was bedeutet das fruchtbare Fenster?",
+            "answer": "Damit sind die Tage gemeint, an denen eine Schwangerschaft wahrscheinlicher ist. Laut ACOG reicht die fruchtbare Zeit ungefähr von fünf Tagen vor dem Eisprung bis zum Tag danach. Der Eisprung selbst kann sich von Zyklus zu Zyklus verschieben."
+          },
+          {
+            "question": "Was ist, wenn mein Zyklus unregelmäßig ist?",
+            "answer": "Wenn dein Zyklus unterschiedlich lang ist, sind Vorhersagen weniger zuverlässig. Trage die Periodentage mehrerer Zyklen ein, damit die Schätzung besser zu deinem Rhythmus passt. Wenn du dir Sorgen machst, sprich mit medizinischem Fachpersonal."
+          },
+          {
+            "question": "Was passiert, wenn ich den Link teile?",
+            "answer": "Der vollständige Link enthält deine eingetragenen Daten und dein Ziel. Wer ihn erhält, sieht dieselbe Schätzung und kann sie im eigenen Browser ändern. Behandle den Link wie eine private Information: Die Daten sind codiert, aber nicht verschlüsselt."
+          }
+        ]
+      }
+    }
+  }
+}

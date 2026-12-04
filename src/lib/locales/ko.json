@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "비공개 생리·주기 기록 | periods.day",
+    "description": "생리일을 기록하고 현재 주기 단계와 가임기를 예상해 보세요. 믿는 사람에게 비공개 링크로 공유할 수 있고, 계정·쿠키·분석 도구·브라우저 저장소는 사용하지 않아요."
+  },
+  "banner": {
+    "prompt": "언어를 선택하세요.",
+    "continue": "계속",
+    "dismiss": "언어 제안 닫기",
+    "select": "언어 선택"
+  },
+  "header": {
+    "descriptor": "내 생리와 주기, 100% 비공개.",
+    "language": "언어",
+    "share": "기록한 생리일, 목표, 기간 설정이 포함된 링크를 공유합니다.",
+    "shareMessage": "현재 제 주기예요",
+    "shareWebsite": "이 페이지의 링크를 공유합니다.",
+    "mobileShare": "공유",
+    "copied": "링크 복사됨",
+    "shareWarning": "전체 링크를 가진 사람은 내가 입력한 내용을 볼 수 있으므로 믿을 수 있는 사람에게만 공유하세요."
+  },
+  "hero": {
+    "title": "생리 주기를 비공개로 기록하세요.",
+    "body": "필요한 사람에게만 주기를 공유하세요. 광고주에게는 말고요.",
+    "noAccount": "계정 없이",
+    "noStorage": "데이터 저장 안 함",
+    "oneLink": "공유 가능한 링크"
+  },
+  "goal": {
+    "label": "목표",
+    "conceive": "임신 준비",
+    "avoid": "지금은 임신 계획 없음",
+    "neutral": "주기만 기록",
+    "conceiveMode": {
+      "highest": "임신 가능성: 높음",
+      "possible": "임신 가능성: 보통",
+      "lower": "임신 가능성: 낮음",
+      "body": "강조된 날짜는 임신 가능성이 높을 것으로 예상되는 기간이에요.",
+      "fertileWindow": "임신 시도 적기",
+      "fertileLegend": "임신 가능성이 높은 기간"
+    },
+    "avoidMode": {
+      "highest": "임신 가능성: 높음",
+      "possible": "임신 가능성: 보통",
+      "lower": "임신 가능성: 낮음",
+      "body": "이 예측으로 ‘안전한 날’을 판단할 수 없으며 피임을 대신할 수도 없어요.",
+      "fertileWindow": "임신 가능성이 높은 시기",
+      "fertileLegend": "임신 가능성이 높은 기간"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "달력에서 날짜를 눌러 시작하세요",
+    "emptyBody": "가장 최근에 생리한 날을 모두 선택하세요. 이전 생리 기록을 추가하면 나에게 더 맞는 예측을 볼 수 있어요.",
+    "dayOf": "약 {length}일 중 {day}일째",
+    "projected": "최근 생리 기록을 기준으로 한 예측",
+    "highest": "임신 가능성: 높음",
+    "possible": "임신 가능성: 보통",
+    "lower": "임신 가능성: 낮음",
+    "highestBody": "배란일이 가까울 가능성이 높아요.",
+    "possibleBody": "정자는 배란 전에도 며칠 동안 생존할 수 있어요.",
+    "lowerBody": "낮다는 뜻이지 0은 아니에요. 주기는 달라질 수 있어요.",
+    "phaseLabel": "{phase} 단계",
+    "currentPhase": "현재 단계: {phase}",
+    "endOfBleeding": "생리 종료: {date}",
+    "nextBleeding": "다음 생리: {date}",
+    "nextPeriod": "다음 생리",
+    "fertileWindow": "가임기"
+  },
+  "reminder": {
+    "action": "알림 받기",
+    "chooserTitle": "캘린더에 추가",
+    "dismiss": "캘린더 옵션 닫기",
+    "downloadFile": "캘린더 파일 다운로드",
+    "googleCalendar": "Google 캘린더",
+    "linkLabel": "비공개 주기 기록 열기",
+    "options": {
+      "neutral": "생리",
+      "conceive": "다음 임신 가능성이 높은 기간",
+      "avoid": "다음 임신 가능성이 낮은 기간"
+    },
+    "optionsLabel": "알림 받을 일정",
+    "conceive": {
+      "title": "가임 가능성이 가장 높은 기간",
+      "description": "가임 가능성이 가장 높을 것으로 예상되는 날이에요. 주기 기록을 추가하면 날짜가 달라질 수 있어요."
+    },
+    "avoid": {
+      "title": "가임 가능성이 낮은 기간",
+      "description": "가임 가능성이 더 낮을 것으로 예상되는 날이에요. 낮다는 뜻이지 0은 아니며, 이 예측은 피임을 대신할 수 없어요."
+    },
+    "neutral": {
+      "title": "생리",
+      "description": "예상 생리일이에요. 주기 기록을 추가하면 날짜가 달라질 수 있어요."
+    }
+  },
+  "calendar": {
+    "title": "생리한 날",
+    "instruction": "출혈이 있었던 날을 모두 눌러 추가하거나 삭제하세요",
+    "logged": "기록한 생리",
+    "loggedMeaning": "직접 입력한 출혈일",
+    "periodLegend": "생리",
+    "predictedPeriod": "예상 생리",
+    "fertile": "예상 가임기",
+    "ovulation": "배란",
+    "menstruationWindow": "생리",
+    "lowFertilityWindow": "가임 가능성이 낮은 기간",
+    "highFertilityWindow": "가임 가능성이 높은 기간",
+    "highestFertilityWindow": "가임 가능성이 가장 높은 기간",
+    "bleedingLogged": "기록한 생리일",
+    "recentCycleEstimate": "최근 주기 추정",
+    "cycleLength": "주기 길이",
+    "logs": "기록한 출혈일: {count}일",
+    "today": "오늘",
+    "baseline": "28일 기본값",
+    "average": "최근 추정 {days}일",
+    "addHistory": "두 번 이상의 생리에서 출혈이 있었던 날을 모두 기록하면 예측이 내 주기에 더 잘 맞아요.",
+    "bleedLength": "생리 기간",
+    "days": "{count}일",
+    "estimatedFromData": "반영한 생리: {count}회",
+    "notEnoughData": "생리일을 추가하면 예측할 수 있어요",
+    "clear": "지우기",
+    "previousMonth": "이전 달",
+    "nextMonth": "다음 달",
+    "dayForms": {
+      "other": "{count}일"
+    },
+    "monthLabel": "월",
+    "yearLabel": "연도",
+    "history": {
+      "title": "주기 기록",
+      "measured": "기록된 간격",
+      "estimated": "예상 주기",
+      "phaseEstimates": "각 단계의 기간은 추정치입니다.",
+      "gap": "이 간격에는 기록하지 않은 주기가 포함될 수 있습니다."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "월경기",
+      "description": "생리가 시작되며 평소보다 에너지가 적을 수 있어요."
+    },
+    "follicular": {
+      "label": "난포기",
+      "description": "에스트로겐이 증가하고 활력이 서서히 높아질 수 있어요."
+    },
+    "ovulatory": {
+      "label": "배란기",
+      "description": "배란과 가임력의 정점일 가능성이 가장 높아요."
+    },
+    "luteal": {
+      "label": "황체기",
+      "description": "프로게스테론이 증가하며 PMS 증상이 나타날 수 있어요."
+    }
+  },
+  "howTo": {
+    "title": "periods.day 사용 방법",
+    "steps": [
+      {
+        "title": "생리한 날 입력하기",
+        "body": "출혈이 있었던 날을 모두 선택하세요. 이전 생리 기록을 추가하면 나에게 더 맞는 예측을 볼 수 있어요."
+      },
+      {
+        "title": "주기를 이해하고 링크 공유하기",
+        "body": "예상 주기 단계, 가임기, 다음 생리일을 확인한 뒤 믿을 수 있는 사람과 링크를 공유하세요."
+      },
+      {
+        "title": "나중에 업데이트할 링크 저장하기",
+        "body": "나중에 새 날짜를 추가할 수 있도록 링크를 북마크하거나 보관하세요. periods.day는 링크를 대신 저장하지 않아요."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "데이터를 저장하지 않아요.",
+    "body": "periods.day에는 계정, 쿠키, 분석 도구나 저장된 생리 주기 데이터가 없습니다. 기록은 공유할 수 있는 링크 안에만 존재합니다. 다른 사람은 내 기록을 수정할 수 없습니다."
+  },
+  "maker": {
+    "title": "누구를 위한 사이트인가요?",
+    "body": "periods.day는 자신이나 소중한 사람의 생리 주기를 이해하고 싶은 모든 분을 위한 사이트예요. 주기를 기록하는 데 계정을 만들거나 건강 데이터를 광고주에게 넘겨야 해서는 안 된다는 생각에서 만들어졌어요. 이 웹사이트가 유용하다면 자유롭게 공유해 주세요!"
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "body": "periods.day가 무엇을 예측하는지, 데이터는 어디에 있는지, 결과로 알 수 있는 것과 없는 것을 정리했어요.",
+    "items": [
+      {
+        "question": "periods.day는 내 주기를 어떻게 예측하나요?",
+        "answer": "periods.day는 입력한 생리 날짜를 바탕으로 지금 주기의 어느 시점에 있을지 예측해요. 지난 생리 기록을 더 많이 입력할수록 내 주기에 더 잘 맞게 예측해요. 그래도 어디까지나 예상이에요.\n\n추정의 근거는 다음 연구입니다:",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "내 생리 주기 데이터는 어떻게 저장되나요?",
+        "answer": "생리 날짜, 목표, 기간 설정은 링크에 인코딩되어 브라우저에서 읽힙니다. periods.day는 이를 저장하지 않습니다. 각 링크는 독립된 사본입니다. 링크를 받은 사람은 자신의 사본을 바꿀 수 있지만 내 기록을 수정할 수는 없습니다. 변경 사항은 동기화되지 않습니다. 데이터를 추가하거나 수정했다면 새 링크를 공유해야 최신 내용을 전달할 수 있습니다."
+      },
+      {
+        "question": "periods.day를 피임 방법으로 사용할 수 있나요?",
+        "answer": "그러면 안 돼요. 달력 예측으로 안전한 날을 판단할 수 없고 피임을 대신할 수도 없어요. 주기는 달라질 수 있고 예상 가임기 밖에서도 임신할 수 있어요."
+      },
+      {
+        "question": "가임기는 무엇을 뜻하나요?",
+        "answer": "임신 가능성이 더 높은 것으로 예상되는 기간이에요. ACOG는 가임 기간을 대략 배란 전 5일부터 배란 후 1일까지로 설명해요. 배란일 자체도 주기마다 달라질 수 있어요."
+      },
+      {
+        "question": "주기가 불규칙하면 어떻게 되나요?",
+        "answer": "주기 길이가 달라지면 예측의 신뢰도가 낮아져요. 여러 번의 생리를 빠짐없이 기록하면 내 주기에 더 잘 맞게 예측할 수 있어요. 주기가 걱정된다면 의료 전문가와 상담하세요."
+      },
+      {
+        "question": "링크를 공유하면 어떻게 되나요?",
+        "answer": "전체 URL에는 입력한 날짜와 목표가 포함돼요. 링크를 받은 사람은 같은 예측을 보고 자신의 브라우저에서 변경할 수 있어요. 데이터는 인코딩되었을 뿐 암호화되지는 않았으니 링크 자체를 비공개로 다뤄 주세요."
+      }
+    ]
+  },
+  "medical": {
+    "link": "ACOG 가임력 안내 보기"
+  },
+  "planner": {
+    "ovulationDay": "배란일",
+    "cycleDay": "{day}일째",
+    "edit": "수정",
+    "save": "저장",
+    "cancel": "취소",
+    "automatic": "계산값 사용",
+    "editHint": "기간을 두 번 클릭하거나 연필을 눌러 수정하세요.",
+    "fertility": "가임 점수: {percent}",
+    "previousWindow": "이전 주기",
+    "nextWindow": "다음 주기",
+    "thisWindow": "현재 / 다가오는 주기",
+    "laterWindow": "{count}주기 후",
+    "fertilityExplanation": "이 추정치는 임신을 적극적으로 시도하며 피임을 중단한 여성 221명의 임신 데이터를 사용합니다. 참여자들은 매일 성관계 여부를 기록했습니다. Li, Wilcox와 Dunson(2015, 표 3)은 통계 모델을 사용해 주기의 특정 날에 한 번 성관계를 했을 때 임상적 임신이 될 확률을 추정했습니다. 참여자들이 매일 한 번씩 성관계를 했다는 뜻은 아닙니다.\n\n연구에서는 질내 사정 여부를 기록하지 않았습니다. 따라서 이 수치는 질외 사정의 임신 위험을 추정하지 않습니다.\n\n달력은 계산된 배란일이나 직접 설정한 주기 날짜에 맞춰 연구의 곡선을 옮깁니다. 이는 근사치이며 검증된 개인별 예측이 아닙니다. 표가 시작되기 전 날짜에는 첫 번째 값을 적용합니다. 백분율은 집단의 추정치이며 개인의 임신 확률이나 피임 방법이 아닙니다.",
+    "fertilityQuestion": "가임 확률은 어떻게 계산하나요?",
+    "fertilityTooltip": "점수가 높을수록 해당 날짜의 추정 가임력이 높다는 뜻입니다. 피임 없이 임신을 시도한 여성들의 임신 데이터를 바탕으로 합니다. 자세한 내용은 FAQ를 확인하세요."
+  }
+}

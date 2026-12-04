@@ -1,0 +1,121 @@
+{
+  "en": {
+    "htmlLang": "en",
+    "openGraphLocale": "en_US",
+    "direction": "ltr",
+    "label": "English",
+    "shortLabel": "EN"
+  },
+  "fr": {
+    "htmlLang": "fr",
+    "openGraphLocale": "fr_FR",
+    "direction": "ltr",
+    "label": "Français",
+    "shortLabel": "FR"
+  },
+  "de": {
+    "htmlLang": "de",
+    "openGraphLocale": "de_DE",
+    "direction": "ltr",
+    "label": "Deutsch",
+    "shortLabel": "DE"
+  },
+  "ru": {
+    "htmlLang": "ru",
+    "openGraphLocale": "ru_RU",
+    "direction": "ltr",
+    "label": "Русский",
+    "shortLabel": "RU"
+  },
+  "ko": {
+    "htmlLang": "ko",
+    "openGraphLocale": "ko_KR",
+    "direction": "ltr",
+    "label": "한국어",
+    "shortLabel": "KO"
+  },
+  "pl": {
+    "htmlLang": "pl",
+    "openGraphLocale": "pl_PL",
+    "direction": "ltr",
+    "label": "Polski",
+    "shortLabel": "PL"
+  },
+  "zh": {
+    "htmlLang": "zh-Hans",
+    "openGraphLocale": "zh_CN",
+    "direction": "ltr",
+    "label": "简体中文",
+    "shortLabel": "ZH"
+  },
+  "ja": {
+    "htmlLang": "ja",
+    "openGraphLocale": "ja_JP",
+    "direction": "ltr",
+    "label": "日本語",
+    "shortLabel": "JA"
+  },
+  "it": {
+    "htmlLang": "it",
+    "openGraphLocale": "it_IT",
+    "direction": "ltr",
+    "label": "Italiano",
+    "shortLabel": "IT"
+  },
+  "nl": {
+    "htmlLang": "nl",
+    "openGraphLocale": "nl_NL",
+    "direction": "ltr",
+    "label": "Nederlands",
+    "shortLabel": "NL"
+  },
+  "uk": {
+    "htmlLang": "uk",
+    "openGraphLocale": "uk_UA",
+    "direction": "ltr",
+    "label": "Українська",
+    "shortLabel": "UK"
+  },
+  "sw": {
+    "htmlLang": "sw",
+    "openGraphLocale": "sw_KE",
+    "direction": "ltr",
+    "label": "Kiswahili",
+    "shortLabel": "SW"
+  },
+  "ar": {
+    "htmlLang": "ar",
+    "openGraphLocale": "ar_AR",
+    "direction": "rtl",
+    "label": "العربية",
+    "shortLabel": "AR"
+  },
+  "hi": {
+    "htmlLang": "hi",
+    "openGraphLocale": "hi_IN",
+    "direction": "ltr",
+    "label": "हिन्दी",
+    "shortLabel": "HI"
+  },
+  "ta": {
+    "htmlLang": "ta",
+    "openGraphLocale": "ta_IN",
+    "direction": "ltr",
+    "label": "தமிழ்",
+    "shortLabel": "TA"
+  },
+  "pt": {
+    "htmlLang": "pt-PT",
+    "openGraphLocale": "pt_PT",
+    "direction": "ltr",
+    "label": "Português",
+    "shortLabel": "PT"
+  },
+  "id": {
+    "htmlLang": "id",
+    "openGraphLocale": "id_ID",
+    "direction": "ltr",
+    "label": "Bahasa Indonesia",
+    "shortLabel": "ID"
+  }
+}

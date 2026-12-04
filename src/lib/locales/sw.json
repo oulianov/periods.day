@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "Fuatilia hedhi na mzunguko kwa faragha | periods.day",
+    "description": "Rekodi siku za hedhi, kadiria awamu za mzunguko na siku za uwezekano wa kushika mimba. Shiriki kiungo cha faragha. Bila akaunti, ufuatiliaji au kuhifadhi data."
+  },
+  "banner": {
+    "prompt": "Chagua lugha yako.",
+    "continue": "Endelea",
+    "dismiss": "Funga pendekezo la lugha",
+    "select": "Chagua lugha"
+  },
+  "header": {
+    "descriptor": "Fuatilia mzunguko kwa faragha",
+    "language": "Lugha",
+    "share": "Shiriki kiungo chenye siku zako za hedhi ulizorekodi, lengo lako na mipangilio ya muda.",
+    "shareMessage": "Huu ndio mzunguko wangu wa sasa",
+    "shareWebsite": "Shiriki kiungo cha ukurasa huu.",
+    "mobileShare": "Shiriki",
+    "copied": "Kiungo kimenakiliwa",
+    "shareWarning": "Yeyote mwenye kiungo kamili anaweza kuona ulichoingiza. Shiriki kiungo na watu unaowaamini tu."
+  },
+  "hero": {
+    "title": "Fuatilia mzunguko wako wa hedhi. Kwa faragha.",
+    "body": "Fuatilia mzunguko wako na uwashirikishe watu unaowachagua. Si watangazaji.",
+    "noAccount": "Bila akaunti",
+    "noStorage": "Hakuna data inayohifadhiwa",
+    "oneLink": "Kiungo cha kushiriki"
+  },
+  "goal": {
+    "label": "Lengo lako",
+    "conceive": "Nataka watoto",
+    "avoid": "Sitaki watoto",
+    "neutral": "Hakuna",
+    "conceiveMode": {
+      "highest": "Uwezekano wa kushika mimba: mkubwa",
+      "possible": "Uwezekano wa kushika mimba: wastani",
+      "lower": "Uwezekano wa kushika mimba: mdogo",
+      "body": "Siku zilizoangaziwa ni kipindi kinachokadiriwa kufaa kwa kushika mimba.",
+      "fertileWindow": "Wakati unaofaa kujaribu",
+      "fertileLegend": "Kipindi cha kushika mimba"
+    },
+    "avoidMode": {
+      "highest": "Uwezekano wa ujauzito: mkubwa",
+      "possible": "Uwezekano wa ujauzito: wastani",
+      "lower": "Uwezekano wa ujauzito: mdogo",
+      "body": "Makadirio haya hayawezi kutambua siku salama wala kuchukua nafasi ya njia za kuzuia mimba.",
+      "fertileWindow": "Uwezekano mkubwa wa ujauzito",
+      "fertileLegend": "Kipindi cha hatari ya ujauzito"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Gusa tarehe kwenye kalenda ili kuanza",
+    "emptyBody": "Gusa kila siku ya hedhi yako ya hivi karibuni. Ongeza hedhi ya awali ili makadirio yakufae zaidi.",
+    "dayOf": "Siku ya {day} kati ya takriban {length}",
+    "projected": "Kulingana na hedhi yako ya hivi karibuni",
+    "highest": "Uwezekano wa kushika mimba: mkubwa",
+    "possible": "Uwezekano wa kushika mimba: wastani",
+    "lower": "Uwezekano wa kushika mimba: mdogo",
+    "highestBody": "Huenda yai likatolewa hivi karibuni.",
+    "possibleBody": "Mbegu za kiume zinaweza kuishi kwa siku kadhaa kabla ya yai kutolewa.",
+    "lowerBody": "Uwezekano mdogo si kutokuwepo kwa uwezekano; mzunguko unaweza kubadilika.",
+    "phaseLabel": "{phase}",
+    "currentPhase": "Awamu ya sasa: {phase}",
+    "endOfBleeding": "Mwisho wa hedhi: {date}",
+    "nextBleeding": "Hedhi inayofuata: {date}",
+    "nextPeriod": "Hedhi inayofuata",
+    "fertileWindow": "Kipindi cha kushika mimba"
+  },
+  "reminder": {
+    "action": "Nikumbushe",
+    "chooserTitle": "Ongeza kwenye kalenda",
+    "dismiss": "Funga chaguo za kalenda",
+    "downloadFile": "Pakua faili ya kalenda",
+    "googleCalendar": "Kalenda ya Google",
+    "linkLabel": "Fungua ramani yako ya mzunguko ya faragha",
+    "options": {
+      "neutral": "Hedhi",
+      "conceive": "Kipindi kijacho cha uwezekano mkubwa",
+      "avoid": "Kipindi kijacho cha uwezekano mdogo"
+    },
+    "optionsLabel": "Nikumbushe kuhusu",
+    "conceive": {
+      "title": "Uwezekano mkubwa zaidi wa kushika mimba",
+      "description": "Siku zinazokadiriwa kuwa na uwezekano mkubwa zaidi wa kushika mimba. Tarehe zinaweza kubadilika unapoongeza historia ya mizunguko."
+    },
+    "avoid": {
+      "title": "Uwezekano mdogo wa kushika mimba",
+      "description": "Siku zinazokadiriwa kuwa na uwezekano mdogo wa kushika mimba. Mdogo haumaanishi sifuri, na makadirio haya hayachukui nafasi ya njia za kuzuia mimba."
+    },
+    "neutral": {
+      "title": "Hedhi",
+      "description": "Makadirio ya siku za kutokwa damu. Tarehe zinaweza kubadilika unapoongeza historia ya mizunguko."
+    }
+  },
+  "calendar": {
+    "title": "Siku za hedhi",
+    "instruction": "Gusa kila siku uliyotokwa damu ili kuiongeza au kuiondoa",
+    "logged": "Hedhi iliyorekodiwa",
+    "loggedMeaning": "Siku za kutokwa damu ulizoingiza",
+    "periodLegend": "Hedhi",
+    "predictedPeriod": "Hedhi inayokadiriwa",
+    "fertile": "Kipindi cha kushika mimba",
+    "ovulation": "Kutolewa kwa yai",
+    "menstruationWindow": "Hedhi",
+    "lowFertilityWindow": "Uwezekano mdogo wa kushika mimba",
+    "highFertilityWindow": "Uwezekano mkubwa wa kushika mimba",
+    "highestFertilityWindow": "Uwezekano mkubwa zaidi wa kushika mimba",
+    "bleedingLogged": "Siku za hedhi zilizorekodiwa",
+    "recentCycleEstimate": "Makadirio ya mzunguko wa karibuni",
+    "cycleLength": "Urefu wa mzunguko",
+    "logs": "Siku za hedhi zilizorekodiwa: {count}",
+    "today": "Leo",
+    "previousMonth": "Mwezi uliopita",
+    "nextMonth": "Mwezi ujao",
+    "baseline": "Kiwango cha awali: siku 28",
+    "average": "Makadirio ya karibuni: siku {days}",
+    "addHistory": "Rekodi kila siku ya angalau hedhi mbili ili kupata makadirio yanayokufaa zaidi.",
+    "bleedLength": "Muda wa hedhi",
+    "days": "Siku {count}",
+    "dayForms": {
+      "other": "Siku {count}"
+    },
+    "estimatedFromData": "Hedhi zilizotumika: {count}",
+    "notEnoughData": "Ongeza siku za hedhi ili kupata makadirio",
+    "clear": "Futa",
+    "monthLabel": "Mwezi",
+    "yearLabel": "Mwaka",
+    "history": {
+      "title": "Historia ya mizunguko",
+      "measured": "Muda uliorekodiwa",
+      "estimated": "Mzunguko unaokadiriwa",
+      "phaseEstimates": "Muda wa awamu ni makadirio.",
+      "gap": "Muda huu unaweza kujumuisha mizunguko ambayo haikurekodiwa."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Hedhi",
+      "description": "Hedhi inaanza, na huenda ukahisi kuwa na nguvu kidogo."
+    },
+    "follicular": {
+      "label": "Awamu ya folikuli",
+      "description": "Kiwango cha estrojeni huongezeka, na nguvu zako zinaweza kuanza kurudi."
+    },
+    "ovulatory": {
+      "label": "Awamu ya kutolewa kwa yai",
+      "description": "Kutolewa kwa yai na uwezekano wa juu zaidi wa kushika mimba vina uwezekano mkubwa wakati huu."
+    },
+    "luteal": {
+      "label": "Awamu ya lutea",
+      "description": "Kiwango cha projesteroni huongezeka, na dalili za kabla ya hedhi zinaweza kuonekana."
+    }
+  },
+  "howTo": {
+    "title": "Jinsi ya kutumia periods.day",
+    "steps": [
+      {
+        "title": "Ingiza siku zako za hedhi",
+        "body": "Gusa kila siku uliyotokwa damu. Ongeza hedhi za awali ili kupata makadirio yanayokufaa zaidi."
+      },
+      {
+        "title": "Fahamu mzunguko wako na ushiriki kiungo",
+        "body": "Angalia awamu inayokadiriwa, kipindi cha kushika mimba na hedhi inayofuata. Kisha shiriki kiungo na mtu unayemwamini."
+      },
+      {
+        "title": "Hifadhi kiungo kwa masasisho ya baadaye",
+        "body": "Weka kiungo kwenye alamisho au ukihifadhi ili kurudi na kuongeza siku mpya. periods.day haikihifadhi kwa niaba yako."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Hakuna data inayohifadhiwa.",
+    "body": "periods.day haina akaunti, vidakuzi, uchanganuzi au data ya mzunguko iliyohifadhiwa. Rekodi zako zipo tu kwenye kiungo unachoweza kushiriki. Hakuna mtu mwingine anayeweza kuhariri rekodi zako."
+  },
+  "maker": {
+    "title": "Hii ni kwa ajili ya nani?",
+    "body": "periods.day ni kwa yeyote anayetaka kuelewa mzunguko wa hedhi, iwe ni wake mwenyewe au wa mtu anayemjali. Tovuti hii ipo kwa sababu kufuatilia mzunguko hakupaswi kuhitaji akaunti wala kuwapa watangazaji data zako za afya. Jisikie huru kushiriki tovuti hii ikiwa unaona inakufaa!"
+  },
+  "faq": {
+    "title": "Maswali yanayoulizwa mara kwa mara",
+    "body": "Kile periods.day inakadiria, data yako ilipo na kile matokeo yanaweza — na hayawezi — kukuambia.",
+    "items": [
+      {
+        "question": "periods.day inakadiriaje mzunguko wangu?",
+        "answer": "periods.day hutumia siku za hedhi unazoingiza kukadiria mahali unapoweza kuwa katika mzunguko wako. Kadiri unavyoongeza hedhi za awali, ndivyo makadirio yanavyolingana zaidi na mpangilio wako. Bado ni makadirio tu.\n\nTunategemeza makadirio yetu kwenye utafiti",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Data ya mzunguko wangu huhifadhiwaje?",
+        "answer": "Tarehe zako za hedhi, lengo na mipangilio ya muda huwekwa kwa msimbo kwenye kiungo na kusomwa na kivinjari chako. periods.day haihifadhi data hiyo. Kila kiungo ni nakala huru ya data ya wakati huo: wanaoipokea wanaweza kubadilisha nakala yao, lakini si rekodi zako. Mabadiliko hayasawazishwi. Ukiongeza au kubadilisha data, unahitaji kushiriki kiungo kipya ili kutuma toleo lililosasishwa."
+      },
+      {
+        "question": "Naweza kutumia periods.day kuzuia mimba?",
+        "answer": "Hapana. Utabiri wa kalenda hauwezi kutambua siku salama na haupaswi kuchukua nafasi ya njia za kuzuia mimba. Mzunguko unaweza kubadilika, na mimba inaweza kutungwa nje ya kipindi kilichokadiriwa cha uwezekano mkubwa."
+      },
+      {
+        "question": "Kipindi cha kushika mimba kinamaanisha nini?",
+        "answer": "Ni makadirio ya siku ambazo ujauzito una uwezekano mkubwa zaidi. ACOG inaeleza kuwa kipindi hiki ni takriban siku tano kabla ya yai kutolewa hadi siku moja baada ya hapo. Siku ya kutolewa kwa yai yenyewe inaweza kubadilika kutoka mzunguko mmoja hadi mwingine."
+      },
+      {
+        "question": "Vipi ikiwa mizunguko yangu si ya kawaida?",
+        "answer": "Makadirio huwa na uhakika mdogo urefu wa mzunguko unapobadilika. Rekodi kila siku ya hedhi kadhaa ili kupata makadirio yanayokufaa zaidi, na zungumza na mtaalamu wa afya ikiwa una wasiwasi kuhusu mzunguko wako."
+      },
+      {
+        "question": "Nini hutokea ninaposhiriki kiungo changu?",
+        "answer": "Kiungo kamili kina tarehe na lengo ulizoingiza. Unayemshirikisha ataona makadirio yale yale na anaweza kuyabadilisha kwenye kivinjari chake. Kiungo ni cha faragha: data imewekewa msimbo, lakini haijalindwa kwa usimbaji fiche."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Soma mwongozo wa ACOG kuhusu uwezo wa kushika mimba"
+  },
+  "planner": {
+    "ovulationDay": "Siku ya kutolewa kwa yai",
+    "cycleDay": "Siku ya {day}",
+    "edit": "Hariri",
+    "save": "Hifadhi",
+    "cancel": "Ghairi",
+    "automatic": "Tumia thamani iliyokokotolewa",
+    "editHint": "Bofya muda mara mbili au gusa penseli kuuhariri.",
+    "fertility": "Alama ya uwezo wa kushika mimba: {percent}",
+    "previousWindow": "Mzunguko uliopita",
+    "nextWindow": "Mzunguko ujao",
+    "thisWindow": "Mzunguko wa sasa / ujao",
+    "laterWindow": "Baada ya mizunguko {count}",
+    "fertilityExplanation": "Makadirio haya yanatumia data za ujauzito za wanawake 221 waliokuwa wakijaribu kupata ujauzito na walioacha kutumia njia za uzazi wa mpango. Kila siku waliandika kama walifanya ngono. Li, Wilcox na Dunson (2015, jedwali la 3) walitumia modeli ya takwimu kukadiria uwezekano wa ujauzito unaotambulika kitabibu baada ya tendo moja katika siku fulani ya mzunguko. Hii haimaanishi kwamba wanawake walifanya ngono mara moja kila siku.\n\nUtafiti haukurekodi kama shahawa zilimwagwa ndani ya uke. Kwa hiyo, takwimu hizi hazikadirii hatari kwa njia ya kutoa uume kabla ya kumwaga shahawa.\n\nKalenda yetu husogeza mkondo wa utafiti hadi siku iliyohesabiwa ya kutolewa kwa yai au siku ya mzunguko unayoweka. Huu ni ukadiriaji, si utabiri binafsi uliothibitishwa. Siku zilizo kabla ya mwanzo wa jedwali hutumia thamani yake ya kwanza. Asilimia ni makadirio ya kundi la wanawake, si uwezekano wako binafsi wala njia ya uzazi wa mpango.",
+    "fertilityQuestion": "Asilimia za uwezo wa kushika mimba huhesabiwaje?",
+    "fertilityTooltip": "Alama kubwa inaonyesha rutuba inayokadiriwa kuwa kubwa zaidi siku hiyo. Inatokana na data za ujauzito za wanawake waliokuwa wakijaribu kupata ujauzito bila uzazi wa mpango. Maelezo yako kwenye maswali ya mara kwa mara."
+  }
+}

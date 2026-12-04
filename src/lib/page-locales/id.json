@@ -1,0 +1,374 @@
+{
+  "navigation": {
+    "title": "Apa yang ingin kamu pahami?",
+    "home": "Pelacak siklus pribadi"
+  },
+  "estimates": {
+    "highest": "Perkiraan puncak kesuburan",
+    "possible": "Perkiraan kesuburan lebih tinggi",
+    "lower": "Perkiraan kesuburan lebih rendah",
+    "highestBody": "Model memperkirakan ovulasi terjadi di sekitar hari-hari ini. Model ini tidak bisa memastikan ovulasi atau menghitung peluang hamil dari hubungan seks.",
+    "possibleBody": "Hari-hari ini mungkin jatuh sebelum ovulasi, saat sperma bisa bertahan hidup selama beberapa hari. Waktu subur yang sebenarnya bisa bergeser.",
+    "lowerBody": "Perkiraan kesuburan yang lebih rendah bukan berarti tidak ada risiko hamil. Prediksi kalender tidak bisa menentukan hari aman.",
+    "fertileWindow": "Perkiraan masa subur",
+    "ovulation": "Perkiraan ovulasi",
+    "phaseDescriptions": {
+      "menstrual": "Perdarahan menandai awal sebuah siklus.",
+      "follicular": "Fase ini berlangsung dari awal siklus hingga menjelang ovulasi.",
+      "ovulatory": "Kalender memperkirakan ovulasi terjadi di sekitar hari-hari ini.",
+      "luteal": "Fase ini terjadi setelah ovulasi. Sebagian orang mengalami gejala pramenstruasi."
+    }
+  },
+  "pages": {
+    "pregnancy-risk": {
+      "slug": "risiko-hamil-setelah-berhubungan-tanpa-pengaman",
+      "label": "Apakah aku bisa hamil?",
+      "meta": {
+        "title": "Risiko Hamil Setelah Seks Tanpa Pengaman | periods.day",
+        "description": "Berhubungan tanpa pengaman di dekat masa subur? Cek perkiraan siklus, kontrasepsi darurat, dan kapan tes kehamilan. Privat, tanpa akun."
+      },
+      "hero": {
+        "title": "Apakah aku bisa hamil setelah berhubungan tanpa pengaman?",
+        "body": "Lihat kembali perkiraan hari suburmu dan pahami langkah selanjutnya. Kalender tidak bisa memastikan atau menyingkirkan kemungkinan hamil."
+      },
+      "calendar": {
+        "title": "Tanggal haidmu",
+        "instruction": "Ketuk setiap hari kamu haid untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Mulai dari haid terakhirmu",
+        "emptyBody": "Masukkan hari-hari perdarahanmu, bukan tanggal berhubungan. Lalu cek tanggal itu di kalender."
+      },
+      "context": "Ini perkiraan waktu siklus, bukan tes kehamilan. Berhubungan di luar hari yang disorot tetap bisa menyebabkan kehamilan.",
+      "howTo": {
+        "title": "Pahami waktunya. Ketahui batasannya.",
+        "steps": [
+          { "title": "Masukkan hari haid", "body": "Tandai setiap hari haid terakhirmu. Data haid sebelumnya membantu menyesuaikan model, tapi tidak bisa membuatnya pasti." },
+          { "title": "Lihat kembali tanggal berhubungan", "body": "Buka bulan tersebut, lalu arahkan kursor atau tahan tanggalnya untuk melihat perkiraan fase. Ringkasan siklus menampilkan hari ini." },
+          { "title": "Rencanakan tes kehamilan", "body": "Lakukan tes mulai hari pertama kamu telat haid. Jika kamu tidak tahu kapan jadwal haidmu, lakukan tes setidaknya 21 hari setelah hubungan tanpa pengaman terakhir." }
+        ]
+      },
+      "faq": {
+        "title": "Pertanyaan setelah berhubungan tanpa pengaman",
+        "body": "Apa yang bisa diketahui dari waktu siklus, dan kapan harus mencari bantuan.",
+        "items": [
+          { "question": "Apa yang harus kulakukan setelah baru saja berhubungan tanpa pengaman?", "answer": "Jika terjadi dalam 5 hari terakhir, tanyakan sekarang juga ke apoteker atau layanan kesehatan seksual tentang kontrasepsi darurat. Pilihan dan batas waktunya berbeda-beda; makin cepat makin baik. Jangan menunggu perkiraan ini. Jika sudah lebih lama, tetap cari saran.", "sourceLabel": "Panduan kontrasepsi darurat" },
+          { "question": "Apakah ini bisa memberi tahu apakah aku hamil?", "answer": "Tidak. Kalender memperkirakan waktu dari tanggal haid. Kalender tidak tahu kapan kamu benar-benar ovulasi, apakah terjadi pembuahan, atau apakah kamu hamil. Gunakan tes kehamilan pada waktu yang tepat." },
+          { "question": "Apakah aku bisa hamil di luar masa subur?", "answer": "Bisa. Ovulasi bisa bergeser, bahkan pada siklus yang teratur, dan sperma bisa bertahan hidup selama beberapa hari. Hari yang diperkirakan kurang subur tidak menyingkirkan kemungkinan hamil." },
+          { "question": "Kapan sebaiknya aku melakukan tes kehamilan?", "answer": "Mulai hari pertama kamu telat haid, atau setidaknya 21 hari setelah hubungan tanpa pengaman terakhir jika kamu tidak tahu kapan jadwal haidmu. Hasil negatif yang terlalu dini mungkin perlu diulang. Cari saran medis jika haidmu tetap tidak datang." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "apakah-dia-hamil",
+      "label": "Apakah dia hamil?",
+      "meta": {
+        "title": "Apakah Dia Hamil? Waktu & Langkah Selanjutnya | periods.day",
+        "description": "Khawatir setelah berhubungan tanpa pengaman? Lihat tanggal siklus yang dibagikan pasanganmu, batas perkiraan kesuburan, kontrasepsi darurat, dan tes."
+      },
+      "hero": {
+        "title": "Apakah dia hamil?",
+        "body": "Pahami waktunya bersama-sama, dengan tanggal yang dia pilih untuk dibagikan."
+      },
+      "calendar": {
+        "title": "Tanggal haid yang dia bagikan",
+        "instruction": "Ketuk setiap hari dia haid untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Mulai dari tanggal yang dia bagikan",
+        "emptyBody": "Tanyakan tanggal haidnya, atau buka tautan siklus yang dia kirim."
+      },
+      "context": "Tanggal siklus yang dibagikan memberi gambaran, bukan hasil kehamilan. Keputusan tentang kesehatannya tetap ada di tangannya.",
+      "howTo": {
+        "title": "Hadapi kekhawatiran ini bersama",
+        "steps": [
+          { "title": "Tanyakan, jangan berasumsi", "body": "Gunakan hanya tanggal haid yang dia setujui untuk dibagikan. Masukkan hari perdarahan, bukan hari kalian berhubungan." },
+          { "title": "Cek hari itu", "body": "Arahkan kursor atau tahan tanggal berhubungan untuk melihat perkiraan fasenya. Label kurang subur bukan berarti aman; ringkasan menampilkan hari ini." },
+          { "title": "Dukung langkah berikutnya", "body": "Bantu atur konsultasi atau tes jika dia mau. Lakukan tes mulai dari telat haid, atau setidaknya 21 hari setelah hubungan tanpa pengaman terakhir jika jadwal haidnya tidak diketahui." }
+        ]
+      },
+      "faq": {
+        "title": "Kekhawatiran soal kehamilan, dibagi dengan bertanggung jawab",
+        "body": "Jawaban praktis untuk pasangan setelah berhubungan tanpa pengaman.",
+        "items": [
+          { "question": "Bagaimana aku bisa membantu setelah baru saja berhubungan tanpa pengaman?", "answer": "Berhubungan tanpa pengaman dalam 5 hari terakhir? Segera bicarakan kontrasepsi darurat dengannya dan dengan apoteker atau layanan kesehatan seksual. Pilihan dan batas waktunya berbeda-beda. Jangan menunggu kalender; dukung pilihannya.", "sourceLabel": "Pelajari tentang kontrasepsi darurat" },
+          { "question": "Bisakah aku tahu dia hamil dari siklusnya?", "answer": "Tidak. Bahkan tanggal haid yang akurat tidak bisa memastikan hari ovulasi yang tepat atau apakah terjadi kehamilan. Kalender memberi gambaran; tes kehamilan pada waktu yang tepat tetap diperlukan." },
+          { "question": "Bagaimana kalau aku sudah tarik keluar?", "answer": "Metode tarik-keluar (coitus interruptus) bisa gagal dan tidak menyingkirkan kemungkinan hamil. Jika kehamilan tidak diinginkan, segera cari saran tentang kontrasepsi darurat alih-alih mengandalkan waktu siklus." },
+          { "question": "Bagaimana cara membantu tanpa menekannya?", "answer": "Tanyakan dukungan seperti apa yang dia inginkan, dengarkan, dan tawarkan bantuan praktis untuk mendapatkan saran atau tes. Gunakan dan bagikan informasi siklus hanya dengan persetujuannya. Keputusan kesehatan tentang tubuhnya adalah haknya." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "metode-tarik-keluar-masa-subur",
+      "label": "Tarik keluar & masa subur",
+      "meta": {
+        "title": "Tarik Keluar & Masa Subur: Risiko Hamil | periods.day",
+        "description": "Adakah hari yang lebih aman untuk tarik keluar? Pahami perkiraan masa subur, kenapa metode ini bisa gagal, dan kenapa siklus tak bisa gantikan kontrasepsi."
+      },
+      "hero": {
+        "title": "Berpikir untuk tarik keluar? Ketahui batasannya.",
+        "body": "Lihat perkiraan hari subur bersama. Tidak ada tanggal di kalender ini yang membuat metode tarik-keluar andal atau seks tanpa pengaman bebas risiko."
+      },
+      "calendar": {
+        "title": "Jelajahi waktu siklus",
+        "instruction": "Ketuk setiap hari perdarahan untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Pahami siklusnya dulu",
+        "emptyBody": "Gunakan hari haid yang dipilih pasanganmu untuk dibagikan. Perkiraan kesuburan yang lebih rendah tidak pernah jadi lampu hijau untuk seks tanpa pengaman."
+      },
+      "context": "Jangan gunakan perkiraan kesuburan rendah untuk memilih kapan mengandalkan metode tarik-keluar. Gunakan kontrasepsi jika kamu ingin mencegah kehamilan.",
+      "howTo": {
+        "title": "Rencanakan keintiman dengan informasi yang lebih baik",
+        "steps": [
+          { "title": "Gunakan tanggal yang dibagikan", "body": "Masukkan hari haid dengan persetujuan pasanganmu. Model menyorot perkiraan fase siklus, bukan kadar hormon yang diukur." },
+          { "title": "Pahami ketidakpastiannya", "body": "Arahkan kursor atau tahan sebuah tanggal untuk melihat konteksnya. Ovulasi bisa bergeser, dan sperma bisa bertahan berhari-hari; rendah bukan berarti nol." },
+          { "title": "Sepakati perlindungan", "body": "Bicarakan kontrasepsi dan kondom bersama. Kalender tidak bisa menggantikan rencana pencegahan kehamilan yang andal atau persetujuan yang berkelanjutan." }
+        ]
+      },
+      "faq": {
+        "title": "Metode tarik-keluar dan apa yang disebut hari aman",
+        "body": "Pahami batasannya sebelum mengambil keputusan.",
+        "items": [
+          { "question": "Apakah tarik keluar melindungi dari kehamilan atau IMS?", "answer": "Metode tarik-keluar bisa gagal. Baik tarik keluar maupun pelacakan siklus tidak melindungi dari infeksi menular seksual; kondom mengurangi risiko IMS. Jika seks tanpa pengaman sudah terjadi, segera cari saran tentang kontrasepsi darurat.", "sourceLabel": "Baca tentang metode kesadaran kesuburan dan tarik-keluar" },
+          { "question": "Kapan aman untuk tarik keluar?", "answer": "Tidak ada tanggal kalender yang menjamin metode tarik-keluar akan mencegah kehamilan. Prediksi haid tidak bisa memastikan ovulasi, dan metode tarik-keluar sendiri bisa gagal. Gunakan kontrasepsi jika mencegah kehamilan penting bagimu." },
+          { "question": "Apakah berhubungan saat haid pasti tidak hamil?", "answer": "Tidak. Siklus yang lebih pendek atau berubah-ubah serta daya tahan sperma bisa memungkinkan kehamilan dari hubungan saat perdarahan. Perdarahan bukan bukti hari aman." },
+          { "question": "Apakah ini metode kontrasepsi kesadaran kesuburan?", "answer": "Bukan. Metode kesadaran kesuburan memerlukan instruksi dan pemantauan khusus, seperti suhu tubuh dan lendir serviks. Aplikasi ini hanya memodelkan tanggal haid dan tidak boleh digunakan sebagai kontrasepsi." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "haid-saat-liburan",
+      "label": "Apakah haidku akan bentrok dengan perjalananku?",
+      "meta": {
+        "title": "Haid Saat Liburan? Perencana Haid | periods.day",
+        "description": "Merencanakan liburan atau akhir pekan di luar kota? Lihat perkiraan tanggal haid di sekitar perjalananmu, siapkan perlengkapan, dan sisakan waktu cadangan."
+      },
+      "hero": {
+        "title": "Apakah haidku akan ikut liburan?",
+        "body": "Lihat ke depan untuk perjalanan, festival, atau akhir pekan di luar kota. Perkirakan kapan haidmu mungkin datang dan berkemas dengan lebih tenang."
+      },
+      "calendar": {
+        "title": "Kalender haid & perjalananmu",
+        "instruction": "Ketuk setiap hari kamu haid untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Rencanakan dari haid terakhirmu",
+        "emptyBody": "Tambahkan hari-hari perdarahan terbarumu. Lalu buka bulan liburanmu untuk melihat kemungkinan bentrok."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Sedikit persiapan sebelum berangkat",
+        "steps": [
+          { "title": "Catat haid terbaru", "body": "Kamu bisa memasukkan tanggal haid yang lalu atau yang akan datang. Tanggal yang lalu membentuk ritme yang dihitung; tanggal mendatang menjadi patokan rencanamu dan tetap berupa perkiraan." },
+          { "title": "Telusuri tanggal perjalananmu", "body": "Geser kalender ke tanggal perjalananmu dan cek perkiraan perdarahan. Arahkan kursor atau tahan sebuah tanggal untuk detail; ringkasan siklus tetap menampilkan hari ini." },
+          { "title": "Bersiap dan simpan tautanmu", "body": "Bawa perlengkapan dan sisakan beberapa hari yang fleksibel. Simpan tautan pribadimu, atau tambahkan pengingat haid lewat opsi kalender." }
+        ]
+      },
+      "faq": {
+        "title": "Haid, perjalanan, dan akhir pekan di luar kota",
+        "body": "Buat rencana berdasarkan perkiraan tanpa menganggapnya tanggal pasti.",
+        "items": [
+          { "question": "Bagaimana aku harus bersiap jika haidku mungkin bentrok dengan perjalanan?", "answer": "Perkiraan tanggal haid bisa bergeser. Bawa perlengkapan pilihanmu meskipun tidak terlihat bentrok, dan buat rencana yang fleksibel. Jika haidmu berubah atau membuatmu khawatir, cari saran medis.", "sourceLabel": "Pahami haid tidak teratur" },
+          { "question": "Bisakah aku tahu apakah haidku akan bentrok dengan liburan?", "answer": "Kamu bisa melihat kemungkinan bentrok antara tanggal perjalanan dan perkiraan perdarahan. Ini bukan jaminan: panjang siklus bervariasi, dan perkiraan yang makin jauh ke depan makin kurang bisa diandalkan." },
+          { "question": "Bagaimana jika siklusku tidak teratur?", "answer": "Rata-rata terbaru bisa menyembunyikan rentang panjang siklus yang lebar. Sisakan waktu cadangan lebih banyak, bawa perlengkapan, dan hindari membuat rencana berdasarkan satu tanggal pasti. Cari saran medis jika kamu khawatir dengan perubahannya." },
+          { "question": "Apakah aplikasi ini bisa menunda haidku untuk perjalanan?", "answer": "Tidak. Aplikasi ini hanya memperkirakan waktu. Jika kamu ingin membahas penundaan haid, konsultasikan dulu dengan tenaga kesehatan yang berkompeten; pilihan yang sesuai bergantung pada riwayat kesehatanmu." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "memahami-siklus-pasangan",
+      "label": "Pahami siklusnya",
+      "meta": {
+        "title": "PMS & Pasanganmu: Pahami Siklusnya | periods.day",
+        "description": "Pelajari fase menstruasi dan kemungkinan gejala PMS. Lihat tanggal yang dibagikan pasanganmu dan cara mendukungnya tanpa berasumsi soal suasana hatinya."
+      },
+      "hero": {
+        "title": "Apakah ini PMS? Mulailah dengan mengobrol.",
+        "body": "Siklus bisa memberi gambaran, tapi tidak bisa menjelaskan perasaannya. Pelajari fase-fasenya dan tanyakan dukungan seperti apa yang benar-benar dia inginkan."
+      },
+      "calendar": {
+        "title": "Siklusnya, dibagikan atas pilihannya",
+        "instruction": "Ketuk setiap hari dia haid untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Biarkan dia memilih apa yang dibagikan",
+        "emptyBody": "Buka tautan yang dia kirim atau tambahkan hari haid dengan persetujuannya. Kalender memperkirakan fase, bukan emosi."
+      },
+      "context": "PMS bisa terjadi sebelum haid, tapi gejalanya berbeda-beda. Perasaannya valid apa pun perkiraan fasenya.",
+      "howTo": {
+        "title": "Ubah pemahaman menjadi kepedulian",
+        "steps": [
+          { "title": "Hormati privasinya", "body": "Gunakan hanya tanggal yang dia pilih untuk dibagikan. Tautan siklus pribadi berisi informasi sensitif; jangan meneruskannya tanpa izin." },
+          { "title": "Belajar, tanpa berasumsi", "body": "Baca keterangan tiap fase. Gejala pramenstruasi bisa muncul sebelum perdarahan, tapi tidak semua orang mengalaminya dengan cara yang sama." },
+          { "title": "Tanyakan apa yang bisa membantu", "body": "Dengarkan pengalamannya dan tawarkan dukungan praktis. Biarkan dia memutuskan apakah ingin mencatat gejala atau berbicara dengan tenaga medis." }
+        ]
+      },
+      "faq": {
+        "title": "Memahami pasangan, lebih dari sekadar kalender",
+        "body": "Memahami siklus seharusnya mendukung komunikasi, bukan menggantikannya.",
+        "items": [
+          { "question": "Bisakah kalender menjelaskan suasana hatinya atau mendiagnosis PMS?", "answer": "Kalender tidak bisa memberi tahu kenapa seseorang marah atau mendiagnosis PMS. Dengarkan tanpa meremehkan kekhawatirannya. Jika gejalanya mengganggu kehidupan sehari-hari, dukung dia untuk mencari perawatan jika dia mau.", "sourceLabel": "Pelajari tentang gejala PMS dan dukungannya" },
+          { "question": "Apakah dia marah karena sedang haid?", "answer": "Kamu tidak bisa tahu dari tanggal siklus. Perasaan punya banyak penyebab dan layak didengarkan. Sebagian orang mengalami PMS sebelum haid, tapi itu bukan alasan untuk mengabaikan apa yang dikatakan pasanganmu." },
+          { "question": "Kapan gejala PMS muncul?", "answer": "PMS menggambarkan gejala pada minggu-minggu sebelum haid. Pengalamannya berbeda antarorang dan antarsiklus. Kalender tidak bisa mendiagnosisnya; mencatat gejala setidaknya selama dua siklus bisa membantu tenaga medis menilai polanya." },
+          { "question": "Apa cara yang baik untuk mendukungnya?", "answer": "Tanyakan, dengarkan, dan hormati jawabannya. Berikan dukungan yang dia inginkan, entah itu bantuan praktis, ruang sendiri, atau ditemani. Jika gejalanya memengaruhi kehidupan sehari-hari, dorong dia untuk mendapatkan perawatan tanpa memutuskan untuknya." }
+        ]
+      }
+    },
+    "period-calculator": {
+      "slug": "kalkulator-haid-online",
+      "label": "Kalkulator siklus haid online",
+      "meta": {
+        "title": "Kalkulator Siklus Haid Gratis & Perkiraan Haid | periods.day",
+        "description": "Kalkulator siklus haid online gratis. Hitung panjang siklus, perkiraan tanggal menstruasi, dan fase siklus dari hari perdarahan yang dicatat."
+      },
+      "hero": {
+        "title": "Kalkulator siklus haid online gratis",
+        "body": "Perkirakan tanggal menstruasi berikutnya, panjang siklus, dan fase siklus dari hari perdarahan yang dicatat. Data tetap tersimpan di tautan pribadi."
+      },
+      "calendar": {
+        "title": "Perkiraan tanggal menstruasi",
+        "instruction": "Ketuk setiap hari perdarahan untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Masukkan tanggal perdarahan haid",
+        "emptyBody": "Hari perdarahan yang dicatat adalah data masukan. Data haid sebelumnya membantu memperkirakan panjang siklus dari jarak antar awal haid."
+      },
+      "context": "Tanggal yang diperkirakan bersifat perkiraan. Model kalender ini tidak mengukur ovulasi, tidak mendiagnosis kondisi, dan tidak menggantikan kontrasepsi.",
+      "howTo": {
+        "title": "Cara kerja kalkulator siklus haid",
+        "steps": [
+          { "title": "Catat tanggal haid", "body": "Setiap hari perdarahan yang dicatat menjadi bagian dari riwayat haid. Jarak antar awal haid menjadi dasar perkiraan panjang siklus." },
+          { "title": "Periksa tanggal yang dihitung", "body": "Ringkasan menampilkan perkiraan fase untuk tanggal hari ini. Bulan di kalender dan keterangan tanggal menampilkan perdarahan yang dicatat dan perkiraan fase siklus." },
+          { "title": "Simpan atau perbarui perhitungan", "body": "Tautan pribadi menyimpan tanggal masukan. Catatan perdarahan baru memperbarui perkiraan; ekspor kalender memberi pengingat untuk peristiwa yang diperkirakan." }
+        ]
+      },
+      "faq": {
+        "title": "Kalkulator siklus haid: metode dan keterbatasan",
+        "body": "Data masukan, metode perhitungan, perkiraan tanggal, dan privasi.",
+        "items": [
+          { "question": "Bagaimana cara kerja kalkulator siklus haid online gratis ini?", "answer": "Kalkulator menghitung panjang siklus dari jarak antar awal haid yang dicatat, dengan bobot lebih besar pada jarak terbaru yang bisa digunakan. Tanpa jarak yang bisa digunakan, kalkulator memakai patokan 28 hari. Lama perdarahan diatur lima hari secara bawaan sampai cukup banyak haid lengkap yang dicatat." },
+          { "question": "Seberapa akurat tanggal menstruasi yang dihitung?", "answer": "Hasilnya berupa perkiraan, bukan tanggal pasti. Variasi siklus yang normal, stres, dan kontrasepsi hormonal bisa menggeser pola perdarahan. Panjang siklus yang berubah-ubah dan perkiraan yang makin jauh ke depan mengurangi kepastian.", "sourceLabel": "Variasi siklus menstruasi (NHS)" },
+          { "question": "Tanggal mana yang dihitung sebagai data masukan?", "answer": "Kamu bisa memasukkan tanggal haid yang lalu atau yang akan datang. Tanggal yang lalu membentuk ritme yang dihitung; tanggal mendatang menjadi patokan rencanamu dan tetap berupa perkiraan." },
+          { "question": "Bisakah kalkulator haid ini memastikan ovulasi atau mencegah kehamilan?", "answer": "Tidak. Perkiraan kalender tidak mengukur ovulasi, tidak menentukan hari aman, dan tidak memastikan status kehamilan. Alat online ini bukan metode kontrasepsi, tes kehamilan, atau alat diagnosis." },
+          { "question": "Apakah kalkulator ini gratis, dan di mana data disimpan?", "answer": "Kalkulator siklus haid ini gratis dan tidak memerlukan akun. Tanggal yang dicatat dikodekan di dalam tautan pribadi, tanpa data akun yang disimpan atau penyimpanan browser. Siapa pun yang memiliki tautan lengkapnya bisa membaca datanya." }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Bahasa kalkulator" },
+        "header": { "share": "Bagikan tautan perhitungan" },
+        "calendar": {
+          "logged": "Menstruasi tercatat",
+          "loggedMeaning": "Hari perdarahan haid yang dicatat",
+          "periodLegend": "Menstruasi",
+          "predictedPeriod": "Perkiraan menstruasi",
+          "bleedingLogged": "Hari perdarahan dicatat",
+          "cycleLength": "Panjang siklus",
+          "bleedLength": "Lama haid",
+          "addHistory": "Catatan lengkap untuk setidaknya dua kali haid memungkinkan perkiraan dari jarak siklus yang tercatat.",
+          "notEnoughData": "Data haid belum cukup"
+        },
+        "reminder": {
+          "action": "Ekspor kalender",
+          "chooserTitle": "Ekspor perkiraan tanggal",
+          "optionsLabel": "Jenis acara",
+          "linkLabel": "Buka perhitungan",
+          "neutral": {
+            "title": "Perkiraan menstruasi",
+            "description": "Perkiraan tanggal perdarahan haid. Tambahan riwayat yang dicatat bisa mengubah perkiraan."
+          }
+        },
+        "privacy": {
+          "title": "Tidak ada data yang disimpan.",
+          "body": "periods.day tidak punya akun, cookie, analitik, atau data siklus yang disimpan. Datamu hanya ada di tautan yang bisa kamu bagikan. Tidak ada orang lain yang bisa mengubah datamu.",
+          "warning": "Siapa pun yang memiliki tautan lengkapnya bisa membaca datanya. Data ini dikodekan, bukan dienkripsi. Catatan haid hanya boleh dimasukkan atau dibagikan dengan persetujuan orang yang datanya dicatat."
+        },
+        "maker": {
+          "title": "Tentang kalkulator online gratis ini",
+          "body": "periods.day memperkirakan waktu siklus haid dari tanggal perdarahan yang dicatat. Model ini menghitung panjang siklus, perkiraan menstruasi, dan perkiraan fase siklus; model ini tidak mengukur hormon atau menetapkan diagnosis klinis."
+        },
+        "navigation": {
+          "title": "Alat siklus terkait",
+          "labels": {
+            "tracker": "Pelacak siklus pribadi",
+            "pregnancy-risk": "Risiko hamil setelah berhubungan tanpa pengaman",
+            "partner-pregnancy": "Waktu kehamilan untuk pasangan",
+            "safer-sex": "Metode tarik-keluar dan masa subur",
+            "holiday": "Menstruasi dan perjalanan",
+            "partner-cycle": "Fase siklus dan dukungan untuk pasangan",
+            "period-calculator": "Kalkulator siklus haid online",
+            "body-planner": "Perencana tubuhku"
+          }
+        }
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Perencana tubuhku",
+      "meta": {
+        "title": "Perencana tubuhku | periods.day",
+        "description": "Sisakan waktu untuk istirahat, perjalanan, kerja, dan semuanya. Petakan tanggal haidmu, atur ritmemu, dan pilih siklus mana yang ditambahkan ke kalendermu."
+      },
+      "hero": {
+        "title": "Rencanakan harimu sesuai tubuhmu.",
+        "body": "Sisakan waktu untuk istirahat, perjalanan, kerja, dan semuanya. Petakan tanggal haidmu, atur ritmemu, dan pilih siklus mendatang mana yang ingin ditambahkan ke kalendermu."
+      },
+      "calendar": {
+        "title": "Perencana tubuhku",
+        "instruction": "Ketuk setiap hari kamu haid untuk menambah atau menghapusnya"
+      },
+      "tracker": {
+        "emptyTitle": "Ketuk tanggal di kalender untuk memulai",
+        "emptyBody": "Sisakan waktu untuk istirahat, perjalanan, kerja, dan semuanya. Petakan tanggal haidmu, atur ritmemu, dan pilih siklus mendatang mana yang ingin ditambahkan ke kalendermu."
+      },
+      "context": "Gunakan tanggal-tanggal ini sebagai panduan fleksibel untuk rencanamu. Energi, gejala, dan preferensimu bersifat pribadi; fase siklus tidak menentukan apa yang bisa kamu lakukan.",
+      "howTo": {
+        "title": "Perencana tubuhku",
+        "steps": [
+          {
+            "title": "Petakan ritmemu",
+            "body": "Tambahkan tanggal haid yang lalu atau yang akan datang. Klik dua kali durasi siklus atau haid untuk memakai perkiraanmu sendiri."
+          },
+          {
+            "title": "Beri ruang untuk rencanamu",
+            "body": "Telusuri bulan-bulan mendatang untuk merencanakan perjalanan, minggu sibuk, atau waktu santai dengan perkiraan haid tetap terlihat."
+          },
+          {
+            "title": "Ingat siklus yang kamu pilih",
+            "body": "Buka pengingat dan gunakan tanda panah untuk memilih siklus ini, siklus berikutnya, atau siklus setelahnya. Tambahkan ke kalendermu."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Pertanyaan yang sering diajukan",
+        "body": "Apa yang diperkirakan periods.day, di mana datamu berada, dan apa yang bisa—dan tidak bisa—disampaikan oleh hasilnya.",
+        "items": [
+          {
+            "question": "Bagaimana periods.day memperkirakan siklusku?",
+            "answer": "periods.day menggunakan hari haid yang kamu masukkan untuk memperkirakan posisimu dalam siklus. Makin banyak haid sebelumnya yang kamu tambahkan, makin personal perkiraannya. Tapi tetap saja ini hanya perkiraan."
+          },
+          {
+            "question": "Bagaimana data siklusku disimpan?",
+            "answer": "Tanggal haid, tujuan, dan pengaturan durasimu dikodekan di dalam tautan dan dibaca di browsermu. periods.day tidak menyimpannya. Setiap tautan adalah salinan yang berdiri sendiri: orang yang kamu bagikan tautan bisa mengubah salinan mereka sendiri, tapi tidak bisa mengubah datamu. Perubahan tidak disinkronkan. Jika kamu menambah atau mengubah data, kamu perlu membagikan tautan baru untuk mengirim versi terbarunya."
+          },
+          {
+            "question": "Bisakah aku memakai periods.day sebagai alat KB?",
+            "answer": "Jangan bercanda. Prediksi kalender tidak bisa menentukan hari aman dan tidak boleh menggantikan kontrasepsi. Waktu siklus bisa berubah, dan kehamilan bisa terjadi di luar perkiraan masa subur."
+          },
+          {
+            "question": "Apa arti masa subur?",
+            "answer": "Masa subur adalah perkiraan hari-hari ketika kehamilan lebih mungkin terjadi. ACOG menggambarkan masa subur kira-kira sebagai lima hari sebelum ovulasi hingga satu hari setelahnya; ovulasi sendiri bisa bergeser dari siklus ke siklus."
+          },
+          {
+            "question": "Bagaimana jika siklusku tidak teratur?",
+            "answer": "Prediksi kurang bisa diandalkan jika panjang siklus berubah-ubah. Catat setiap hari dari beberapa kali haid untuk perkiraan yang lebih personal, dan bicarakan dengan tenaga medis jika kamu khawatir dengan siklusmu."
+          },
+          {
+            "question": "Apa yang terjadi saat aku membagikan tautanku?",
+            "answer": "URL lengkapnya berisi tanggal dan tujuan pelacakan yang kamu masukkan. Siapa pun yang kamu bagikan tautan akan melihat perkiraan yang sama dan bisa mengubahnya di browser mereka sendiri. Perlakukan tautan ini sebagai hal pribadi: datanya dikodekan, bukan dienkripsi."
+          }
+        ]
+      }
+    }
+  }
+}

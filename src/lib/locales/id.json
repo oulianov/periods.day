@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Pelacak Haid & Siklus Menstruasi Privat | periods.day",
+    "description": "Catat hari haid, perkirakan fase siklus dan masa subur, lalu bagikan tautan privat ke orang yang kamu percaya—tanpa akun, cookie, analitik, atau penyimpanan."
+  },
+  "banner": {
+    "prompt": "Pilih bahasamu.",
+    "continue": "Lanjutkan",
+    "dismiss": "Tutup saran bahasa",
+    "select": "Pilih bahasa"
+  },
+  "header": {
+    "descriptor": "Pelacak siklus privat",
+    "language": "Bahasa",
+    "share": "Bagikan tautan berisi catatan haid, tujuan, dan pengaturan durasimu.",
+    "shareMessage": "Ini siklusku saat ini",
+    "shareWebsite": "Bagikan tautan ke halaman ini.",
+    "mobileShare": "Bagikan",
+    "copied": "Tautan disalin",
+    "shareWarning": "Siapa pun yang punya tautan lengkapnya bisa melihat catatanmu. Bagikan hanya ke orang yang kamu percaya."
+  },
+  "hero": {
+    "title": "Pantau siklus menstruasimu. Secara privat.",
+    "body": "Pantau dan bagikan siklusmu dengan orang pilihanmu. Bukan pengiklan.",
+    "noAccount": "Tanpa akun",
+    "noStorage": "Tanpa data tersimpan",
+    "oneLink": "Tautan yang bisa dibagikan"
+  },
+  "goal": {
+    "label": "Tujuanmu",
+    "conceive": "Aku ingin punya anak",
+    "avoid": "Aku belum ingin punya anak",
+    "neutral": "Tidak ada",
+    "conceiveMode": {
+      "highest": "Peluang hamil: tinggi",
+      "possible": "Peluang hamil: sedang",
+      "lower": "Peluang hamil: rendah",
+      "body": "Hari yang ditandai adalah perkiraan masa pembuahanmu.",
+      "fertileWindow": "Waktu terbaik untuk mencoba",
+      "fertileLegend": "Masa pembuahan"
+    },
+    "avoidMode": {
+      "highest": "Risiko hamil: tinggi",
+      "possible": "Risiko hamil: sedang",
+      "lower": "Risiko hamil: rendah",
+      "body": "Perkiraan ini tidak bisa menentukan hari aman atau menggantikan kontrasepsi.",
+      "fertileWindow": "Kemungkinan hamil lebih tinggi",
+      "fertileLegend": "Masa risiko hamil"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Ketuk tanggal di kalender untuk mulai",
+    "emptyBody": "Ketuk setiap hari haid terakhirmu. Tambahkan haid sebelumnya agar perkiraan lebih personal.",
+    "dayOf": "Hari {day} dari ~{length}",
+    "projected": "Berdasarkan haid terakhirmu",
+    "highest": "Peluang subur: tinggi",
+    "possible": "Peluang subur: sedang",
+    "lower": "Peluang subur: rendah",
+    "highestBody": "Ovulasi kemungkinan sudah dekat.",
+    "possibleBody": "Sperma bisa bertahan beberapa hari sebelum ovulasi.",
+    "lowerBody": "Rendah bukan berarti nol; siklus bisa bergeser.",
+    "phaseLabel": "Fase {phase}",
+    "currentPhase": "Fase saat ini: {phase}",
+    "endOfBleeding": "Akhir perdarahan: {date}",
+    "nextBleeding": "Perdarahan berikutnya: {date}",
+    "nextPeriod": "Haid berikutnya",
+    "fertileWindow": "Masa subur"
+  },
+  "reminder": {
+    "action": "Ingatkan aku",
+    "chooserTitle": "Tambahkan ke kalendermu",
+    "dismiss": "Tutup opsi kalender",
+    "downloadFile": "Unduh file kalender",
+    "googleCalendar": "Google Kalender",
+    "linkLabel": "Buka peta siklus privatmu",
+    "options": {
+      "neutral": "Haid",
+      "conceive": "Masa sangat subur berikutnya",
+      "avoid": "Masa kurang subur berikutnya"
+    },
+    "optionsLabel": "Ingatkan aku tentang",
+    "conceive": {
+      "title": "Masa paling subur",
+      "description": "Perkiraan hari paling subur. Tanggal bisa berubah saat kamu menambah riwayat siklus."
+    },
+    "avoid": {
+      "title": "Masa kurang subur",
+      "description": "Perkiraan hari kurang subur. Rendah bukan berarti nol, dan perkiraan ini tidak menggantikan kontrasepsi."
+    },
+    "neutral": {
+      "title": "Haid",
+      "description": "Perkiraan hari perdarahan. Tanggal bisa berubah saat kamu menambah riwayat siklus."
+    }
+  },
+  "calendar": {
+    "title": "Hari haid",
+    "instruction": "Ketuk setiap hari kamu berdarah untuk menambah atau menghapusnya",
+    "logged": "Haid tercatat",
+    "loggedMeaning": "Hari perdarahan yang kamu masukkan",
+    "periodLegend": "Haid",
+    "predictedPeriod": "Perkiraan haid",
+    "fertile": "Masa subur",
+    "ovulation": "Ovulasi",
+    "menstruationWindow": "Haid",
+    "lowFertilityWindow": "Masa kurang subur",
+    "highFertilityWindow": "Masa sangat subur",
+    "highestFertilityWindow": "Masa paling subur",
+    "bleedingLogged": "Hari haid tercatat",
+    "recentCycleEstimate": "Perkiraan siklus terkini",
+    "cycleLength": "Panjang siklus",
+    "logs": "Hari haid tercatat: {count}",
+    "today": "Hari ini",
+    "baseline": "Acuan 28 hari",
+    "average": "Perkiraan terkini: {days} hari",
+    "addHistory": "Catat setiap hari dari minimal dua kali haid agar perkiraanmu lebih personal.",
+    "bleedLength": "Lama haid",
+    "days": "{count} hari",
+    "estimatedFromData": "Haid tercatat yang dipakai: {count}",
+    "notEnoughData": "Tambahkan hari haid untuk perkiraan",
+    "clear": "Hapus",
+    "previousMonth": "Bulan sebelumnya",
+    "nextMonth": "Bulan berikutnya",
+    "dayForms": {
+      "one": "{count} hari",
+      "other": "{count} hari"
+    },
+    "monthLabel": "Bulan",
+    "yearLabel": "Tahun",
+    "history": {
+      "title": "Riwayat siklus",
+      "measured": "Interval tercatat",
+      "estimated": "Perkiraan siklus",
+      "phaseEstimates": "Panjang fase adalah perkiraan.",
+      "gap": "Interval ini mungkin mencakup siklus yang tidak tercatat."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstruasi",
+      "description": "Haidmu dimulai, dan energimu mungkin lebih rendah."
+    },
+    "follicular": {
+      "label": "Folikular",
+      "description": "Estrogen meningkat, dan energimu mungkin mulai naik."
+    },
+    "ovulatory": {
+      "label": "Ovulasi",
+      "description": "Ovulasi paling mungkin terjadi sekarang, saat kesuburan memuncak."
+    },
+    "luteal": {
+      "label": "Luteal",
+      "description": "Progesteron meningkat, dan gejala PMS mungkin muncul."
+    }
+  },
+  "howTo": {
+    "title": "Cara memakai periods.day",
+    "steps": [
+      {
+        "title": "Masukkan hari haidmu",
+        "body": "Ketuk setiap hari kamu berdarah. Tambahkan haid sebelumnya agar perkiraan lebih personal."
+      },
+      {
+        "title": "Kenali siklusmu dan bagikan tautannya",
+        "body": "Lihat perkiraan fase, masa subur, dan haid berikutnya, lalu bagikan tautannya ke orang yang kamu percaya."
+      },
+      {
+        "title": "Simpan tautan untuk diperbarui nanti",
+        "body": "Bookmark atau simpan tautannya untuk kembali dan menambah hari baru nanti. periods.day tidak menyimpannya untukmu."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Tanpa data tersimpan.",
+    "body": "periods.day tidak punya akun, cookie, analitik, atau data siklus tersimpan. Catatanmu hanya ada di tautan yang bisa kamu bagikan. Tidak ada orang lain yang bisa mengubah catatanmu."
+  },
+  "maker": {
+    "title": "Untuk siapa ini?",
+    "body": "periods.day untuk siapa saja yang ingin memahami siklus menstruasi, baik siklus sendiri maupun siklus orang yang mereka sayangi. Situs ini ada karena memantau siklus seharusnya tidak berarti harus membuat akun atau menyerahkan data kesehatanmu ke pengiklan. Silakan bagikan kalau menurutmu bermanfaat!"
+  },
+  "faq": {
+    "title": "Pertanyaan yang sering diajukan",
+    "body": "Apa yang diperkirakan periods.day, di mana datamu berada, dan apa yang bisa—dan tidak bisa—disampaikan hasilnya.",
+    "items": [
+      {
+        "question": "Bagaimana periods.day memperkirakan siklusku?",
+        "answer": "periods.day memakai hari haid yang kamu masukkan untuk memperkirakan posisimu dalam siklus. Makin banyak haid sebelumnya yang kamu tambahkan, makin personal perkiraannya. Tetap saja, ini hanya perkiraan.\n\nPerkiraan kami didasarkan pada",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Bagaimana data siklusku disimpan?",
+        "answer": "Tanggal haid, tujuan, dan pengaturan durasimu dikodekan di dalam tautan dan dibaca di browsermu. periods.day tidak menyimpannya. Setiap tautan adalah salinan yang berdiri sendiri: orang yang kamu bagikan bisa mengubah salinan mereka, tapi tidak bisa mengubah catatanmu. Perubahan tidak disinkronkan. Jika kamu menambah atau mengubah data, kamu perlu membagikan tautan baru untuk mengirim versi terbarunya."
+      },
+      {
+        "question": "Bisakah aku memakai periods.day sebagai alat KB?",
+        "answer": "Jangan, ya. Prediksi kalender tidak bisa menentukan hari aman dan tidak boleh menggantikan kontrasepsi. Waktu siklus bisa berubah, dan kehamilan bisa terjadi di luar perkiraan masa subur."
+      },
+      {
+        "question": "Apa arti masa subur?",
+        "answer": "Ini adalah perkiraan hari-hari saat kehamilan lebih mungkin terjadi. ACOG menggambarkan masa subur kira-kira sebagai lima hari sebelum ovulasi hingga satu hari setelahnya; ovulasi sendiri bisa bergeser dari siklus ke siklus."
+      },
+      {
+        "question": "Bagaimana jika siklusku tidak teratur?",
+        "answer": "Prediksi kurang akurat jika panjang siklus bervariasi. Catat setiap hari dari beberapa kali haid agar perkiraan lebih personal, dan bicarakan dengan tenaga medis jika kamu khawatir tentang siklusmu."
+      },
+      {
+        "question": "Apa yang terjadi saat aku membagikan tautanku?",
+        "answer": "URL lengkapnya memuat tanggal dan tujuan pemantauan yang kamu masukkan. Siapa pun yang kamu bagikan akan melihat perkiraan yang sama dan bisa mengubahnya di browser mereka sendiri. Anggap tautan ini privat: datanya dikodekan, bukan dienkripsi."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Baca panduan kesuburan ACOG"
+  },
+  "planner": {
+    "ovulationDay": "Hari ovulasi",
+    "cycleDay": "Hari {day}",
+    "edit": "Ubah",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "automatic": "Pakai nilai hasil hitungan",
+    "editHint": "Klik dua kali sebuah nilai untuk mengubahnya, atau ketuk ikon pensil.",
+    "fertility": "Skor kesuburan: {percent}",
+    "previousWindow": "Siklus sebelumnya",
+    "nextWindow": "Siklus berikutnya",
+    "thisWindow": "Siklus saat ini / mendatang",
+    "laterWindow": "{count} siklus kemudian",
+    "fertilityExplanation": "Perkiraan ini memakai data kehamilan dari 221 perempuan yang sedang aktif berusaha punya anak dan sudah berhenti memakai kontrasepsi. Setiap hari, mereka mencatat apakah mereka berhubungan seksual. Li, Wilcox dan Dunson (2015, Tabel 3) memakai model statistik untuk memperkirakan peluang kehamilan klinis dari satu kali hubungan pada hari siklus tertentu. Ini tidak berarti para perempuan itu berhubungan seksual sekali setiap hari.\n\nStudi ini tidak mencatat apakah ejakulasi terjadi di dalam vagina. Karena itu, angka-angka ini tidak memperkirakan risiko dengan metode senggama terputus.\n\nKalender kami menggeser kurva studi tersebut agar sesuai dengan hari ovulasi hasil hitungan atau hari siklus yang kamu atur. Ini adalah pendekatan, bukan prediksi personal yang sudah divalidasi. Hari-hari sebelum awal tabel memakai nilai pertamanya. Persentasenya adalah perkiraan populasi, bukan peluang pribadimu atau metode kontrasepsi.",
+    "fertilityQuestion": "Bagaimana persentase kesuburan dihitung?",
+    "fertilityTooltip": "Skor lebih tinggi berarti perkiraan kesuburan lebih tinggi pada hari itu. Skor ini berdasarkan data kehamilan dari perempuan yang berusaha punya anak tanpa kontrasepsi. Lihat FAQ untuk detailnya."
+  }
+}

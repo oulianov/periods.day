@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Suivi des règles et du cycle, 100 % privé | periods.day",
+    "description": "Suis tes règles et ton cycle, estime ta fenêtre de fertilité et partage un lien privé. Pas de compte, de cookies, de publicité ciblée ni de données stockées."
+  },
+  "banner": {
+    "prompt": "Choisis ta langue.",
+    "continue": "Continuer",
+    "dismiss": "Fermer la suggestion de langue",
+    "select": "Choisir la langue"
+  },
+  "header": {
+    "descriptor": "Ton cycle et tes règles, 100% privé.",
+    "language": "Langue",
+    "share": "Partagez un lien contenant vos jours de règles, votre objectif et vos durées personnalisées.",
+    "shareMessage": "Voici mon cycle actuel",
+    "shareWebsite": "Partagez un lien vers cette page.",
+    "mobileShare": "Partager",
+    "copied": "Lien copié",
+    "shareWarning": "Toute personne qui possède le lien complet peut voir tes saisies. Partage-le uniquement avec des personnes de confiance."
+  },
+  "hero": {
+    "title": "Suis ton cycle menstruel. En toute confidentialité.",
+    "body": "Suis et partage ton cycle avec les personnes de ton choix. Pas avec les annonceurs.",
+    "noAccount": "Pas de compte",
+    "noStorage": "Aucune donnée stockée",
+    "oneLink": "Un lien à partager"
+  },
+  "goal": {
+    "label": "Ton objectif",
+    "conceive": "Je veux un enfant",
+    "avoid": "Je ne veux pas d'enfant",
+    "neutral": "Aucun",
+    "conceiveMode": {
+      "highest": "Chances de concevoir : élevées",
+      "possible": "Chances de concevoir : modérées",
+      "lower": "Chances de concevoir : faibles",
+      "body": "Les jours mis en évidence correspondent à ta fenêtre de fertilité estimée.",
+      "fertileWindow": "Meilleurs jours pour essayer",
+      "fertileLegend": "Fenêtre de fertilité"
+    },
+    "avoidMode": {
+      "highest": "Risque de grossesse : élevé",
+      "possible": "Risque de grossesse : modéré",
+      "lower": "Risque de grossesse : faible",
+      "body": "Cette estimation ne permet pas d’identifier des jours sans risque et ne remplace pas une contraception.",
+      "fertileWindow": "Risque de grossesse plus élevé",
+      "fertileLegend": "Période à risque de grossesse"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Touche une date du calendrier pour commencer",
+    "emptyBody": "Touche chaque jour de tes dernières règles. Ajoute des règles précédentes pour affiner l’estimation.",
+    "dayOf": "Jour {day} sur ~{length}",
+    "projected": "Estimation basée sur tes dernières règles",
+    "highest": "Chances de grossesse : élevées",
+    "possible": "Chances de grossesse : modérées",
+    "lower": "Chances de grossesse : faibles",
+    "highestBody": "Ton ovulation est probablement proche.",
+    "possibleBody": "Les spermatozoïdes peuvent survivre plusieurs jours avant l’ovulation.",
+    "lowerBody": "Faibles ne veut pas dire nulles : ton cycle peut varier.",
+    "phaseLabel": "Phase {phase}",
+    "currentPhase": "Phase actuelle : {phase}",
+    "endOfBleeding": "Fin des règles : {date}",
+    "nextBleeding": "Prochaines règles : {date}",
+    "nextPeriod": "Prochaines règles",
+    "fertileWindow": "Fenêtre de fertilité"
+  },
+  "reminder": {
+    "action": "Me le rappeler",
+    "chooserTitle": "Ajouter à ton calendrier",
+    "dismiss": "Fermer les options du calendrier",
+    "downloadFile": "Télécharger le fichier calendrier",
+    "googleCalendar": "Google Agenda",
+    "linkLabel": "Ouvrir ta carte de cycle privée",
+    "options": {
+      "neutral": "Règles",
+      "conceive": "Prochains jours les plus fertiles",
+      "avoid": "Prochaine période de faible fertilité"
+    },
+    "optionsLabel": "Me rappeler",
+    "conceive": {
+      "title": "Jours les plus fertiles",
+      "description": "Jours où ta fertilité est estimée la plus élevée. Ces dates peuvent changer quand tu ajoutes de nouveaux cycles."
+    },
+    "avoid": {
+      "title": "Période de faible fertilité",
+      "description": "Jours où ta fertilité est estimée plus faible. Faible ne veut pas dire nulle, et cette estimation ne remplace pas une contraception."
+    },
+    "neutral": {
+      "title": "Règles",
+      "description": "Jours de règles prévus. Ces dates peuvent changer quand tu ajoutes de nouveaux cycles."
+    }
+  },
+  "calendar": {
+    "title": "Jours de règles",
+    "instruction": "Touche chaque jour où tu as saigné pour l’ajouter ou le retirer",
+    "logged": "Règles enregistrées",
+    "loggedMeaning": "Jours de saignement que tu as saisis",
+    "periodLegend": "Règles",
+    "predictedPeriod": "Règles prévues",
+    "fertile": "Fenêtre de fertilité",
+    "ovulation": "Ovulation",
+    "menstruationWindow": "Règles",
+    "lowFertilityWindow": "Période de faible fertilité",
+    "highFertilityWindow": "Période de forte fertilité",
+    "highestFertilityWindow": "Période de fertilité maximale",
+    "bleedingLogged": "Jours de règles saisis",
+    "recentCycleEstimate": "Estimation des cycles récents",
+    "cycleLength": "Durée du cycle",
+    "logs": "Jours de règles saisis : {count}",
+    "today": "Aujourd’hui",
+    "baseline": "Cycle de référence : 28 jours",
+    "average": "Estimation récente : {days} jours",
+    "addHistory": "Note tous les jours de règles d’au moins deux cycles pour personnaliser les estimations.",
+    "bleedLength": "Durée des règles",
+    "days": "{count} jours",
+    "estimatedFromData": "Règles prises en compte : {count}",
+    "notEnoughData": "Ajoute des jours de règles pour obtenir une estimation",
+    "clear": "Effacer",
+    "previousMonth": "Mois précédent",
+    "nextMonth": "Mois suivant",
+    "dayForms": {
+      "one": "{count} jour",
+      "other": "{count} jours"
+    },
+    "monthLabel": "Mois",
+    "yearLabel": "Année",
+    "history": {
+      "title": "Historique des cycles",
+      "measured": "Intervalle enregistré",
+      "estimated": "Cycle estimé",
+      "phaseEstimates": "Les durées des phases sont estimées.",
+      "gap": "Cet intervalle peut inclure des cycles non enregistrés."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstruelle",
+      "description": "Les règles commencent ; tu peux avoir moins d’énergie."
+    },
+    "follicular": {
+      "label": "Folliculaire",
+      "description": "Les œstrogènes augmentent et l’énergie revient souvent peu à peu."
+    },
+    "ovulatory": {
+      "label": "Ovulatoire",
+      "description": "C’est à ce moment que l’ovulation et le pic de fertilité sont les plus probables."
+    },
+    "luteal": {
+      "label": "Lutéale",
+      "description": "La progestérone augmente ; des symptômes du SPM peuvent apparaître."
+    }
+  },
+  "howTo": {
+    "title": "Comment utiliser periods.day",
+    "steps": [
+      {
+        "title": "Note tes jours de règles",
+        "body": "Touche chaque jour où tu as saigné. Ajoute tes règles précédentes pour affiner l’estimation."
+      },
+      {
+        "title": "Comprends ton cycle et partage le lien",
+        "body": "Découvre ta phase estimée, ta fenêtre de fertilité et la date de tes prochaines règles, puis partage le lien avec une personne de confiance."
+      },
+      {
+        "title": "Garde le lien pour plus tard",
+        "body": "Ajoute le lien à tes favoris ou garde-le pour revenir noter de nouvelles dates. periods.day ne l’enregistre pas pour toi."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Aucune donnée stockée.",
+    "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Vos entrées existent uniquement dans un lien que vous pouvez partager. Personne d’autre ne peut modifier vos entrées."
+  },
+  "maker": {
+    "title": "À qui s’adresse ce site ?",
+    "body": "periods.day s’adresse à toute personne qui veut comprendre un cycle menstruel, le sien ou celui d’un proche. Ce site existe parce que suivre un cycle ne devrait pas exiger de créer un compte ni de livrer ses données de santé aux annonceurs. N’hésitez pas à le partager si vous le trouvez utile !"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "body": "Comment periods.day estime ton cycle, où restent tes données et ce que les résultats peuvent vraiment t’indiquer.",
+    "items": [
+      {
+        "question": "Comment periods.day estime mon cycle ?",
+        "answer": "periods.day se base sur les jours de règles que tu renseignes pour estimer où tu pourrais en être dans ton cycle. Plus tu ajoutes de règles passées, plus l’estimation s’adapte à ton rythme. Ça reste une estimation.\n\nNous fondons nos estimations sur",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "Comment mes données de cycle sont-elles stockées ?",
+        "answer": "Vos dates de règles, votre objectif et vos durées personnalisées sont encodés dans le lien et lus dans votre navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui vous le partagez peuvent modifier leur propre copie, mais pas vos entrées. Les modifications ne sont pas synchronisées. Si vous ajoutez ou modifiez des données, vous devez partager un nouveau lien pour transmettre la version mise à jour."
+      },
+      {
+        "question": "Est-ce que je peux utiliser periods.day comme moyen de contraception ?",
+        "answer": "Non, ne prends pas ce risque. Les prévisions du calendrier ne permettent pas d’identifier des jours sans risque et ne remplacent pas une contraception. Ton cycle peut varier et une grossesse reste possible en dehors de la fenêtre de fertilité prévue."
+      },
+      {
+        "question": "Que signifie la fenêtre de fertilité ?",
+        "answer": "C’est une estimation des jours où une grossesse est plus probable. L’ACOG situe la période fertile environ entre les cinq jours précédant l’ovulation et le jour qui la suit. L’ovulation elle-même peut se décaler d’un cycle à l’autre."
+      },
+      {
+        "question": "Et si mes cycles sont irréguliers ?",
+        "answer": "Les estimations sont moins fiables si la durée de ton cycle varie. Note tous tes jours de règles sur plusieurs cycles pour obtenir une estimation plus personnelle, et parle à un professionnel de santé si ton cycle t’inquiète."
+      },
+      {
+        "question": "Que se passe-t-il quand je partage mon lien ?",
+        "answer": "L’URL complète contient les dates et l’objectif que tu as renseignés. La personne à qui tu l’envoies voit la même estimation et peut la modifier dans son propre navigateur. Garde ce lien privé : les données sont encodées, pas chiffrées."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Lire les recommandations de l’ACOG sur la fertilité"
+  },
+  "planner": {
+    "ovulationDay": "Jour d’ovulation",
+    "cycleDay": "Jour {day}",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "automatic": "Utiliser le calcul automatique",
+    "editHint": "Double-cliquez sur une durée pour la modifier, ou touchez le crayon.",
+    "fertility": "Score de fertilité : {percent}",
+    "previousWindow": "Cycle précédent",
+    "nextWindow": "Cycle suivant",
+    "thisWindow": "Cycle en cours / à venir",
+    "laterWindow": "Dans {count} cycles",
+    "fertilityExplanation": "Ces estimations utilisent les données de grossesse de 221 femmes qui cherchaient à avoir un enfant et avaient arrêté toute contraception. Elles notaient chaque jour si elles avaient eu un rapport. Li, Wilcox et Dunson (2015, tableau 3) ont utilisé un modèle statistique pour estimer la probabilité d’une grossesse clinique après un seul rapport à un jour donné du cycle. Cela ne veut pas dire que les femmes avaient un rapport chaque jour.\n\nL’étude ne précisait pas si l’éjaculation avait eu lieu dans le vagin. Ces chiffres ne permettent donc pas d’estimer le risque avec le retrait.\n\nNotre calendrier décale la courbe de l’étude selon le jour d’ovulation calculé ou le jour du cycle que tu définis. C’est une approximation, pas une prédiction personnelle validée. Les jours antérieurs au tableau reprennent sa première valeur. Ces pourcentages sont des estimations de population, pas tes probabilités personnelles ni une méthode de contraception.",
+    "fertilityQuestion": "Comment sont calculés les pourcentages de fertilité ?",
+    "fertilityTooltip": "Plus le score est élevé, plus la fertilité estimée ce jour-là est élevée. Il repose sur les données de grossesse de femmes cherchant à avoir un enfant sans contraception. Les détails sont dans la FAQ."
+  }
+}

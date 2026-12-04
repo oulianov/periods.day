@@ -1,0 +1,374 @@
+{
+  "navigation": {
+    "title": "Wat wil je beter begrijpen?",
+    "home": "Privé menstruatiekalender"
+  },
+  "estimates": {
+    "highest": "Geschatte piek in vruchtbaarheid",
+    "possible": "Geschatte hogere vruchtbaarheid",
+    "lower": "Geschatte lagere vruchtbaarheid",
+    "highestBody": "Het model schat de eisprong rond deze dagen. Het kan de eisprong niet bevestigen of de kans op zwangerschap na seks berekenen.",
+    "possibleBody": "Deze dagen kunnen vóór de eisprong vallen, wanneer zaadcellen meerdere dagen kunnen overleven. De werkelijke vruchtbare dagen kunnen verschuiven.",
+    "lowerBody": "Een lagere geschatte vruchtbaarheid betekent niet dat zwangerschap is uitgesloten. Kalenderverwachtingen kunnen geen veilige dagen aanwijzen.",
+    "fertileWindow": "Geschatte vruchtbare periode",
+    "ovulation": "Geschatte eisprong",
+    "phaseDescriptions": {
+      "menstrual": "De menstruatie markeert het begin van een cyclus.",
+      "follicular": "Deze fase loopt van het begin van de cyclus tot de eisprong.",
+      "ovulatory": "De kalender schat de eisprong rond deze dagen.",
+      "luteal": "Deze fase volgt op de eisprong. Sommige mensen ervaren premenstruele klachten."
+    }
+  },
+  "pages": {
+    "pregnancy-risk": {
+      "slug": "zwanger-na-onbeschermde-seks",
+      "label": "Kan ik zwanger zijn?",
+      "meta": {
+        "title": "Zwanger na onbeschermde seks? Cyclus en advies | periods.day",
+        "description": "Had je onbeschermde seks rond je vruchtbare dagen? Bekijk cyclusschattingen, informatie over noodanticonceptie en wanneer je kunt testen. Zonder account."
+      },
+      "hero": {
+        "title": "Kan ik zwanger zijn na onbeschermde seks?",
+        "body": "Kijk terug naar je geschatte vruchtbare dagen en ontdek je vervolgstappen. Een kalender kan zwangerschap niet bevestigen of uitsluiten."
+      },
+      "calendar": {
+        "title": "Je menstruatiedagen",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Begin bij je laatste menstruatie",
+        "emptyBody": "Vul dagen met bloedverlies in, niet de datum van de seks. Zoek die datum daarna op in de kalender."
+      },
+      "context": "Dit is een schatting van je cyclus, geen zwangerschapstest. Ook seks buiten de gemarkeerde dagen kan tot zwangerschap leiden.",
+      "howTo": {
+        "title": "Begrijp de timing en de grenzen",
+        "steps": [
+          { "title": "Vul je menstruatiedagen in", "body": "Markeer elke dag van je laatste menstruatie. Eerdere menstruaties maken het model persoonlijker, maar geven geen zekerheid." },
+          { "title": "Zoek de datum van de seks op", "body": "Ga naar die maand en wijs de datum aan of houd die ingedrukt voor de geschatte fase. Het cyclusoverzicht toont vandaag." },
+          { "title": "Plan een zwangerschapstest", "body": "Test vanaf de eerste dag dat je menstruatie uitblijft. Weet je niet wanneer die zou moeten beginnen? Test dan minstens 21 dagen na de meest recente onbeschermde seks." }
+        ]
+      },
+      "faq": {
+        "title": "Vragen na onbeschermde seks",
+        "body": "Wat je cyclus je kan vertellen en wanneer je hulp kunt zoeken.",
+        "items": [
+          { "question": "Wat moet ik doen als ik onlangs onbeschermde seks heb gehad?", "answer": "Was het in de afgelopen 5 dagen? Vraag nu bij een apotheek of zorgverlener voor seksuele gezondheid naar noodanticonceptie. Mogelijkheden en termijnen verschillen; hoe eerder, hoe beter. Wacht niet op deze schatting. Vraag ook advies als het langer geleden is.", "sourceLabel": "Informatie over noodanticonceptie" },
+          { "question": "Kan dit mij vertellen of ik zwanger ben?", "answer": "Nee. De kalender schat de timing op basis van menstruatiedatums. Hij weet niet wanneer je echt een eisprong had, of er bevruchting plaatsvond of dat je zwanger bent. Doe op het juiste moment een zwangerschapstest." },
+          { "question": "Kan ik buiten de vruchtbare periode zwanger worden?", "answer": "Ja. De eisprong kan verschuiven, ook bij regelmatige cycli, en zaadcellen kunnen meerdere dagen overleven. Een dag met lagere geschatte vruchtbaarheid sluit zwangerschap niet uit." },
+          { "question": "Wanneer moet ik een zwangerschapstest doen?", "answer": "Vanaf de eerste dag dat je menstruatie uitblijft, of minstens 21 dagen na de meest recente onbeschermde seks als je niet weet wanneer je menstruatie hoort te beginnen. Een vroege negatieve uitslag moet mogelijk worden herhaald. Vraag medisch advies als je menstruatie blijft uitblijven." }
+        ]
+      }
+    },
+    "partner-pregnancy": {
+      "slug": "is-zij-zwanger",
+      "label": "Is zij zwanger?",
+      "meta": {
+        "title": "Is zij zwanger? Wat nu? | periods.day",
+        "description": "Bezorgd na onbeschermde seks? Bekijk cyclusdatums die je partner wil delen, de grenzen van schattingen, noodanticonceptie en wanneer testen zinvol is."
+      },
+      "hero": {
+        "title": "Is zij zwanger?",
+        "body": "Bekijk de timing samen, met datums die zij wil delen."
+      },
+      "calendar": {
+        "title": "Menstruatiedagen die zij deelde",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Begin met datums die zij deelt",
+        "emptyBody": "Vraag naar haar menstruatiedagen of open een cycluslink die zij stuurde."
+      },
+      "context": "Gedeelde cyclusdatums geven context, geen zwangerschapsuitslag. Beslissingen over haar zorg blijven van haar.",
+      "howTo": {
+        "title": "Ga samen met de zorgen om",
+        "steps": [
+          { "title": "Vraag het, neem niets aan", "body": "Gebruik alleen menstruatiedatums die zij wil delen. Vul de dagen met bloedverlies in, niet de dag waarop jullie seks hadden." },
+          { "title": "Bekijk die dag", "body": "Wijs de datum van de seks aan of houd die ingedrukt voor de geschatte fase. Een lagere vruchtbaarheid geeft geen zekerheid; het overzicht toont vandaag." },
+          { "title": "Steun de volgende stap", "body": "Help haar advies of een test te regelen als zij dat wil. Testen kan vanaf een uitgebleven menstruatie, of minstens 21 dagen na de meest recente onbeschermde seks als de verwachte datum onbekend is." }
+        ]
+      },
+      "faq": {
+        "title": "Zorgen over zwangerschap, met respect gedeeld",
+        "body": "Praktische antwoorden voor partners na onbeschermde seks.",
+        "items": [
+          { "question": "Hoe kan ik haar helpen als we onlangs onbeschermde seks hebben gehad?", "answer": "Onbeschermde seks in de afgelopen 5 dagen? Bespreek noodanticonceptie snel met haar en een apotheker of zorgverlener voor seksuele gezondheid. Mogelijkheden en termijnen verschillen. Wacht niet op de kalender en steun haar keuze.", "sourceLabel": "Meer over noodanticonceptie" },
+          { "question": "Kan ik aan haar cyclus zien of zij zwanger is?", "answer": "Nee. Zelfs nauwkeurige menstruatiedatums zeggen niet precies wanneer de eisprong was of dat er een zwangerschap is ontstaan. De kalender geeft context; een zwangerschapstest op het juiste moment is nodig." },
+          { "question": "Wat als ik me heb teruggetrokken?", "answer": "Terugtrekken kan misgaan en sluit zwangerschap niet uit. Is zwangerschap niet gewenst? Vraag dan snel advies over noodanticonceptie in plaats van op cyclusdatums te vertrouwen." },
+          { "question": "Hoe help ik zonder druk uit te oefenen?", "answer": "Vraag welke steun zij wil, luister en bied praktische hulp bij advies of een test. Gebruik en deel cyclusgegevens alleen met haar toestemming. Beslissingen over zorg voor haar lichaam zijn aan haar." }
+        ]
+      }
+    },
+    "safer-sex": {
+      "slug": "terugtrekken-vruchtbare-dagen",
+      "label": "Terugtrekken en vruchtbare dagen",
+      "meta": {
+        "title": "Terugtrekken en vruchtbare dagen: de risico's | periods.day",
+        "description": "Is terugtrekken op sommige dagen veiliger? Begrijp geschatte vruchtbare dagen, waarom terugtrekken kan misgaan en waarom een kalender geen anticonceptie is."
+      },
+      "hero": {
+        "title": "Denk je aan terugtrekken? Ken de beperkingen.",
+        "body": "Bekijk samen de geschatte vruchtbare dagen. Geen datum op deze kalender maakt terugtrekken betrouwbaar of onbeschermde seks zonder risico."
+      },
+      "calendar": {
+        "title": "Bekijk de timing van de cyclus",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Leer eerst de cyclus kennen",
+        "emptyBody": "Gebruik menstruatiedagen die je partner wil delen. Een lagere geschatte vruchtbaarheid is nooit groen licht voor onbeschermde seks."
+      },
+      "context": "Gebruik een lagere vruchtbaarheidsschatting niet om te kiezen wanneer je op terugtrekken vertrouwt. Gebruik anticonceptie als je zwangerschap wilt voorkomen.",
+      "howTo": {
+        "title": "Maak samen geïnformeerde keuzes over seks",
+        "steps": [
+          { "title": "Gebruik gedeelde datums", "body": "Vul menstruatiedagen in met toestemming van je partner. Het model markeert geschatte cyclusfasen, geen gemeten hormoonwaarden." },
+          { "title": "Houd rekening met onzekerheid", "body": "Wijs een datum aan of houd die ingedrukt voor uitleg. De eisprong kan verschuiven en zaadcellen kunnen dagen overleven; lager betekent niet nul." },
+          { "title": "Spreek bescherming af", "body": "Bespreek samen anticonceptie en condooms. Een kalender vervangt geen betrouwbare aanpak om zwangerschap te voorkomen of instemming op ieder moment." }
+        ]
+      },
+      "faq": {
+        "title": "Terugtrekken en zogenaamd veilige dagen",
+        "body": "Ken de beperkingen voordat je een beslissing neemt.",
+        "items": [
+          { "question": "Beschermt terugtrekken tegen zwangerschap of soa's?", "answer": "Terugtrekken kan misgaan. Terugtrekken en je cyclus volgen beschermen geen van beide tegen seksueel overdraagbare infecties; condooms verkleinen het risico op soa's. Hebben jullie al onbeschermde seks gehad? Vraag snel advies over noodanticonceptie.", "sourceLabel": "Lees over vruchtbaarheidsbewustzijn en terugtrekken" },
+          { "question": "Wanneer is terugtrekken veilig?", "answer": "Geen kalenderdatum garandeert dat terugtrekken zwangerschap voorkomt. Menstruatievoorspellingen bevestigen de eisprong niet en terugtrekken kan misgaan. Gebruik anticonceptie als je zwangerschap wilt voorkomen." },
+          { "question": "Kun je niet zwanger worden van seks tijdens de menstruatie?", "answer": "Dat kan wel. Door kortere of wisselende cycli en de overleving van zaadcellen kan seks tijdens bloedverlies tot zwangerschap leiden. Bloedverlies bewijst niet dat een dag veilig is." },
+          { "question": "Is dit een anticonceptiemethode op basis van vruchtbaarheidsbewustzijn?", "answer": "Nee. Zulke methoden vragen specifieke instructie en het volgen van signalen zoals temperatuur en baarmoederhalsslijm. Deze app gebruikt alleen menstruatiedatums en mag niet als anticonceptie worden gebruikt." }
+        ]
+      }
+    },
+    "holiday": {
+      "slug": "ongesteld-op-vakantie",
+      "label": "Ben ik ongesteld tijdens mijn reis?",
+      "meta": {
+        "title": "Ongesteld op vakantie? Plan met je cyclus | periods.day",
+        "description": "Vakantie of weekend weg gepland? Bekijk geschatte menstruatiedatums rond je reis, pak je spullen in en houd marge voor cyclusveranderingen. Zonder account."
+      },
+      "hero": {
+        "title": "Gaat je menstruatie mee op vakantie?",
+        "body": "Kijk vooruit naar een reis, festival of weekend weg. Schat wanneer je menstruatie kan beginnen en pak met wat meer rust je tas in."
+      },
+      "calendar": {
+        "title": "Je menstruatie- en reiskalender",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Plan vanaf je laatste menstruatie",
+        "emptyBody": "Voeg je recente dagen met bloedverlies toe. Ga dan naar de maand van je vakantie om te kijken of de datums kunnen samenvallen."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Een beetje voorbereiding voor vertrek",
+        "steps": [
+          { "title": "Noteer recente menstruaties", "body": "Je kunt eerdere of toekomstige menstruatiedagen invoeren. Eerdere datums bepalen het berekende ritme; toekomstige datums helpen bij het plannen en blijven schattingen." },
+          { "title": "Bekijk je reisdatums", "body": "Ga in de kalender naar je reis en bekijk de voorspelde menstruatie. Wijs een datum aan of houd die ingedrukt voor details; het cyclusoverzicht blijft op vandaag staan." },
+          { "title": "Bereid je voor en bewaar je link", "body": "Pak menstruatieproducten in en houd een paar dagen speling. Bewaar de privélink of stel via de kalenderopties een menstruatieherinnering in." }
+        ]
+      },
+      "faq": {
+        "title": "Menstruatie, reizen en weekendjes weg",
+        "body": "Plan met schattingen zonder ze als vaste datums te zien.",
+        "items": [
+          { "question": "Hoe bereid ik me voor als ik tijdens mijn reis ongesteld kan worden?", "answer": "Voorspelde menstruatiedatums kunnen verschuiven. Neem je favoriete menstruatieproducten mee, ook als de datums niet samenvallen, en houd je plannen flexibel. Vraag medisch advies als je menstruatie verandert of je zorgen geeft.", "sourceLabel": "Meer over onregelmatige menstruaties" },
+          { "question": "Kan ik zien of ik ongesteld word tijdens mijn vakantie?", "answer": "Je kunt zien of je reisdatums en voorspelde menstruatie mogelijk samenvallen. Het is geen garantie: cycluslengte varieert en schattingen verder in de toekomst zijn minder betrouwbaar." },
+          { "question": "Wat als mijn cyclus onregelmatig is?", "answer": "Een recent gemiddelde kan grote verschillen in cycluslengte verbergen. Houd meer marge, neem menstruatieproducten mee en boek niet op basis van één precieze datum. Vraag medisch advies als veranderingen je zorgen geven." },
+          { "question": "Kan deze app mijn menstruatie voor een reis uitstellen?", "answer": "Nee. De app schat alleen datums. Wil je bespreken of je je menstruatie kunt uitstellen, overleg dan vooraf met een bevoegde zorgverlener; passende opties hangen af van je medische voorgeschiedenis." }
+        ]
+      }
+    },
+    "partner-cycle": {
+      "slug": "haar-cyclus-begrijpen",
+      "label": "Haar cyclus begrijpen",
+      "meta": {
+        "title": "PMS en je partner: begrijp haar cyclus | periods.day",
+        "description": "Leer over cyclusfasen en mogelijke PMS-klachten. Bekijk datums die je partner deelt en ontdek hoe je haar steunt zonder aannames over haar stemming."
+      },
+      "hero": {
+        "title": "Is het PMS? Begin met een gesprek.",
+        "body": "Een cyclus kan context geven, maar verklaart niet hoe zij zich voelt. Leer de fasen kennen en vraag welke steun zij echt wil."
+      },
+      "calendar": {
+        "title": "Haar cyclus, vrijwillig gedeeld",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Laat haar kiezen wat zij deelt",
+        "emptyBody": "Open een link die zij stuurt of voeg menstruatiedagen toe met haar toestemming. De kalender schat fasen, geen emoties."
+      },
+      "context": "PMS kan vóór een menstruatie optreden, maar klachten verschillen. Haar gevoelens verdienen respect, ongeacht de geschatte fase.",
+      "howTo": {
+        "title": "Gebruik kennis om rekening met haar te houden",
+        "steps": [
+          { "title": "Respecteer haar privacy", "body": "Gebruik alleen datums die zij wil delen. Een privélink naar haar cyclus bevat gevoelige informatie; stuur die niet zonder toestemming door." },
+          { "title": "Leer zonder aannames", "body": "Lees de uitleg bij de fasen. Premenstruele klachten kunnen vóór het bloedverlies optreden, maar niet iedereen ervaart ze op dezelfde manier." },
+          { "title": "Vraag wat zou helpen", "body": "Luister naar haar ervaring en bied praktische steun. Laat haar bepalen of zij klachten wil bijhouden of met een zorgverlener wil praten." }
+        ]
+      },
+      "faq": {
+        "title": "Je partner begrijpen, verder dan de kalender",
+        "body": "Kennis van de cyclus hoort communicatie te ondersteunen, niet te vervangen.",
+        "items": [
+          { "question": "Kan een kalender haar stemming verklaren of PMS vaststellen?", "answer": "Een kalender vertelt niet waarom iemand boos is en kan geen PMS vaststellen. Luister zonder haar zorgen weg te wuiven. Verstoren klachten haar dagelijks leven? Steun haar bij het zoeken naar zorg als zij dat wil.", "sourceLabel": "Meer over PMS-klachten en ondersteuning" },
+          { "question": "Is zij boos omdat zij ongesteld is?", "answer": "Dat kun je niet uit cyclusdatums afleiden. Gevoelens hebben veel oorzaken en verdienen aandacht. Sommige mensen hebben PMS vóór hun menstruatie, maar dat is geen reden om de woorden van je partner weg te wuiven." },
+          { "question": "Wanneer komen PMS-klachten voor?", "answer": "PMS beschrijft klachten in de weken vóór een menstruatie. Ervaringen verschillen per persoon en per cyclus. Een kalender kan geen diagnose stellen; klachten minstens twee cycli bijhouden kan een zorgverlener helpen een patroon te beoordelen." },
+          { "question": "Hoe kan ik haar goed steunen?", "answer": "Vraag, luister en respecteer haar antwoord. Bied de steun die zij wil, of dat nu praktische hulp, ruimte of gezelschap is. Hebben klachten invloed op haar dagelijks leven? Moedig hulp aan zonder voor haar te beslissen." }
+        ]
+      }
+    },
+    "period-calculator": {
+      "slug": "online-menstruatiecalculator",
+      "label": "Online menstruatiecycluscalculator",
+      "meta": {
+        "title": "Gratis menstruatiecycluscalculator en menstruatieschatting | periods.day",
+        "description": "Gratis online menstruatiecycluscalculator. Bereken cycluslengte, geschatte menstruatiedatums en cyclusfasen op basis van geregistreerde dagen met bloedverlies."
+      },
+      "hero": {
+        "title": "Gratis online menstruatiecycluscalculator",
+        "body": "Bereken geschatte menstruatiedatums, cycluslengte en cyclusfasen op basis van geregistreerde dagen met bloedverlies. Ingevoerde gegevens blijven in de privélink."
+      },
+      "calendar": {
+        "title": "Schatting van menstruatiedatums",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Datums van menstruatiebloedverlies invoeren",
+        "emptyBody": "Geregistreerde dagen met bloedverlies vormen de invoergegevens. Eerdere menstruaties helpen de cycluslengte te schatten op basis van de intervallen tussen begindatums."
+      },
+      "context": "Geschatte datums zijn bij benadering. Dit kalendermodel meet geen eisprong, stelt geen diagnoses en vervangt geen anticonceptie.",
+      "howTo": {
+        "title": "Hoe de menstruatiecycluscalculator werkt",
+        "steps": [
+          { "title": "Menstruatiedatums registreren", "body": "Elke geregistreerde dag met bloedverlies draagt bij aan de menstruatiegeschiedenis. De intervallen tussen het begin van menstruaties vormen de basis voor de geschatte cycluslengte." },
+          { "title": "Berekende datums bekijken", "body": "Het overzicht toont de geschatte fase voor de huidige datum. De kalendermaanden en datumtooltips tonen geregistreerd bloedverlies en verwachte cyclusfasen." },
+          { "title": "Een berekening opslaan of bijwerken", "body": "De privélink bewaart de ingevoerde datums. Nieuwe bloedverliesregistraties werken de schattingen bij; agenda-export biedt herinneringen voor verwachte gebeurtenissen." }
+        ]
+      },
+      "faq": {
+        "title": "Menstruatiecycluscalculator: methode en beperkingen",
+        "body": "Invoergegevens, berekeningsmethode, geschatte datums en privacy.",
+        "items": [
+          { "question": "Hoe werkt deze gratis online menstruatiecycluscalculator?", "answer": "De calculator leidt de cycluslengte af uit intervallen tussen geregistreerde menstruatiebegindatums. Recente bruikbare intervallen wegen zwaarder mee. Zonder bruikbaar interval geldt een uitgangspunt van 28 dagen. De duur van het bloedverlies staat standaard op vijf dagen totdat voldoende voltooide menstruaties zijn geregistreerd." },
+          { "question": "Hoe nauwkeurig zijn de berekende menstruatiedatums?", "answer": "De resultaten zijn schattingen, geen exacte datums. Normale cyclusvariatie, stress en hormonale anticonceptie kunnen het bloedingspatroon veranderen. Wisselende cycluslengtes en voorspellingen verder in de toekomst verminderen de zekerheid.", "sourceLabel": "Variatie in de menstruatiecyclus (NHS)" },
+          { "question": "Welke datums tellen als invoergegevens?", "answer": "Je kunt eerdere of toekomstige menstruatiedagen invoeren. Eerdere datums bepalen het berekende ritme; toekomstige datums helpen bij het plannen en blijven schattingen." },
+          { "question": "Kan deze menstruatieschatting een eisprong bevestigen of zwangerschap voorkomen?", "answer": "Nee. Kalenderschattingen meten geen eisprong, wijzen geen veilige dagen aan en stellen niet vast of er sprake is van zwangerschap. Dit online hulpmiddel is geen anticonceptiemethode, zwangerschapstest of diagnostisch apparaat." },
+          { "question": "Is de calculator gratis en waar worden de gegevens opgeslagen?", "answer": "De menstruatiecycluscalculator is gratis en vereist geen account. De geregistreerde datums worden gecodeerd in de privélink, zonder opgeslagen accountgegevens of browseropslag. Iedereen met de volledige link kan de ingevoerde gegevens lezen." }
+        ]
+      },
+      "ui": {
+        "banner": { "prompt": "Taal van de calculator" },
+        "header": { "share": "Berekeningslink delen" },
+        "calendar": {
+          "logged": "Geregistreerde menstruatie",
+          "loggedMeaning": "Geregistreerde dagen met menstruatiebloedverlies",
+          "periodLegend": "Menstruatie",
+          "predictedPeriod": "Geschatte menstruatie",
+          "bleedingLogged": "Geregistreerde dagen met bloedverlies",
+          "cycleLength": "Cyclusduur",
+          "bleedLength": "Menstruatieduur",
+          "addHistory": "Volledige registraties van minstens twee menstruaties maken een schatting op basis van geregistreerde cyclusintervallen mogelijk.",
+          "notEnoughData": "Onvoldoende menstruatiegegevens"
+        },
+        "reminder": {
+          "action": "Agenda-export",
+          "chooserTitle": "Geschatte datums exporteren",
+          "optionsLabel": "Type gebeurtenis",
+          "linkLabel": "Berekening openen",
+          "neutral": {
+            "title": "Geschatte menstruatie",
+            "description": "Geschatte datums van menstruatiebloedverlies. Aanvullende registraties kunnen de voorspelling veranderen."
+          }
+        },
+        "privacy": {
+          "title": "Geen gegevens opgeslagen.",
+          "body": "periods.day gebruikt geen accounts, cookies of analysehulpmiddelen en slaat geen cyclusgegevens op. Je invoer bestaat alleen in een link die je kunt delen. Niemand anders kan je invoer bewerken.",
+          "warning": "Iedereen met de volledige link kan de ingevoerde gegevens lezen. De gegevens zijn gecodeerd, niet versleuteld. Menstruatiegegevens mogen alleen worden ingevoerd of gedeeld met toestemming van de persoon op wie ze betrekking hebben."
+        },
+        "maker": {
+          "title": "Over deze gratis online calculator",
+          "body": "periods.day schat de timing van de menstruatiecyclus op basis van geregistreerde bloedingsdatums. Het model berekent de cycluslengte, verwachte menstruatie en cyclusfasen bij benadering; het meet geen hormonen en stelt geen klinische diagnose."
+        },
+        "navigation": {
+          "title": "Gerelateerde cyclusinstrumenten",
+          "labels": {
+            "tracker": "Privécycluskalender",
+            "pregnancy-risk": "Zwangerschapsrisico na onbeschermde seks",
+            "partner-pregnancy": "Timing van zwangerschap voor partners",
+            "safer-sex": "Terugtrekken en vruchtbare dagen",
+            "holiday": "Menstruatie en reizen",
+            "partner-cycle": "Cyclusfasen en partnerondersteuning",
+            "period-calculator": "Online menstruatiecycluscalculator",
+            "body-planner": "Mijn lichaamsplanner"
+          }
+        }
+      }
+    },
+    "body-planner": {
+      "slug": "my-body-planner",
+      "label": "Mijn lichaamsplanner",
+      "meta": {
+        "title": "Mijn lichaamsplanner | periods.day",
+        "description": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
+      },
+      "hero": {
+        "title": "Plan je dagen rond je lichaam.",
+        "body": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
+      },
+      "calendar": {
+        "title": "Mijn lichaamsplanner",
+        "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen"
+      },
+      "tracker": {
+        "emptyTitle": "Tik op een kalenderdatum om te beginnen",
+        "emptyBody": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
+      },
+      "context": "",
+      "howTo": {
+        "title": "Mijn lichaamsplanner",
+        "steps": [
+          {
+            "title": "Menstruatiedagen",
+            "body": "Tik op elke dag met bloedverlies. Voeg eerdere menstruaties toe voor een persoonlijkere schatting."
+          },
+          {
+            "title": "Geschatte cyclusduur",
+            "body": "Dubbelklik op een duur of tik op het potlood."
+          },
+          {
+            "title": "Herinner me",
+            "body": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Veelgestelde vragen",
+        "body": "Wat periods.day schat, waar je gegevens staan en wat de resultaten je wel en niet kunnen vertellen.",
+        "items": [
+          {
+            "question": "Hoe schat periods.day mijn cyclus?",
+            "answer": "periods.day gebruikt de menstruatiedagen die je invoert om te schatten waar je in je cyclus kunt zitten. Hoe meer eerdere menstruaties je toevoegt, hoe persoonlijker de schatting wordt. Het blijft een schatting."
+          },
+          {
+            "question": "Hoe worden mijn cyclusgegevens opgeslagen?",
+            "answer": "Je menstruatiedatums, doel en ingestelde duur worden in de link gecodeerd en in je browser gelezen. periods.day slaat ze niet op. Elke link is een onafhankelijke momentopname: ontvangers kunnen hun eigen kopie wijzigen, maar niet jouw invoer. Wijzigingen worden niet gesynchroniseerd. Als je gegevens toevoegt of wijzigt, moet je een nieuwe link delen om de bijgewerkte versie door te geven."
+          },
+          {
+            "question": "Kan ik periods.day als anticonceptie gebruiken?",
+            "answer": "Nee. Kalendervoorspellingen kunnen geen veilige dagen bepalen en mogen anticonceptie niet vervangen. Je cyclus kan verschuiven en zwangerschap is ook buiten de voorspelde vruchtbare periode mogelijk."
+          },
+          {
+            "question": "Wat betekent de vruchtbare periode?",
+            "answer": "Dit is een schatting van de dagen waarop zwangerschap waarschijnlijker is. Volgens ACOG loopt deze periode ongeveer van vijf dagen vóór de eisprong tot één dag erna. De eisprong zelf kan per cyclus verschuiven."
+          },
+          {
+            "question": "Wat als mijn cyclus onregelmatig is?",
+            "answer": "Voorspellingen zijn minder betrouwbaar als de cyclusduur varieert. Registreer alle dagen van meerdere menstruaties voor persoonlijkere schattingen en bespreek zorgen over je cyclus met een zorgverlener."
+          },
+          {
+            "question": "Wat gebeurt er als ik mijn link deel?",
+            "answer": "De volledige URL bevat de datums en het doel die je hebt ingevoerd. De ontvanger ziet dezelfde schatting en kan die in de eigen browser aanpassen. Behandel de link als privé: de gegevens zijn gecodeerd, niet versleuteld."
+          }
+        ]
+      }
+    }
+  }
+}

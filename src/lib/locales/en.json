@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Private Period & Menstrual Cycle Tracker | periods.day",
+    "description": "Track period days, estimate cycle phases and fertility, and share a private link with people you trust—without accounts, cookies, analytics, or storage."
+  },
+  "banner": {
+    "prompt": "Choose your language.",
+    "continue": "Continue",
+    "dismiss": "Dismiss language suggestion",
+    "select": "Choose language"
+  },
+  "header": {
+    "descriptor": "Private cycle tracker",
+    "language": "Language",
+    "share": "Share a link containing your period entries, goal and duration settings.",
+    "shareMessage": "Here is my current cycle",
+    "shareWebsite": "Share a link to this page.",
+    "mobileShare": "Share",
+    "copied": "Link copied",
+    "shareWarning": "Anyone with the full link can see your entries. Share the link only with people you trust."
+  },
+  "hero": {
+    "title": "Track your menstrual cycle. Privately.",
+    "body": "Track and share your cycle with the people you choose. Not advertisers.",
+    "noAccount": "No account",
+    "noStorage": "No data stored",
+    "oneLink": "Shareable link"
+  },
+  "goal": {
+    "label": "Your goal",
+    "conceive": "I want kids",
+    "avoid": "I don't want kids",
+    "neutral": "None",
+    "conceiveMode": {
+      "highest": "Chance to conceive: high",
+      "possible": "Chance to conceive: medium",
+      "lower": "Chance to conceive: low",
+      "body": "Highlighted days are your estimated conception window.",
+      "fertileWindow": "Best time to try",
+      "fertileLegend": "Conception window"
+    },
+    "avoidMode": {
+      "highest": "Pregnancy chance: high",
+      "possible": "Pregnancy chance: medium",
+      "lower": "Pregnancy chance: low",
+      "body": "This estimate cannot identify safe days or replace contraception.",
+      "fertileWindow": "Higher pregnancy likelihood",
+      "fertileLegend": "Pregnancy-risk window"
+    }
+  },
+  "tracker": {
+    "emptyTitle": "Tap a calendar date to get started",
+    "emptyBody": "Tap every day of your most recent period. Add an earlier period to make the estimate more personal.",
+    "dayOf": "Day {day} of ~{length}",
+    "projected": "Based on your latest period",
+    "highest": "Fertility chance: high",
+    "possible": "Fertility chance: medium",
+    "lower": "Fertility chance: low",
+    "highestBody": "Ovulation is probably close.",
+    "possibleBody": "Sperm can survive for several days before ovulation.",
+    "lowerBody": "Lower does not mean zero; cycles can shift.",
+    "phaseLabel": "{phase} phase",
+    "currentPhase": "Current phase: {phase}",
+    "endOfBleeding": "End of bleeding: {date}",
+    "nextBleeding": "Next bleeding: {date}",
+    "nextPeriod": "Next period",
+    "fertileWindow": "Fertile window"
+  },
+  "reminder": {
+    "action": "Remind me",
+    "chooserTitle": "Add to your calendar",
+    "dismiss": "Close calendar options",
+    "downloadFile": "Download calendar file",
+    "googleCalendar": "Google Calendar",
+    "linkLabel": "Open your private cycle map",
+    "options": {
+      "neutral": "Period",
+      "conceive": "Next high fertility window",
+      "avoid": "Next low fertility window"
+    },
+    "optionsLabel": "Remind me about",
+    "conceive": {
+      "title": "Highest fertility window",
+      "description": "Estimated highest-fertility days. Dates may change as you add cycle history."
+    },
+    "avoid": {
+      "title": "Low fertility window",
+      "description": "Estimated lower-fertility days. Lower does not mean zero, and this estimate does not replace contraception."
+    },
+    "neutral": {
+      "title": "Period",
+      "description": "Estimated bleeding days. Dates may change as you add cycle history."
+    }
+  },
+  "calendar": {
+    "title": "Period days",
+    "instruction": "Tap every day you bled to add or remove it",
+    "logged": "Recorded period",
+    "loggedMeaning": "Bleeding days you entered",
+    "periodLegend": "Period",
+    "predictedPeriod": "Predicted periods",
+    "fertile": "Fertile window",
+    "ovulation": "Ovulation",
+    "menstruationWindow": "Period",
+    "lowFertilityWindow": "Low fertility window",
+    "highFertilityWindow": "High fertility window",
+    "highestFertilityWindow": "Highest fertility window",
+    "bleedingLogged": "Period days logged",
+    "recentCycleEstimate": "Recent cycle estimate",
+    "cycleLength": "Cycle length",
+    "logs": "Period days logged: {count}",
+    "today": "Today",
+    "baseline": "28-day baseline",
+    "average": "Recent estimate: {days} days",
+    "addHistory": "Log every day of at least two periods to personalize your estimates.",
+    "bleedLength": "Period length",
+    "days": "{count} days",
+    "estimatedFromData": "Logged periods used: {count}",
+    "notEnoughData": "Add period days to estimate",
+    "clear": "Clear",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "dayForms": {
+      "one": "{count} day",
+      "other": "{count} days"
+    },
+    "monthLabel": "Month",
+    "yearLabel": "Year",
+    "history": {
+      "title": "Cycle history",
+      "measured": "Logged interval",
+      "estimated": "Estimated cycle",
+      "phaseEstimates": "Phase lengths are estimates.",
+      "gap": "This interval may include unlogged cycles."
+    }
+  },
+  "phases": {
+    "menstrual": {
+      "label": "Menstrual",
+      "description": "Your period begins, and you may have less energy."
+    },
+    "follicular": {
+      "label": "Follicular",
+      "description": "Estrogen rises, and your energy may start to build."
+    },
+    "ovulatory": {
+      "label": "Ovulatory",
+      "description": "Ovulation is most likely now, along with peak fertility."
+    },
+    "luteal": {
+      "label": "Luteal",
+      "description": "Progesterone rises, and PMS symptoms may appear."
+    }
+  },
+  "howTo": {
+    "title": "How to use periods.day",
+    "steps": [
+      {
+        "title": "Enter your period days",
+        "body": "Tap every day you bled. Add earlier periods for a more personal estimate."
+      },
+      {
+        "title": "Learn about your cycle and share the link",
+        "body": "See your estimated phase, fertile window, and next period, then share the link with someone you trust."
+      },
+      {
+        "title": "Save the link to update later",
+        "body": "Bookmark or keep the link to return and add new days later. periods.day does not save it for you."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "No data stored.",
+    "body": "periods.day has no accounts, cookies, analytics, or saved cycle data. Your entries live only in a link you can share. Nobody else can edit your entries."
+  },
+  "maker": {
+    "title": "Who is this for?",
+    "body": "periods.day is for anyone who wants to understand a menstrual cycle, their own or that of someone they care about. It exists because tracking a cycle shouldn't mean creating an account or handing your health data to advertisers. Feel free to share it if you find it useful!"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "body": "What periods.day estimates, where your data lives, and what the results can—and cannot—tell you.",
+    "items": [
+      {
+        "question": "How does periods.day estimate my cycle?",
+        "answer": "periods.day uses the period days you enter to estimate where you may be in your cycle. The more past periods you add, the more personal the estimate becomes. It’s still only an estimate.\n\nWe base our estimations on",
+        "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
+        "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
+      },
+      {
+        "question": "How is my cycle data stored?",
+        "answer": "Your period dates, goal and duration settings are encoded in the link and read in your browser. periods.day does not save them. Each link is an independent snapshot: people you share it with can change their own copy, but they cannot edit your entries. Changes are not synced. If you add or change data, you need to share a new link to send the updated version."
+      },
+      {
+        "question": "Can I use periods.day as birth control?",
+        "answer": "Don't be silly. Calendar predictions cannot identify safe days and should not replace contraception. Cycle timing can change, and pregnancy can occur outside a predicted fertile window."
+      },
+      {
+        "question": "What does the fertile window mean?",
+        "answer": "It is an estimate of the days when pregnancy is more likely. ACOG describes the fertile period as roughly the five days before ovulation through one day after; ovulation itself can shift from cycle to cycle."
+      },
+      {
+        "question": "What if my cycles are irregular?",
+        "answer": "Predictions are less reliable when cycle length varies. Log every day of several periods for more personal estimates, and talk to a clinician if you are worried about your cycle."
+      },
+      {
+        "question": "What happens when I share my link?",
+        "answer": "The full URL includes the dates and tracking goal you entered. Anyone you share it with sees the same estimate and can change it in their own browser. Treat the link as private: the data is encoded, not encrypted."
+      }
+    ]
+  },
+  "medical": {
+    "link": "Read ACOG fertility guidance"
+  },
+  "planner": {
+    "ovulationDay": "Ovulation day",
+    "cycleDay": "Day {day}",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "automatic": "Use calculated value",
+    "editHint": "Double-click a value to edit it, or tap the pencil.",
+    "fertility": "Fertility score: {percent}",
+    "previousWindow": "Previous cycle",
+    "nextWindow": "Next cycle",
+    "thisWindow": "Current / upcoming cycle",
+    "laterWindow": "{count} cycles later",
+    "fertilityExplanation": "These estimates use pregnancy data from 221 women who were actively trying for a baby and had stopped using contraception. They recorded each day whether they had intercourse. Li, Wilcox and Dunson (2015, Table 3) used a statistical model to estimate the chance of a clinical pregnancy from one act on a given cycle day. This does not mean the women had sex once every day.\n\nThe study did not record whether ejaculation occurred inside the vagina. These figures therefore do not estimate the risk with withdrawal.\n\nOur calendar shifts the study’s curve to match the calculated ovulation day or the cycle day you set. This is an approximation, not a validated personal prediction. Days before the table starts use its first value. The percentages are population estimates, not your personal odds or a contraceptive method.",
+    "fertilityQuestion": "How are fertility percentages calculated?",
+    "fertilityTooltip": "A higher score means higher estimated fertility that day. It is based on pregnancy data from women trying for a baby without contraception. See the FAQ for details."
+  }
+}
