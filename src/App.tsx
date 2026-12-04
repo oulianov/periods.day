@@ -530,6 +530,13 @@ function CycleDayButton({
   }
 }) {
   const [tooltipOpen, setTooltipOpen] = useState(false)
+  // A month shows 42 days: the tooltip's content (portal, popper, arrow) is
+  // only mounted once it opens, then kept for its closing animation.
+  const [tooltipMounted, setTooltipMounted] = useState(false)
+  const openTooltip = () => {
+    setTooltipMounted(true)
+    setTooltipOpen(true)
+  }
   const tooltipPinnedOpenRef = useRef(false)
   const suppressTouchTooltipRef = useRef(false)
   const longPressTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -619,7 +626,7 @@ function CycleDayButton({
           longPressTimerRef.current = null
           longPressTriggeredRef.current = true
           tooltipPinnedOpenRef.current = true
-          setTooltipOpen(true)
+          openTooltip()
         }, 450)
       }}
       onPointerMove={(event) => {
@@ -657,7 +664,7 @@ function CycleDayButton({
           event.preventDefault()
           longPressTriggeredRef.current = false
           tooltipPinnedOpenRef.current = true
-          setTooltipOpen(true)
+          openTooltip()
           return
         }
 
@@ -721,11 +728,12 @@ function CycleDayButton({
           return
         }
         if (!nextOpen && tooltipPinnedOpenRef.current) return
-        setTooltipOpen(nextOpen)
+        if (nextOpen) openTooltip()
+        else setTooltipOpen(false)
       }}
     >
       <TooltipTrigger asChild>{button}</TooltipTrigger>
-      <TooltipContent
+      {tooltipMounted && <TooltipContent
         side="top"
         sideOffset={5}
         style={themeStyle}
@@ -768,7 +776,7 @@ function CycleDayButton({
             </span>
           )}
         </span>
-      </TooltipContent>
+      </TooltipContent>}
     </Tooltip>
   )
 }
@@ -836,6 +844,89 @@ type LocaleBannerProps = {
   onContinue: (locale: LocaleCode) => void
   onDismiss: () => void
   suggestedLocale: LocaleCode
+}
+
+// Its "copied" state is its own: a click re-renders this button, not the page.
+function ShareButton({ data, hasSharedData, header, metaTitle }: {
+  data: TrackerData
+  hasSharedData: boolean
+  header: Copy["header"]
+  metaTitle: string
+}) {
+  const [copied, setCopied] = useState(false)
+
+  async function shareMap() {
+    const shareUrl = new URL(window.location.href)
+    shareUrl.hash = encodeTrackerHash(data)
+
+    const shareData = {
+      title: hasSharedData ? header.shareMessage : metaTitle,
+      url: shareUrl.href,
+    }
+
+    try {
+      if (navigator.share && window.matchMedia("(max-width: 767px)").matches) {
+        await navigator.share(shareData)
+      } else {
+        await navigator.clipboard.writeText(shareData.url)
+      }
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 1800)
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return
+
+      const textarea = document.createElement("textarea")
+      textarea.value = shareData.url
+      textarea.setAttribute("readonly", "")
+      textarea.style.position = "fixed"
+      textarea.style.opacity = "0"
+      document.body.appendChild(textarea)
+      textarea.select()
+      document.execCommand("copy")
+      textarea.remove()
+      setCopied(true)
+      window.setTimeout(() => setCopied(false), 1800)
+    }
+  }
+
+  return (
+    <>
+      <Tooltip>
+        <TooltipTrigger asChild>
+          <Button
+            size="lg"
+            onClick={shareMap}
+            className="h-9 rounded-md bg-[var(--page-accent)] px-3 text-xs text-white shadow-none transition-[background-color,box-shadow,transform] duration-300 ease-out hover:bg-[var(--page-hover)] active:scale-[0.98] sm:px-4 sm:text-sm"
+          >
+            <span className="relative grid size-4 shrink-0 place-items-center">
+              {copied ? (
+                <Check
+                  key="copied"
+                  className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
+                />
+              ) : hasSharedData ? (
+                <Link2
+                  key="private-link"
+                  className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
+                />
+              ) : (
+                <Share2
+                  key="share"
+                  className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
+                />
+              )}
+            </span>
+            <span>{header.mobileShare}</span>
+          </Button>
+        </TooltipTrigger>
+        <TooltipContent side="bottom" align="end" sideOffset={8} className="block max-w-[min(20rem,calc(100vw-2rem))] px-3 py-3 text-xs leading-5">
+          <p>{hasSharedData ? header.share : header.shareWebsite}</p>
+          {hasSharedData && <p className="mt-2 text-white/80">{header.shareWarning}</p>}
+        </TooltipContent>
+      </Tooltip>
+      <span role="status" className="sr-only">{copied ? header.copied : ""}</span>
+    </>
+  )
 }
 
 function LocaleBanner({
@@ -1175,7 +1266,6 @@ function App({
       : resolvePageRoute(window.location.pathname)?.page ?? "tracker"),
   )
   const [calendarMonth, setCalendarMonth] = useState(today)
-  const [copied, setCopied] = useState(false)
   const [localePromptDismissed, setLocalePromptDismissed] = useState(false)
   const [backgroundReady, setBackgroundReady] = useState(false)
   const [calendarColorsReady, setCalendarColorsReady] = useState(false)
@@ -1612,41 +1702,6 @@ function App({
     })
   }
 
-  async function shareMap() {
-    const shareUrl = new URL(window.location.href)
-    shareUrl.hash = encodeTrackerHash(data)
-
-    const shareData = {
-      title: hasSharedData
-        ? copy.header.shareMessage
-        : copy.meta.title,
-      url: shareUrl.href,
-    }
-
-    try {
-      if (navigator.share && window.matchMedia("(max-width: 767px)").matches) {
-        await navigator.share(shareData)
-      } else {
-        await navigator.clipboard.writeText(shareData.url)
-      }
-      setCopied(true)
-      window.setTimeout(() => setCopied(false), 1800)
-    } catch (error) {
-      if (error instanceof DOMException && error.name === "AbortError") return
-
-      const textarea = document.createElement("textarea")
-      textarea.value = shareData.url
-      textarea.setAttribute("readonly", "")
-      textarea.style.position = "fixed"
-      textarea.style.opacity = "0"
-      document.body.appendChild(textarea)
-      textarea.select()
-      document.execCommand("copy")
-      textarea.remove()
-      setCopied(true)
-      window.setTimeout(() => setCopied(false), 1800)
-    }
-  }
 
   const formatDateRange = (start: Date, end: Date) => {
     // A range can wrap between dates, but never between a day and its month.
@@ -1833,40 +1888,12 @@ function App({
                 />
               </label>
 
-              <Tooltip>
-                <TooltipTrigger asChild>
-                  <Button
-                    size="lg"
-                    onClick={shareMap}
-                    className="h-9 rounded-md bg-[var(--page-accent)] px-3 text-xs text-white shadow-none transition-[background-color,box-shadow,transform] duration-300 ease-out hover:bg-[var(--page-hover)] active:scale-[0.98] sm:px-4 sm:text-sm"
-                  >
-                    <span className="relative grid size-4 shrink-0 place-items-center">
-                      {copied ? (
-                        <Check
-                          key="copied"
-                          className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
-                        />
-                      ) : hasSharedData ? (
-                        <Link2
-                          key="private-link"
-                          className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
-                        />
-                      ) : (
-                        <Share2
-                          key="share"
-                          className="col-start-1 row-start-1 animate-in fade-in zoom-in-75 duration-300"
-                        />
-                      )}
-                    </span>
-                    <span>{copy.header.mobileShare}</span>
-                  </Button>
-                </TooltipTrigger>
-                <TooltipContent side="bottom" align="end" sideOffset={8} className="block max-w-[min(20rem,calc(100vw-2rem))] px-3 py-3 text-xs leading-5">
-                  <p>{hasSharedData ? copy.header.share : copy.header.shareWebsite}</p>
-                  {hasSharedData && <p className="mt-2 text-white/80">{copy.header.shareWarning}</p>}
-                </TooltipContent>
-              </Tooltip>
-              <span role="status" className="sr-only">{copied ? copy.header.copied : ""}</span>
+              <ShareButton
+                data={data}
+                hasSharedData={hasSharedData}
+                header={copy.header}
+                metaTitle={copy.meta.title}
+              />
             </div>
           </div>
 
