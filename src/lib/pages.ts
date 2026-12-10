@@ -216,10 +216,12 @@ export function getPageMetadata(locale: LocaleCode, page: PageId) {
           "@id": `${canonical}#app`,
           url: canonical,
           name: "periods.day",
+          alternateName: copy.header.descriptor,
           description: copy.meta.description,
           applicationCategory: "HealthApplication",
           operatingSystem: "Any",
           isAccessibleForFree: true,
+          offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
           inLanguage: config.htmlLang,
         },
         {

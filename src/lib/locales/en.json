@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Private Period & Menstrual Cycle Tracker | periods.day",
-    "description": "Track period days, estimate cycle phases and fertility, and share a private link with people you trust—without accounts, cookies, analytics, or storage."
+    "title": "Period Tracker Online, Free and Private | periods.day",
+    "description": "Free, private period tracker and menstrual cycle calendar online. Predict your next period and fertile window. No account needed, no data stored."
   },
   "banner": {
     "prompt": "Choose your language.",
@@ -10,7 +10,7 @@
     "select": "Choose language"
   },
   "header": {
-    "descriptor": "Private cycle tracker",
+    "descriptor": "Private period tracker",
     "language": "Language",
     "share": "Share a link containing your period entries, goal and duration settings.",
     "shareMessage": "Here is my current cycle",
@@ -20,8 +20,8 @@
     "shareWarning": "Anyone with the full link can see your entries. Share the link only with people you trust."
   },
   "hero": {
-    "title": "Track your menstrual cycle. Privately.",
-    "body": "Track and share your cycle with the people you choose. Not advertisers.",
+    "title": "Track your period. Privately.",
+    "body": "A free online period tracker and menstrual cycle calendar. Share your cycle with the people you choose. Not advertisers.",
     "noAccount": "No account",
     "noStorage": "No data stored",
     "oneLink": "Shareable link",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Period days",
+    "title": "Period calendar",
     "instruction": "Tap every day you bled to add or remove it",
     "logged": "Recorded period",
     "loggedMeaning": "Bleeding days you entered",
@@ -183,7 +183,7 @@
     "body": "What periods.day estimates, where your data lives, and what the results can—and cannot—tell you.",
     "items": [
       {
-        "question": "How does periods.day estimate my cycle?",
+        "question": "How does periods.day calculate my next period?",
         "answer": "periods.day uses the period days you enter to estimate where you may be in your cycle. The more past periods you add, the more personal the estimate becomes. It’s still only an estimate.\n\nWe base our estimations on",
         "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
         "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"

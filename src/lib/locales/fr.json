@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Suivi des règles et du cycle, 100 % privé | periods.day",
-    "description": "Suis tes règles et ton cycle, estime ta fenêtre de fertilité et partage un lien privé. Pas de compte, de cookies, de publicité ciblée ni de données stockées."
+    "title": "Calcul des règles et du cycle menstruel en ligne, privé | periods.day",
+    "description": "Calculateur de cycle menstruel gratuit et privé : calcule la date de tes prochaines règles et ta fenêtre de fertilité. Aucun compte nécessaire, rien n'est stocké."
   },
   "banner": {
     "prompt": "Choisis ta langue.",
@@ -20,8 +20,8 @@
     "shareWarning": "Toute personne qui possède le lien complet peut voir tes saisies. Partage-le uniquement avec des personnes de confiance."
   },
   "hero": {
-    "title": "Suis ton cycle menstruel. En toute confidentialité.",
-    "body": "Suis et partage ton cycle avec les personnes de ton choix. Pas avec les annonceurs.",
+    "title": "Calcule et suis tes règles. En privé.",
+    "body": "Calculateur de cycle menstruel et calendrier des règles, gratuit et en ligne. Partage ton cycle avec qui tu veux. Pas avec les annonceurs.",
     "noAccount": "Pas de compte",
     "noStorage": "Aucune donnée stockée",
     "oneLink": "Un lien à partager",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Jours de règles",
+    "title": "Calendrier des règles",
     "instruction": "Touche chaque jour où tu as saigné pour l’ajouter ou le retirer",
     "logged": "Règles enregistrées",
     "loggedMeaning": "Jours de saignement que tu as saisis",
@@ -183,7 +183,7 @@
     "body": "Comment periods.day estime ton cycle, où restent tes données et ce que les résultats peuvent vraiment t’indiquer.",
     "items": [
       {
-        "question": "Comment periods.day estime mon cycle ?",
+        "question": "Comment periods.day calcule la date de mes prochaines règles ?",
         "answer": "periods.day se base sur les jours de règles que tu renseignes pour estimer où tu pourrais en être dans ton cycle. Plus tu ajoutes de règles passées, plus l’estimation s’adapte à ton rythme. Ça reste une estimation.\n\nNous fondons nos estimations sur",
         "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
         "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
