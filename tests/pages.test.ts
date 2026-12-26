@@ -16,7 +16,7 @@ test("every localized page has a unique route that accepts encoded and native sl
 
   for (const { locale, page, path } of PAGE_ROUTES) {
     assert.deepEqual(resolvePageRoute(path), { locale, page })
-    assert.deepEqual(resolvePageRoute(`${path}/`), { locale, page })
+    if (path !== "/") assert.deepEqual(resolvePageRoute(`${path}/`), { locale, page })
     assert.deepEqual(resolvePageRoute(new URL(path, "https://periods.day").pathname), { locale, page })
   }
 })
@@ -26,7 +26,16 @@ test("unknown, malformed, and cross-language slugs cannot resolve to a different
     assert.equal(resolvePageRoute(path), null)
   }
   assert.deepEqual(resolvePageRoute("/"), { locale: "en", page: "tracker" })
+  assert.deepEqual(resolvePageRoute("/en"), { locale: "en", page: "tracker" })
   assert.equal(resolvePageRoute(getPagePath("fr", "holiday").replace("/fr/", "/en/")), null)
+})
+
+test("the English tracker is canonical at the root", () => {
+  const metadata = getPageMetadata("en", "tracker")
+  assert.equal(metadata.canonical, "https://periods.day/")
+  for (const language of ["en", "x-default"]) {
+    assert.equal(metadata.alternates.find((alternate) => alternate.language === language)?.href, "https://periods.day/")
+  }
 })
 
 test("canonical and hreflang URLs stay on the same angle across every language", () => {

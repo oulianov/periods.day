@@ -86,11 +86,12 @@ function localizeHtml(locale, page) {
 // GitHub Pages serves /en/slug from /en/slug.html, so routes keep their
 // extensionless canonical URLs without a trailing-slash redirect.
 for (const { locale, page, path } of PAGE_ROUTES) {
-  const file = `${projectRoot}dist${path}.html`
+  const file = `${projectRoot}dist${path === "/" ? "/index" : path}.html`
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, localizeHtml(locale, page))
 }
-await writeFile(`${projectRoot}dist/index.html`, localizeHtml("en", "tracker"))
+// Shared links made before the English tracker moved to / still point to /en.
+await writeFile(`${projectRoot}dist/en.html`, localizeHtml("en", "tracker"))
 
 const sitemapLastModified = await getSitemapLastModified()
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

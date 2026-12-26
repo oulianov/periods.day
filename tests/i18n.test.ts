@@ -147,13 +147,13 @@ test("calendar labels and visible numbers use the requested language and Gregori
 })
 
 test("GitHub Pages serves every route from a unique .html file on the canonical domain", () => {
-  const files = PAGE_ROUTES.map(({ path }) => `${path}.html`)
+  const files = PAGE_ROUTES.map(({ path }) => `${path === "/" ? "/index" : path}.html`)
   assert.equal(new Set(files).size, files.length)
   for (const { path } of PAGE_ROUTES) {
-    assert.match(path, /^\/[a-z]{2}(?:\/[^/.]+)?$/, path)
+    assert.match(path, /^\/$|^\/[a-z]{2}(?:\/[^/.]+)?$/, path)
   }
   for (const locale of SUPPORTED_LOCALES) {
-    assert.ok(files.includes(`/${locale}.html`), locale)
+    assert.ok(files.includes(locale === "en" ? "/index.html" : `/${locale}.html`), locale)
   }
   const cname = readFileSync(new URL("../public/CNAME", import.meta.url), "utf8").trim()
   assert.equal(cname, new URL(SITE_URL).host)

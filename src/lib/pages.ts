@@ -36,6 +36,9 @@ export const PAGE_CONFIG = {
 } satisfies Record<PageId, { source: string }>
 
 export function getPagePath(locale: LocaleCode, page: PageId): string {
+  // The English tracker lives at the root. /en still serves it for old links,
+  // with a canonical pointing here.
+  if (locale === "en" && page === "tracker") return "/"
   return page === "tracker"
     ? `/${locale}`
     : `/${locale}/${PAGE_CONTENT[locale].pages[page].slug}`
@@ -179,7 +182,7 @@ export function getPageMetadata(locale: LocaleCode, page: PageId) {
     })),
     {
       language: "x-default",
-      href: new URL(page === "tracker" ? "/" : getPagePath("en", page), SITE_URL).href,
+      href: new URL(getPagePath("en", page), SITE_URL).href,
     },
   ]
 
