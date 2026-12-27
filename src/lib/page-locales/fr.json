@@ -203,7 +203,7 @@
         "title": "Une inquiétude à partager avec respect",
         "body": "Des réponses pratiques pour les partenaires après un rapport non protégé.",
         "items": [
-          { "question": "Comment puis-je l’aider après un rapport non protégé récent ?", "answer": "Rapport non protégé dans les 5 derniers jours ? Parlez vite ensemble de contraception d’urgence avec une pharmacie ou un service de santé sexuelle. Les options et délais varient. N’attendez pas le calendrier ; respecte son choix.", "sourceLabel": "S’informer sur la contraception d’urgence" },
+          { "question": "Comment puis-je l’aider après un rapport non protégé récent ?", "answer": "Rapport non protégé dans les 5 derniers jours ? Parle vite de contraception d’urgence avec elle et avec une pharmacie ou un service de santé sexuelle. Les options et délais varient. N’attends pas le calendrier ; respecte son choix.", "sourceLabel": "S’informer sur la contraception d’urgence" },
           { "question": "Son cycle peut-il me dire si elle est enceinte ?", "answer": "Non. Même des dates de règles exactes ne prouvent ni la date de l’ovulation ni une grossesse. Le calendrier donne du contexte ; un test au bon moment reste nécessaire." },
           { "question": "Et si je me suis retiré ?", "answer": "Le retrait peut échouer et n’exclut pas une grossesse. Si une grossesse n’est pas souhaitée, demandez vite conseil sur la contraception d’urgence sans vous fier aux dates du cycle." },
           { "question": "Comment l’aider sans lui mettre la pression ?", "answer": "Demande-lui de quel soutien elle a besoin, écoute et propose une aide concrète pour un avis ou un test. Utilise et partage les informations de son cycle uniquement avec son accord. Les décisions concernant son corps lui appartiennent." }
@@ -229,7 +229,7 @@
         "emptyTitle": "Comprends d’abord le cycle",
         "emptyBody": "Utilise les dates que ta partenaire choisit de partager. Une fertilité estimée plus faible n’est jamais un feu vert pour un rapport non protégé."
       },
-      "context": "Ne choisis pas quand compter sur le retrait à partir d’une estimation de fertilité faible. Utilise une contraception pour éviter une grossesse.",
+      "context": "Ne te base pas sur une estimation de fertilité faible pour choisir quand compter sur le retrait. Utilise une contraception pour éviter une grossesse.",
       "howTo": {
         "title": "Préparer l’intimité en connaissance de cause",
         "steps": [

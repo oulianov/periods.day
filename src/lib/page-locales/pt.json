@@ -91,7 +91,7 @@
         "title": "Dúvidas sobre gravidez, partilhadas com respeito",
         "body": "Respostas práticas para parceiros após uma relação desprotegida.",
         "items": [
-          { "question": "Como posso ajudá-la se tivemos uma relação desprotegida recentemente?", "answer": "Relação desprotegida nos últimos 5 dias? Falem rapidamente sobre contraceção de emergência com um farmacêutico ou serviço de saúde sexual. As opções e os prazos variam. Não esperem pelo calendário; apoia a escolha dela.", "sourceLabel": "Saber mais sobre contraceção de emergência" },
+          { "question": "Como posso ajudá-la se tivemos uma relação desprotegida recentemente?", "answer": "Relação desprotegida nos últimos 5 dias? Fala rapidamente sobre contraceção de emergência com ela e com um farmacêutico ou serviço de saúde sexual. As opções e os prazos variam. Não esperes pelo calendário; apoia a escolha dela.", "sourceLabel": "Saber mais sobre contraceção de emergência" },
           { "question": "Posso saber pelo ciclo dela se ela está grávida?", "answer": "Não. Mesmo datas menstruais exatas não estabelecem o dia preciso da ovulação nem se houve gravidez. O calendário dá contexto; é necessário um teste de gravidez no momento certo." },
           { "question": "E se retirei antes de ejacular?", "answer": "O coito interrompido pode falhar e não exclui uma gravidez. Se não desejam uma gravidez, procurem rapidamente aconselhamento sobre contraceção de emergência, sem depender das datas do ciclo." },
           { "question": "Como posso ajudar sem a pressionar?", "answer": "Pergunta que apoio ela quer, escuta e oferece ajuda prática para obter aconselhamento ou um teste. Usa e partilha informações do ciclo apenas com o consentimento dela. As decisões de saúde sobre o corpo dela são dela." }
@@ -321,21 +321,21 @@
         "emptyTitle": "Toca numa data do calendário para começar",
         "emptyBody": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
       },
-      "context": "",
+      "context": "Usa as datas como um guia flexível para os teus planos. A tua energia, os sintomas e as preferências são pessoais; as fases do ciclo não determinam o que podes fazer.",
       "howTo": {
         "title": "O planeador do meu corpo",
         "steps": [
           {
-            "title": "Dias de menstruação",
-            "body": "Toca em cada dia em que sangraste. Adiciona menstruações anteriores para uma estimativa mais pessoal."
+            "title": "Conhece o teu ritmo",
+            "body": "Adiciona datas de menstruação passadas ou futuras. Faz duplo clique na duração do ciclo ou da menstruação para usares a tua própria estimativa."
           },
           {
-            "title": "Duração estimada do ciclo",
-            "body": "Faz duplo clique na duração ou toca no lápis."
+            "title": "Reserva espaço para os teus planos",
+            "body": "Percorre os próximos meses para planear viagens, semanas cheias ou descanso, com a menstruação prevista à vista."
           },
           {
-            "title": "Lembrar-me",
-            "body": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
+            "title": "Escolhe o ciclo a lembrar",
+            "body": "Abre um lembrete e usa as setas para escolher este ciclo, o seguinte ou um posterior. Adiciona-o ao teu calendário."
           }
         ]
       },

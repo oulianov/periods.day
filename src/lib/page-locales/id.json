@@ -224,7 +224,7 @@
       },
       "hero": {
         "title": "Kalkulator haid online gratis",
-        "body": "Perkirakan tanggal menstruasi berikutnya, panjang siklus, dan fase siklus dari hari perdarahan yang dicatat. Data tetap tersimpan di tautan pribadi."
+        "body": "Perkirakan tanggal menstruasi berikutnya, panjang siklus, dan fase siklus dari hari perdarahan yang dicatat. Data hanya ada di tautan pribadimu."
       },
       "calendar": {
         "title": "Perkiraan tanggal menstruasi",
@@ -365,7 +365,7 @@
           },
           {
             "question": "Apa yang terjadi saat aku membagikan tautanku?",
-            "answer": "URL lengkapnya berisi tanggal dan tujuan pelacakan yang kamu masukkan. Siapa pun yang kamu bagikan tautan akan melihat perkiraan yang sama dan bisa mengubahnya di browser mereka sendiri. Perlakukan tautan ini sebagai hal pribadi: datanya dikodekan, bukan dienkripsi."
+            "answer": "URL lengkapnya berisi tanggal dan tujuan pelacakan yang kamu masukkan. Siapa pun yang kamu bagikan tautan akan melihat perkiraan yang sama dan bisa mengubahnya di browser mereka sendiri. Anggap tautan ini privat: datanya dikodekan, bukan dienkripsi."
           }
         ]
       }

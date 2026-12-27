@@ -183,7 +183,7 @@
     "items": [
       {
         "question": "periods.day inakadiriaje mzunguko wangu?",
-        "answer": "periods.day hutumia siku za hedhi unazoingiza kukadiria mahali unapoweza kuwa katika mzunguko wako. Kadiri unavyoongeza hedhi za awali, ndivyo makadirio yanavyolingana zaidi na mpangilio wako. Bado ni makadirio tu.\n\nTunategemeza makadirio yetu kwenye utafiti",
+        "answer": "periods.day hutumia siku za hedhi unazoingiza kukadiria mahali unapoweza kuwa katika mzunguko wako. Kadiri unavyoongeza hedhi za awali, ndivyo makadirio yanavyolingana zaidi na mpangilio wako. Bado ni makadirio tu.\n\nTunategemea makadirio yetu kwenye utafiti",
         "sourceLabel": "Real-life insights on menstrual cycles and ovulation using big data (Soumpasis et al., 2020).",
         "sourceUrl": "https://academic.oup.com/hropen/article/2020/2/hoaa011/5820371"
       },

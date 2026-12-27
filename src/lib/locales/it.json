@@ -51,7 +51,7 @@
   },
   "tracker": {
     "emptyTitle": "Tocca una data sul calendario per iniziare",
-    "emptyBody": "Tocca ogni giorno delle ultime mestruazioni. Aggiungi un ciclo precedente per una stima più personale.",
+    "emptyBody": "Tocca ogni giorno delle ultime mestruazioni. Aggiungi le mestruazioni precedenti per una stima più personale.",
     "dayOf": "Giorno {day} di circa {length}",
     "projected": "In base alle ultime mestruazioni",
     "highest": "Fertilità: alta",
@@ -202,7 +202,7 @@
       },
       {
         "question": "E se il mio ciclo è irregolare?",
-        "answer": "Le previsioni sono meno affidabili se la durata del ciclo cambia. Registra tutti i giorni di più mestruazioni per stime più personali e rivolgiti a un professionista sanitario se il tuo ciclo ti preoccupa."
+        "answer": "Le previsioni sono meno affidabili se la durata del ciclo cambia. Registra tutti i giorni di diverse mestruazioni per stime più personali e rivolgiti a un professionista sanitario se il tuo ciclo ti preoccupa."
       },
       {
         "question": "Cosa succede quando condivido il link?",

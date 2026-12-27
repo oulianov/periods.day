@@ -231,7 +231,7 @@
     "previousWindow": "Poprzedni cykl",
     "nextWindow": "Następny cykl",
     "thisWindow": "Bieżący / najbliższy cykl",
-    "laterWindow": "Za {count} cykli",
+    "laterWindow": "Cykli naprzód: {count}",
     "fertilityExplanation": "Te szacunki wykorzystują dane o ciążach 221 kobiet, które aktywnie starały się o dziecko i odstawiły antykoncepcję. Codziennie zapisywały, czy odbyły stosunek. Li, Wilcox i Dunson (2015, tabela 3) użyli modelu statystycznego do oszacowania prawdopodobieństwa ciąży klinicznej po jednym stosunku w danym dniu cyklu. Nie oznacza to, że kobiety współżyły raz każdego dnia.\n\nW badaniu nie zapisywano, czy wytrysk nastąpił w pochwie. Te liczby nie pozwalają więc oszacować ryzyka przy stosunku przerywanym.\n\nNasz kalendarz przesuwa krzywą z badania do obliczonego dnia owulacji lub ustawionego przez Ciebie dnia cyklu. To przybliżenie, a nie zweryfikowana indywidualna prognoza. Dni przed początkiem tabeli przyjmują jej pierwszą wartość. Procenty są szacunkami populacyjnymi, a nie Twoim osobistym prawdopodobieństwem ani metodą antykoncepcji.",
     "fertilityQuestion": "Jak obliczane są procenty płodności?",
     "fertilityTooltip": "Wyższy wynik oznacza wyższą szacowaną płodność tego dnia. Opiera się na danych o ciążach kobiet starających się o dziecko bez antykoncepcji. Szczegóły znajdziesz w FAQ."

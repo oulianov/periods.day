@@ -91,7 +91,7 @@
         "title": "Dubbi sulla gravidanza, affrontati con rispetto",
         "body": "Risposte pratiche per i partner dopo un rapporto non protetto.",
         "items": [
-          { "question": "Come posso aiutarla se abbiamo avuto da poco un rapporto non protetto?", "answer": "Rapporto non protetto negli ultimi 5 giorni? Parlate subito della contraccezione d'emergenza con un farmacista o un servizio di salute sessuale. Opzioni e tempi limite variano. Non aspettate il calendario; sostieni la sua scelta.", "sourceLabel": "Scopri la contraccezione d'emergenza" },
+          { "question": "Come posso aiutarla se abbiamo avuto da poco un rapporto non protetto?", "answer": "Rapporto non protetto negli ultimi 5 giorni? Parla subito della contraccezione d'emergenza con lei e con un farmacista o un servizio di salute sessuale. Opzioni e tempi limite variano. Non aspettare il calendario; sostieni la sua scelta.", "sourceLabel": "Scopri la contraccezione d'emergenza" },
           { "question": "Dal suo ciclo posso capire se è incinta?", "answer": "No. Neppure date mestruali precise stabiliscono il giorno esatto dell'ovulazione o se è iniziata una gravidanza. Il calendario offre un contesto; serve un test di gravidanza al momento giusto." },
           { "question": "E se mi sono ritirato prima?", "answer": "Il coito interrotto può fallire e non esclude una gravidanza. Se una gravidanza non è desiderata, chiedete subito consiglio sulla contraccezione d'emergenza senza affidarvi alle date del ciclo." },
           { "question": "Come posso aiutarla senza metterle pressione?", "answer": "Chiedile quale sostegno desidera, ascoltala e offri aiuto pratico per ricevere consiglio o fare un test. Usa e condividi le informazioni sul ciclo solo con il suo consenso. Le decisioni sanitarie sul suo corpo spettano a lei." }
@@ -107,7 +107,7 @@
       },
       "hero": {
         "title": "Pensi al coito interrotto? Conoscine i limiti.",
-        "body": "Esplorate insieme i giorni fertili stimati. Nessuna data su questo calendario rende affidabile il coito interrotto o privo di rischi un rapporto non protetto."
+        "body": "Esplorate insieme i giorni fertili stimati. Nessuna data su questo calendario rende affidabile il coito interrotto o un rapporto non protetto privo di rischi."
       },
       "calendar": {
         "title": "Esplora i tempi del ciclo",
@@ -132,7 +132,7 @@
         "items": [
           { "question": "Il coito interrotto protegge dalla gravidanza o dalle infezioni sessualmente trasmissibili?", "answer": "Il coito interrotto può fallire. Né ritirarsi né seguire il ciclo protegge dalle infezioni sessualmente trasmissibili; il preservativo ne riduce il rischio. Se il rapporto non protetto è già avvenuto, chiedete subito consiglio sulla contraccezione d'emergenza.", "sourceLabel": "Informazioni sui metodi naturali e il coito interrotto" },
           { "question": "Quando è sicuro il coito interrotto?", "answer": "Nessuna data garantisce che il coito interrotto impedisca una gravidanza. Le previsioni mestruali non confermano l'ovulazione e il metodo può fallire. Usa la contraccezione se vuoi evitare una gravidanza." },
-          { "question": "I rapporti durante le mestruazioni escludono la gravidanza?", "answer": "No. Cicli più brevi o variabili e la sopravvivenza degli spermatozoi possono rendere possibile una gravidanza anche da rapporti durante il sanguinamento. Le perdite non dimostrano che un giorno sia sicuro." },
+          { "question": "I rapporti durante le mestruazioni escludono la gravidanza?", "answer": "No. Cicli più brevi o variabili e la sopravvivenza degli spermatozoi possono rendere possibile una gravidanza anche da rapporti durante il sanguinamento. Il sanguinamento non dimostra che un giorno sia sicuro." },
           { "question": "Questa app è un metodo contraccettivo basato sulla fertilità?", "answer": "No. I metodi basati sulla consapevolezza della fertilità richiedono istruzioni e monitoraggi specifici, per esempio della temperatura e del muco cervicale. Questa app usa solo le date mestruali e non deve essere usata come contraccettivo." }
         ]
       }
@@ -321,21 +321,21 @@
         "emptyTitle": "Tocca una data sul calendario per iniziare",
         "emptyBody": "Fai spazio a riposo, viaggi e lavoro. Segna le mestruazioni, adatta la durata del ciclo e scegli un ciclo per il promemoria nel calendario."
       },
-      "context": "",
+      "context": "Usa le date come guida flessibile per i tuoi piani. Energia, sintomi e preferenze sono personali: le fasi del ciclo non decidono cosa puoi fare.",
       "howTo": {
         "title": "Il planner del mio corpo",
         "steps": [
           {
-            "title": "Giorni delle mestruazioni",
-            "body": "Tocca ogni giorno di sanguinamento. Aggiungi le mestruazioni precedenti per una stima più personale."
+            "title": "Traccia il tuo ritmo",
+            "body": "Aggiungi le date di mestruazioni passate o future. Fai doppio clic sulla durata del ciclo o delle mestruazioni per usare una tua stima."
           },
           {
-            "title": "Durata stimata del ciclo",
-            "body": "Fai doppio clic sulla durata o tocca la matita."
+            "title": "Fai spazio ai tuoi piani",
+            "body": "Scorri i prossimi mesi per organizzare viaggi, settimane piene o momenti di riposo tenendo d'occhio le mestruazioni previste."
           },
           {
-            "title": "Ricordamelo",
-            "body": "Fai spazio a riposo, viaggi e lavoro. Segna le mestruazioni, adatta la durata del ciclo e scegli un ciclo per il promemoria nel calendario."
+            "title": "Scegli il ciclo da ricordare",
+            "body": "Apri un promemoria e usa le frecce per scegliere questo ciclo, il prossimo o uno successivo. Aggiungilo al tuo calendario."
           }
         ]
       },
@@ -361,7 +361,7 @@
           },
           {
             "question": "E se il mio ciclo è irregolare?",
-            "answer": "Le previsioni sono meno affidabili se la durata del ciclo cambia. Registra tutti i giorni di più mestruazioni per stime più personali e rivolgiti a un professionista sanitario se il tuo ciclo ti preoccupa."
+            "answer": "Le previsioni sono meno affidabili se la durata del ciclo cambia. Registra tutti i giorni di diverse mestruazioni per stime più personali e rivolgiti a un professionista sanitario se il tuo ciclo ti preoccupa."
           },
           {
             "question": "Cosa succede quando condivido il link?",

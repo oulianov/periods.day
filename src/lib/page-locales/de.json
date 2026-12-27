@@ -203,7 +203,7 @@
         "title": "Schwangerschaftssorgen respektvoll teilen",
         "body": "Praktische Antworten für Partner nach ungeschütztem Sex.",
         "items": [
-          { "question": "Wie kann ich sie unterstützen, wenn wir vor Kurzem ungeschützten Sex hatten?", "answer": "Ungeschützter Sex in den letzten 5 Tagen? Besprecht Notfallverhütung zeitnah mit einer Apotheke oder einer Stelle für sexuelle Gesundheit. Möglichkeiten und Fristen variieren. Wartet nicht auf den Kalender; unterstütze ihre Entscheidung.", "sourceLabel": "Mehr über Notfallverhütung erfahren" },
+          { "question": "Wie kann ich sie unterstützen, wenn wir vor Kurzem ungeschützten Sex hatten?", "answer": "Ungeschützter Sex in den letzten 5 Tagen? Besprich Notfallverhütung zeitnah mit ihr und mit einer Apotheke oder einer Stelle für sexuelle Gesundheit. Möglichkeiten und Fristen variieren. Warte nicht auf den Kalender; unterstütze ihre Entscheidung.", "sourceLabel": "Mehr über Notfallverhütung erfahren" },
           { "question": "Zeigt ihr Zyklus, ob sie schwanger ist?", "answer": "Nein. Selbst genaue Periodendaten belegen weder den exakten Eisprung noch eine Schwangerschaft. Der Kalender gibt Kontext; ein Schwangerschaftstest zum richtigen Zeitpunkt ist nötig." },
           { "question": "Was, wenn ich rechtzeitig rausgezogen habe?", "answer": "Rausziehen kann scheitern und schließt eine Schwangerschaft nicht aus. Ist eine Schwangerschaft nicht gewünscht, sucht zeitnah Rat zur Notfallverhütung, statt euch auf Zyklusdaten zu verlassen." },
           { "question": "Wie kann ich helfen, ohne Druck zu machen?", "answer": "Frage, welche Unterstützung sie möchte, höre zu und biete praktische Hilfe bei Beratung oder einem Test an. Nutze und teile Zyklusdaten nur mit ihrem Einverständnis. Entscheidungen über ihren Körper trifft sie selbst." }
@@ -234,7 +234,7 @@
         "title": "Intimität informiert planen",
         "steps": [
           { "title": "Geteilte Daten verwenden", "body": "Trage Periodentage mit ihrem Einverständnis ein. Das Modell zeigt geschätzte Zyklusphasen, keine gemessenen Hormonwerte." },
-          { "title": "Unsicherheit beachten", "body": "Zeige auf ein Datum oder halte es gedrückt. Der Eisprung kann sich verschieben, Spermien überleben Tage: geringer bedeutet nicht null." },
+          { "title": "Unsicherheit beachten", "body": "Zeige auf ein Datum oder halte es gedrückt. Der Eisprung kann sich verschieben, Spermien überleben tagelang: geringer bedeutet nicht null." },
           { "title": "Schutz gemeinsam vereinbaren", "body": "Sprecht über Verhütung und Kondome. Ein Kalender ersetzt weder zuverlässigen Schutz vor Schwangerschaft noch das fortlaufende Einverständnis beim Sex." }
         ]
       },
@@ -346,21 +346,21 @@
         "emptyTitle": "Tippe auf ein Kalenderdatum, um zu starten",
         "emptyBody": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
       },
-      "context": "",
+      "context": "Nutze die Daten als flexible Orientierung für deine Pläne. Energie, Beschwerden und Vorlieben sind individuell; Zyklusphasen bestimmen nicht, was du tun kannst.",
       "howTo": {
         "title": "Mein Körperplaner",
         "steps": [
           {
-            "title": "Periodentage",
-            "body": "Tippe auf jeden Blutungstag. Mit früheren Perioden wird die Schätzung persönlicher."
+            "title": "Finde deinen Rhythmus",
+            "body": "Trage vergangene oder kommende Periodentage ein. Klicke doppelt auf die Zyklus- oder Periodendauer, um deine eigene Schätzung zu verwenden."
           },
           {
-            "title": "Geschätzte Zykluslänge",
-            "body": "Dauer doppelt anklicken oder auf den Stift tippen."
+            "title": "Schaffe Platz für deine Pläne",
+            "body": "Blättere durch die kommenden Monate und plane Reisen, volle Wochen oder Auszeiten mit deiner erwarteten Periode im Blick."
           },
           {
-            "title": "Erinnere mich",
-            "body": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
+            "title": "Wähle den Zyklus für deine Erinnerung",
+            "body": "Öffne eine Erinnerung und wähle mit den Pfeilen diesen, den nächsten oder einen späteren Zyklus. Füge sie deinem Kalender hinzu."
           }
         ]
       },

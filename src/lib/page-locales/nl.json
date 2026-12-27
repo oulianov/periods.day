@@ -9,7 +9,7 @@
     "lower": "Geschatte lagere vruchtbaarheid",
     "highestBody": "Het model schat de eisprong rond deze dagen. Het kan de eisprong niet bevestigen of de kans op zwangerschap na seks berekenen.",
     "possibleBody": "Deze dagen kunnen vóór de eisprong vallen, wanneer zaadcellen meerdere dagen kunnen overleven. De werkelijke vruchtbare dagen kunnen verschuiven.",
-    "lowerBody": "Een lagere geschatte vruchtbaarheid betekent niet dat zwangerschap is uitgesloten. Kalenderverwachtingen kunnen geen veilige dagen aanwijzen.",
+    "lowerBody": "Een lagere geschatte vruchtbaarheid betekent niet dat zwangerschap is uitgesloten. Kalendervoorspellingen kunnen geen veilige dagen aanwijzen.",
     "fertileWindow": "Geschatte vruchtbare periode",
     "ovulation": "Geschatte eisprong",
     "phaseDescriptions": {
@@ -78,7 +78,7 @@
         "emptyTitle": "Begin met datums die zij deelt",
         "emptyBody": "Vraag naar haar menstruatiedagen of open een cycluslink die zij stuurde."
       },
-      "context": "Gedeelde cyclusdatums geven context, geen zwangerschapsuitslag. Beslissingen over haar zorg blijven van haar.",
+      "context": "Gedeelde cyclusdatums geven context, geen zwangerschapsuitslag. Beslissingen over haar zorg liggen bij haar.",
       "howTo": {
         "title": "Ga samen met de zorgen om",
         "steps": [
@@ -93,7 +93,7 @@
         "items": [
           { "question": "Hoe kan ik haar helpen als we onlangs onbeschermde seks hebben gehad?", "answer": "Onbeschermde seks in de afgelopen 5 dagen? Bespreek noodanticonceptie snel met haar en een apotheker of zorgverlener voor seksuele gezondheid. Mogelijkheden en termijnen verschillen. Wacht niet op de kalender en steun haar keuze.", "sourceLabel": "Meer over noodanticonceptie" },
           { "question": "Kan ik aan haar cyclus zien of zij zwanger is?", "answer": "Nee. Zelfs nauwkeurige menstruatiedatums zeggen niet precies wanneer de eisprong was of dat er een zwangerschap is ontstaan. De kalender geeft context; een zwangerschapstest op het juiste moment is nodig." },
-          { "question": "Wat als ik me heb teruggetrokken?", "answer": "Terugtrekken kan misgaan en sluit zwangerschap niet uit. Is zwangerschap niet gewenst? Vraag dan snel advies over noodanticonceptie in plaats van op cyclusdatums te vertrouwen." },
+          { "question": "Wat als ik me op tijd heb teruggetrokken?", "answer": "Terugtrekken kan misgaan en sluit zwangerschap niet uit. Is zwangerschap niet gewenst? Vraag dan snel advies over noodanticonceptie in plaats van op cyclusdatums te vertrouwen." },
           { "question": "Hoe help ik zonder druk uit te oefenen?", "answer": "Vraag welke steun zij wil, luister en bied praktische hulp bij advies of een test. Gebruik en deel cyclusgegevens alleen met haar toestemming. Beslissingen over zorg voor haar lichaam zijn aan haar." }
         ]
       }
@@ -123,7 +123,7 @@
         "steps": [
           { "title": "Gebruik gedeelde datums", "body": "Vul menstruatiedagen in met toestemming van je partner. Het model markeert geschatte cyclusfasen, geen gemeten hormoonwaarden." },
           { "title": "Houd rekening met onzekerheid", "body": "Wijs een datum aan of houd die ingedrukt voor uitleg. De eisprong kan verschuiven en zaadcellen kunnen dagen overleven; lager betekent niet nul." },
-          { "title": "Spreek bescherming af", "body": "Bespreek samen anticonceptie en condooms. Een kalender vervangt geen betrouwbare aanpak om zwangerschap te voorkomen of instemming op ieder moment." }
+          { "title": "Spreek bescherming af", "body": "Bespreek samen anticonceptie en condooms. Een kalender vervangt geen betrouwbare aanpak om zwangerschap te voorkomen of voortdurende instemming." }
         ]
       },
       "faq": {
@@ -321,21 +321,21 @@
         "emptyTitle": "Tik op een kalenderdatum om te beginnen",
         "emptyBody": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
       },
-      "context": "",
+      "context": "Gebruik de datums als flexibele leidraad voor je plannen. Je energie, klachten en voorkeuren zijn persoonlijk; cyclusfasen bepalen niet wat je kunt doen.",
       "howTo": {
         "title": "Mijn lichaamsplanner",
         "steps": [
           {
-            "title": "Menstruatiedagen",
-            "body": "Tik op elke dag met bloedverlies. Voeg eerdere menstruaties toe voor een persoonlijkere schatting."
+            "title": "Breng je ritme in kaart",
+            "body": "Voeg eerdere of toekomstige menstruatiedagen toe. Dubbelklik op de duur van je cyclus of menstruatie om je eigen schatting te gebruiken."
           },
           {
-            "title": "Geschatte cyclusduur",
-            "body": "Dubbelklik op een duur of tik op het potlood."
+            "title": "Maak ruimte voor je plannen",
+            "body": "Blader door de komende maanden om reizen, drukke weken of rust te plannen, met je verwachte menstruatie in beeld."
           },
           {
-            "title": "Herinner me",
-            "body": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
+            "title": "Kies de cyclus voor je herinnering",
+            "body": "Open een herinnering en kies met de pijltjes deze cyclus, de volgende of een latere. Voeg de herinnering toe aan je agenda."
           }
         ]
       },

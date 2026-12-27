@@ -84,14 +84,14 @@
         "steps": [
           { "title": "Uliza, usidhani", "body": "Tumia tarehe za hedhi anazokubali kushiriki tu. Ingiza siku za kutokwa damu, si siku mlipofanya ngono." },
           { "title": "Angalia siku hiyo", "body": "Elekeza kishale kwenye tarehe ya ngono au iguse kwa muda mrefu kuona awamu inayokadiriwa. Rutuba ya chini si uthibitisho wa usalama; muhtasari unaonyesha leo." },
-          { "title": "Saidia hatua inayofuata", "body": "Msaidie kupata ushauri au kipimo akitaka. Anaweza kupima hedhi ikichelewa au, kama hajui ilitarajiwa lini, angalau siku 21 baada ya tendo la mwisho la ngono bila kinga." }
+          { "title": "Saidia hatua inayofuata", "body": "Msaidie kupata ushauri au kipimo akitaka. Anaweza kupima ujauzito hedhi ikichelewa au, kama hajui ilitarajiwa lini, angalau siku 21 baada ya tendo la mwisho la ngono bila kinga." }
         ]
       },
       "faq": {
         "title": "Wasiwasi wa ujauzito, kwa ushirikiano na heshima",
         "body": "Majibu ya vitendo kwa wenza baada ya ngono bila kinga.",
         "items": [
-          { "question": "Ninawezaje kumsaidia ikiwa tumefanya ngono bila kinga hivi karibuni?", "answer": "Ngono bila kinga ndani ya siku 5 zilizopita? Zungumzeni haraka kuhusu njia za dharura za kuzuia mimba pamoja na mfamasia au mtoa huduma za afya ya uzazi. Chaguo na muda wa kuzitumia hutofautiana. Msisubiri kalenda; unga mkono chaguo lake.", "sourceLabel": "Jifunze kuhusu njia za dharura za kuzuia mimba" },
+          { "question": "Ninawezaje kumsaidia ikiwa tumefanya ngono bila kinga hivi karibuni?", "answer": "Ngono bila kinga ndani ya siku 5 zilizopita? Zungumza haraka naye, na pia na mfamasia au mtoa huduma za afya ya uzazi, kuhusu njia za dharura za kuzuia mimba. Chaguo na muda wa kuzitumia hutofautiana. Usisubiri kalenda; unga mkono chaguo lake.", "sourceLabel": "Jifunze kuhusu njia za dharura za kuzuia mimba" },
           { "question": "Ninaweza kujua kwa mzunguko wake kama ana mimba?", "answer": "Hapana. Hata tarehe sahihi za hedhi hazibainishi siku halisi ya kutolewa kwa yai au kama mimba imetungwa. Kalenda hutoa muktadha; kipimo cha ujauzito kwa wakati unaofaa kinahitajika." },
           { "question": "Vipi kama nilijitoa kabla ya kumwaga?", "answer": "Kujitoa kabla ya kumwaga kunaweza kushindwa kuzuia mimba. Ikiwa hamtaki ujauzito, tafuteni ushauri wa haraka kuhusu njia za dharura za kuzuia mimba badala ya kutegemea tarehe za mzunguko." },
           { "question": "Ninawezaje kumsaidia bila kumshinikiza?", "answer": "Uliza anataka msaada gani, sikiliza na toa msaada wa vitendo kupata ushauri au kipimo. Tumia na ushiriki taarifa za mzunguko kwa ridhaa yake tu. Maamuzi ya afya kuhusu mwili wake ni yake." }
@@ -281,7 +281,7 @@
         "privacy": {
           "title": "Hakuna data inayohifadhiwa.",
           "body": "periods.day haina akaunti, vidakuzi, uchanganuzi au data ya mzunguko iliyohifadhiwa. Rekodi zako zipo tu kwenye kiungo unachoweza kushiriki. Hakuna mtu mwingine anayeweza kuhariri rekodi zako.",
-          "warning": "Yeyote mwenye kiungo kamili anaweza kusoma rekodi. Data husimbwa kwa uwakilishaji, si kwa usimbaji fiche. Rekodi za hedhi zinapaswa kuingizwa au kushirikiwa tu kwa ridhaa ya mtu ambaye rekodi hizo zinamhusu."
+          "warning": "Yeyote mwenye kiungo kamili anaweza kusoma rekodi. Data huwekewa msimbo, lakini hailindwi kwa usimbaji fiche. Rekodi za hedhi zinapaswa kuingizwa au kushirikiwa tu kwa ridhaa ya mtu ambaye rekodi hizo zinamhusu."
         },
         "maker": {
           "title": "Kuhusu kikokotoo hiki cha bure mtandaoni",
@@ -321,21 +321,21 @@
         "emptyTitle": "Gusa tarehe kwenye kalenda ili kuanza",
         "emptyBody": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
       },
-      "context": "",
+      "context": "Tumia tarehe hizi kama mwongozo unaoweza kubadilika kwa mipango yako. Nguvu, dalili na mapendeleo yako ni ya kibinafsi; awamu za mzunguko haziamui unachoweza kufanya.",
       "howTo": {
         "title": "Mpangaji wa mwili wangu",
         "steps": [
           {
-            "title": "Siku za hedhi",
-            "body": "Gusa kila siku uliyotokwa damu. Ongeza hedhi za awali ili kupata makadirio yanayokufaa zaidi."
+            "title": "Fahamu mpangilio wako",
+            "body": "Ongeza tarehe za hedhi zilizopita au zijazo. Bofya mara mbili muda wa mzunguko au wa hedhi ili kutumia makadirio yako mwenyewe."
           },
           {
-            "title": "Urefu wa mzunguko unaokadiriwa",
-            "body": "Bofya muda mara mbili au gusa penseli kuuhariri."
+            "title": "Tenga nafasi kwa mipango yako",
+            "body": "Angalia miezi ijayo ili kupanga safari, wiki zenye shughuli nyingi au mapumziko ukizingatia hedhi inayotarajiwa."
           },
           {
-            "title": "Nikumbushe",
-            "body": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
+            "title": "Chagua mzunguko wa kukumbushwa",
+            "body": "Fungua kikumbusho na utumie mishale kuchagua mzunguko huu, unaofuata au wa baadaye. Kiongeze kwenye kalenda yako."
           }
         ]
       },

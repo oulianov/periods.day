@@ -203,7 +203,7 @@
         "title": "Wspólne obawy, wzajemny szacunek",
         "body": "Praktyczne odpowiedzi dla partnerów po seksie bez zabezpieczenia.",
         "items": [
-          { "question": "Jak mogę jej pomóc, jeśli niedawno uprawialiśmy seks bez zabezpieczenia?", "answer": "Seks bez zabezpieczenia w ostatnich 5 dniach? Porozmawiajcie niezwłocznie z farmaceutą lub poradnią zdrowia seksualnego o antykoncepcji awaryjnej. Możliwości i terminy są różne. Nie czekajcie na kalendarz; uszanuj jej wybór.", "sourceLabel": "Dowiedz się o antykoncepcji awaryjnej" },
+          { "question": "Jak mogę jej pomóc, jeśli niedawno uprawialiśmy seks bez zabezpieczenia?", "answer": "Seks bez zabezpieczenia w ostatnich 5 dniach? Porozmawiaj niezwłocznie z nią oraz z farmaceutą lub poradnią zdrowia seksualnego o antykoncepcji awaryjnej. Możliwości i terminy są różne. Nie czekaj na kalendarz; uszanuj jej wybór.", "sourceLabel": "Dowiedz się o antykoncepcji awaryjnej" },
           { "question": "Czy po jej cyklu poznam, czy jest w ciąży?", "answer": "Nie. Nawet dokładne daty miesiączek nie potwierdzają dnia owulacji ani ciąży. Kalendarz daje kontekst; potrzebny jest test ciążowy we właściwym terminie." },
           { "question": "A jeśli wycofałem się przed wytryskiem?", "answer": "Stosunek przerywany może zawieść i nie wyklucza ciąży. Jeśli ciąża nie jest planowana, szybko zapytajcie o antykoncepcję awaryjną zamiast polegać na datach cyklu." },
           { "question": "Jak pomóc bez wywierania presji?", "answer": "Zapytaj, jakiego wsparcia potrzebuje, wysłuchaj i zaoferuj pomoc w uzyskaniu porady lub testu. Korzystaj z danych cyklu i udostępniaj je tylko za jej zgodą. Decyzje dotyczące jej ciała należą do niej." }
@@ -219,7 +219,7 @@
       },
       "hero": {
         "title": "Stosunek przerywany? Poznaj ryzyko.",
-        "body": "Sprawdźcie szacowane dni płodne razem. Żadna data nie sprawia, że stosunek przerywany staje się niezawodny, a seks bez zabezpieczenia — wolny od ryzyka."
+        "body": "Sprawdźcie szacowane dni płodne razem. Żadna data nie sprawia, że stosunek przerywany staje się niezawodny, ani że seks bez zabezpieczenia jest wolny od ryzyka."
       },
       "calendar": {
         "title": "Poznaj daty cyklu",
@@ -346,21 +346,21 @@
         "emptyTitle": "Dotknij daty w kalendarzu, aby zacząć",
         "emptyBody": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
       },
-      "context": "",
+      "context": "Traktuj te daty jako elastyczną wskazówkę przy planowaniu. Energia, objawy i upodobania są sprawą indywidualną; fazy cyklu nie decydują o tym, co możesz robić.",
       "howTo": {
         "title": "Planer mojego ciała",
         "steps": [
           {
-            "title": "Dni miesiączki",
-            "body": "Dotknij każdego dnia krwawienia. Dodaj wcześniejsze miesiączki, aby lepiej dopasować prognozę."
+            "title": "Poznaj swój rytm",
+            "body": "Dodaj daty przeszłych lub przyszłych miesiączek. Kliknij dwukrotnie długość cyklu lub miesiączki, aby wpisać własny szacunek."
           },
           {
-            "title": "Przewidywana długość cyklu",
-            "body": "Kliknij dwukrotnie czas trwania lub dotknij ołówka."
+            "title": "Zrób miejsce na swoje plany",
+            "body": "Przeglądaj kolejne miesiące i planuj podróże, intensywne tygodnie lub odpoczynek, mając na uwadze przewidywaną miesiączkę."
           },
           {
-            "title": "Przypomnij mi",
-            "body": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
+            "title": "Wybierz cykl do przypomnienia",
+            "body": "Otwórz przypomnienie i strzałkami wybierz ten cykl, następny lub późniejszy. Dodaj je do kalendarza."
           }
         ]
       },
