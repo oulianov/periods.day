@@ -22,9 +22,9 @@
   "pages": {
     "period-calculator": {
       "slug": "在线月经日期计算器",
-      "label": "月经计算器",
+      "label": "月经周期计算器",
       "meta": {
-        "title": "月经计算器：免费在线计算下次经期 | periods.day",
+        "title": "月经周期计算器：在线计算下次经期 | periods.day",
         "description": "免费在线月经周期计算器与经期估算工具。根据记录的出血日期，计算周期长度、预计月经日期和周期阶段。"
       },
       "hero": {
@@ -130,7 +130,7 @@
             "safer-sex": "体外射精与易孕期",
             "holiday": "月经与旅行",
             "partner-cycle": "周期阶段与伴侣支持",
-            "period-calculator": "月经计算器",
+            "period-calculator": "月经周期计算器",
             "body-planner": "我的身体计划表"
           }
         }

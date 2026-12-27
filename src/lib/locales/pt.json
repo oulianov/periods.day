@@ -12,9 +12,9 @@
   "header": {
     "descriptor": "O teu ciclo, em privado",
     "language": "Idioma",
-    "share": "Partilhe um link com os dias de menstruação registados, o seu objetivo e as durações definidas.",
+    "share": "Partilha um link com os dias de menstruação registados, o teu objetivo e as durações definidas.",
     "shareMessage": "Este é o meu ciclo atual",
-    "shareWebsite": "Partilhe um link para esta página.",
+    "shareWebsite": "Partilha um link para esta página.",
     "mobileShare": "Partilhar",
     "copied": "Ligação copiada",
     "shareWarning": "Qualquer pessoa com a ligação completa pode ver os registos. Partilha-a apenas com pessoas em quem confias."
@@ -172,11 +172,11 @@
   },
   "privacy": {
     "title": "Nenhum dado armazenado.",
-    "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os seus registos existem apenas num link que pode partilhar. Mais ninguém pode editar os seus registos."
+    "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os teus registos existem apenas num link que podes partilhar. Mais ninguém os pode editar."
   },
   "maker": {
     "title": "Para quem é este site?",
-    "body": "O periods.day é para qualquer pessoa que queira compreender um ciclo menstrual, o seu ou o de alguém que lhe é próximo. Existe porque acompanhar o ciclo não deveria exigir uma conta nem entregar os seus dados de saúde a anunciantes. Se achar este site útil, sinta-se à vontade para o partilhar!"
+    "body": "O periods.day é para qualquer pessoa que queira compreender um ciclo menstrual, o seu ou o de alguém que lhe é próximo. Existe porque acompanhar o ciclo não deveria exigir uma conta nem entregar dados de saúde a anunciantes. Se achares este site útil, partilha-o à vontade!"
   },
   "faq": {
     "title": "Perguntas frequentes",
@@ -190,7 +190,7 @@
       },
       {
         "question": "Como são armazenados os dados do meu ciclo?",
-        "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no seu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os seus registos. As alterações não são sincronizadas. Se adicionar ou alterar dados, precisa de partilhar um novo link para enviar a versão atualizada."
+        "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no teu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os teus registos. As alterações não são sincronizadas. Se adicionares ou alterares dados, precisas de partilhar um novo link para enviar a versão atualizada."
       },
       {
         "question": "Posso usar o periods.day como método contracetivo?",
@@ -224,7 +224,7 @@
     "save": "Guardar",
     "cancel": "Cancelar",
     "automatic": "Usar valor calculado",
-    "editHint": "Faça duplo clique na duração ou toque no lápis.",
+    "editHint": "Faz duplo clique na duração ou toca no lápis.",
     "fertility": "Pontuação de fertilidade: {percent}",
     "previousWindow": "Ciclo anterior",
     "nextWindow": "Ciclo seguinte",

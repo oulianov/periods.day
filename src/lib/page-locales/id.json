@@ -102,7 +102,7 @@
       "slug": "metode-tarik-keluar-masa-subur",
       "label": "Tarik keluar & masa subur",
       "meta": {
-        "title": "Tarik Keluar & Masa Subur: Risiko Hamil | periods.day",
+        "title": "Senggama Terputus (Tarik Keluar): Risiko Hamil | periods.day",
         "description": "Adakah hari yang lebih aman untuk tarik keluar? Pahami perkiraan masa subur, kenapa metode ini bisa gagal, dan kenapa siklus tak bisa gantikan kontrasepsi."
       },
       "hero": {
@@ -130,7 +130,7 @@
         "title": "Metode tarik-keluar dan apa yang disebut hari aman",
         "body": "Pahami batasannya sebelum mengambil keputusan.",
         "items": [
-          { "question": "Apakah tarik keluar melindungi dari kehamilan atau IMS?", "answer": "Metode tarik-keluar bisa gagal. Baik tarik keluar maupun pelacakan siklus tidak melindungi dari infeksi menular seksual; kondom mengurangi risiko IMS. Jika seks tanpa pengaman sudah terjadi, segera cari saran tentang kontrasepsi darurat.", "sourceLabel": "Baca tentang metode kesadaran kesuburan dan tarik-keluar" },
+          { "question": "Apakah senggama terputus (tarik keluar) melindungi dari kehamilan atau IMS?", "answer": "Metode tarik-keluar bisa gagal. Baik tarik keluar maupun pelacakan siklus tidak melindungi dari infeksi menular seksual; kondom mengurangi risiko IMS. Jika seks tanpa pengaman sudah terjadi, segera cari saran tentang kontrasepsi darurat.", "sourceLabel": "Baca tentang metode kesadaran kesuburan dan tarik-keluar" },
           { "question": "Kapan aman untuk tarik keluar?", "answer": "Tidak ada tanggal kalender yang menjamin metode tarik-keluar akan mencegah kehamilan. Prediksi haid tidak bisa memastikan ovulasi, dan metode tarik-keluar sendiri bisa gagal. Gunakan kontrasepsi jika mencegah kehamilan penting bagimu." },
           { "question": "Apakah berhubungan saat haid pasti tidak hamil?", "answer": "Tidak. Siklus yang lebih pendek atau berubah-ubah serta daya tahan sperma bisa memungkinkan kehamilan dari hubungan saat perdarahan. Perdarahan bukan bukti hari aman." },
           { "question": "Apakah ini metode kontrasepsi kesadaran kesuburan?", "answer": "Bukan. Metode kesadaran kesuburan memerlukan instruksi dan pemantauan khusus, seperti suhu tubuh dan lendir serviks. Aplikasi ini hanya memodelkan tanggal haid dan tidak boleh digunakan sebagai kontrasepsi." }

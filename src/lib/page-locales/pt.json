@@ -160,7 +160,7 @@
       "howTo": {
         "title": "Um pouco de preparação antes de partir",
         "steps": [
-          { "title": "Regista menstruações recentes", "body": "Pode inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os seus planos e continuam a ser estimativas." },
+          { "title": "Regista menstruações recentes", "body": "Podes inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os teus planos e continuam a ser estimativas." },
           { "title": "Consulta as datas da viagem", "body": "Vai ao período da viagem e verifica a menstruação prevista. Passa o cursor por uma data ou mantém-na premida para detalhes; o resumo do ciclo continua a mostrar hoje." },
           { "title": "Prepara-te e guarda a ligação", "body": "Leva o necessário e deixa alguns dias de margem. Guarda a ligação privada ou adiciona um lembrete menstrual nas opções do calendário." }
         ]
@@ -249,7 +249,7 @@
         "items": [
           { "question": "Como funciona esta calculadora gratuita do ciclo menstrual online?", "answer": "A calculadora obtém a duração do ciclo a partir dos intervalos entre os inícios das menstruações registadas, atribuindo maior peso aos intervalos recentes utilizáveis. Sem um intervalo utilizável, recorre a uma referência de 28 dias. A duração do sangramento é de cinco dias por predefinição até haver episódios concluídos suficientes nos registos." },
           { "question": "Qual é a precisão das datas de menstruação calculadas?", "answer": "Os resultados são aproximados, não datas exatas. As variações normais do ciclo, o stress e a contraceção hormonal podem alterar os padrões de sangramento. Durações de ciclo variáveis e projeções mais distantes no futuro reduzem a certeza.", "sourceLabel": "Variações do ciclo menstrual (NHS)" },
-          { "question": "Que datas contam como dados de entrada?", "answer": "Pode inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os seus planos e continuam a ser estimativas." },
+          { "question": "Que datas contam como dados de entrada?", "answer": "Podes inserir datas de menstruação passadas ou futuras. As datas passadas servem para calcular o ritmo; as futuras orientam os teus planos e continuam a ser estimativas." },
           { "question": "Esta estimativa menstrual pode confirmar a ovulação ou prevenir uma gravidez?", "answer": "Não. As estimativas do calendário não medem a ovulação, não identificam dias seguros nem determinam a existência de uma gravidez. Esta ferramenta online não é um método contracetivo, um teste de gravidez ou um dispositivo de diagnóstico." },
           { "question": "A calculadora é gratuita e onde ficam guardados os registos?", "answer": "A calculadora do ciclo menstrual é gratuita e não exige conta. As datas registadas são codificadas na ligação privada, sem dados guardados numa conta nem no armazenamento do navegador. Qualquer pessoa com a ligação completa pode ler os registos." }
         ]
@@ -280,7 +280,7 @@
         },
         "privacy": {
           "title": "Nenhum dado armazenado.",
-          "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os seus registos existem apenas num link que pode partilhar. Mais ninguém pode editar os seus registos.",
+          "body": "periods.day não utiliza contas, cookies ou ferramentas de análise, nem guarda dados do ciclo. Os teus registos existem apenas num link que podes partilhar. Mais ninguém os pode editar.",
           "warning": "Qualquer pessoa com a ligação completa pode ler os registos. Os dados são codificados, não encriptados. Os registos menstruais só devem ser introduzidos ou partilhados com o consentimento da pessoa a quem pertencem."
         },
         "maker": {
@@ -307,11 +307,11 @@
       "label": "O planeador do meu corpo",
       "meta": {
         "title": "Planeador do ciclo menstrual: o planeador do meu corpo | periods.day",
-        "description": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+        "description": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
       },
       "hero": {
-        "title": "Planeie os seus dias ao ritmo do seu corpo.",
-        "body": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+        "title": "Planeia os teus dias ao ritmo do teu corpo.",
+        "body": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
       },
       "calendar": {
         "title": "O planeador do meu corpo",
@@ -319,7 +319,7 @@
       },
       "tracker": {
         "emptyTitle": "Toca numa data do calendário para começar",
-        "emptyBody": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+        "emptyBody": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
       },
       "context": "",
       "howTo": {
@@ -331,11 +331,11 @@
           },
           {
             "title": "Duração estimada do ciclo",
-            "body": "Faça duplo clique na duração ou toque no lápis."
+            "body": "Faz duplo clique na duração ou toca no lápis."
           },
           {
             "title": "Lembrar-me",
-            "body": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
+            "body": "Reserva espaço para descanso, viagens e trabalho. Marca a menstruação, ajusta o ciclo e escolhe um ciclo para um lembrete no calendário."
           }
         ]
       },
@@ -349,7 +349,7 @@
           },
           {
             "question": "Como são armazenados os dados do meu ciclo?",
-            "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no seu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os seus registos. As alterações não são sincronizadas. Se adicionar ou alterar dados, precisa de partilhar um novo link para enviar a versão atualizada."
+            "answer": "As datas da menstruação, o objetivo e as durações definidas são codificados no link e lidos no teu navegador. periods.day não os guarda. Cada link é uma cópia independente dos dados naquele momento: quem o recebe pode alterar a sua própria cópia, mas não os teus registos. As alterações não são sincronizadas. Se adicionares ou alterares dados, precisas de partilhar um novo link para enviar a versão atualizada."
           },
           {
             "question": "Posso usar o periods.day como método contracetivo?",

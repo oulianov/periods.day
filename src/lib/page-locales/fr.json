@@ -110,7 +110,7 @@
         },
         "privacy": {
           "title": "Aucune donnée stockée.",
-          "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Vos entrées existent uniquement dans un lien que vous pouvez partager. Personne d’autre ne peut modifier vos entrées.",
+          "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Tes dates existent uniquement dans un lien que tu peux partager. Personne d’autre ne peut les modifier.",
           "warning": "Toute personne disposant du lien complet peut lire les saisies. Les données sont encodées, pas chiffrées. La saisie ou le partage de données menstruelles nécessite l’accord de la personne concernée."
         },
         "maker": {
@@ -203,7 +203,7 @@
         "title": "Une inquiétude à partager avec respect",
         "body": "Des réponses pratiques pour les partenaires après un rapport non protégé.",
         "items": [
-          { "question": "Comment puis-je l’aider après un rapport non protégé récent ?", "answer": "Rapport non protégé dans les 5 derniers jours ? Parlez rapidement de contraception d’urgence avec une pharmacie ou un service de santé sexuelle. Les options et délais varient. N’attendez pas le calendrier ; respecte son choix.", "sourceLabel": "S’informer sur la contraception d’urgence" },
+          { "question": "Comment puis-je l’aider après un rapport non protégé récent ?", "answer": "Rapport non protégé dans les 5 derniers jours ? Parlez vite ensemble de contraception d’urgence avec une pharmacie ou un service de santé sexuelle. Les options et délais varient. N’attendez pas le calendrier ; respecte son choix.", "sourceLabel": "S’informer sur la contraception d’urgence" },
           { "question": "Son cycle peut-il me dire si elle est enceinte ?", "answer": "Non. Même des dates de règles exactes ne prouvent ni la date de l’ovulation ni une grossesse. Le calendrier donne du contexte ; un test au bon moment reste nécessaire." },
           { "question": "Et si je me suis retiré ?", "answer": "Le retrait peut échouer et n’exclut pas une grossesse. Si une grossesse n’est pas souhaitée, demandez vite conseil sur la contraception d’urgence sans vous fier aux dates du cycle." },
           { "question": "Comment l’aider sans lui mettre la pression ?", "answer": "Demande-lui de quel soutien elle a besoin, écoute et propose une aide concrète pour un avis ou un test. Utilise et partage les informations de son cycle uniquement avec son accord. Les décisions concernant son corps lui appartiennent." }
@@ -332,11 +332,11 @@
       "label": "Mon body planner",
       "meta": {
         "title": "Planning des règles et du cycle : mon body planner | periods.day",
-        "description": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+        "description": "Fais de la place au repos, aux voyages, au travail et à tes envies. Place tes règles sur le calendrier, ajuste ton rythme et choisis le prochain cycle à te rappeler."
       },
       "hero": {
-        "title": "Planifiez vos journées autour de votre corps.",
-        "body": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+        "title": "Planifie tes journées autour de ton corps.",
+        "body": "Fais de la place au repos, aux voyages, au travail et à tes envies. Place tes règles sur le calendrier, ajuste ton rythme et choisis le prochain cycle à te rappeler."
       },
       "calendar": {
         "title": "Mon body planner",
@@ -344,23 +344,23 @@
       },
       "tracker": {
         "emptyTitle": "Touche une date du calendrier pour commencer",
-        "emptyBody": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
+        "emptyBody": "Fais de la place au repos, aux voyages, au travail et à tes envies. Place tes règles sur le calendrier, ajuste ton rythme et choisis le prochain cycle à te rappeler."
       },
-      "context": "Ces dates sont des repères souples pour vos projets. Votre énergie, vos symptômes et vos envies sont personnels ; les phases du cycle ne dictent pas ce que vous pouvez faire.",
+      "context": "Ces dates sont des repères souples pour tes projets. Ton énergie, tes symptômes et tes envies sont personnels ; les phases du cycle ne dictent pas ce que tu peux faire.",
       "howTo": {
         "title": "Mon body planner",
         "steps": [
           {
-            "title": "Posez vos repères",
-            "body": "Ajoutez vos dates de règles passées ou futures. Double-cliquez sur la durée du cycle ou des règles pour indiquer votre propre estimation."
+            "title": "Pose tes repères",
+            "body": "Ajoute tes dates de règles passées ou futures. Double-clique sur la durée du cycle ou des règles pour indiquer ta propre estimation."
           },
           {
-            "title": "Gardez de la place pour vos projets",
-            "body": "Parcourez les mois à venir pour préparer voyages, semaines chargées ou repos en tenant compte des règles prévues."
+            "title": "Garde de la place pour tes projets",
+            "body": "Parcours les mois à venir pour préparer voyages, semaines chargées ou repos en tenant compte des règles prévues."
           },
           {
-            "title": "Choisissez votre rappel",
-            "body": "Ouvrez un rappel et utilisez les flèches pour choisir ce cycle, le suivant ou un cycle plus lointain. Ajoutez-la à votre calendrier."
+            "title": "Choisis ton rappel",
+            "body": "Ouvre un rappel et utilise les flèches pour choisir ce cycle, le suivant ou un cycle plus lointain. Ajoute-le à ton calendrier."
           }
         ]
       },
@@ -374,7 +374,7 @@
           },
           {
             "question": "Comment mes données de cycle sont-elles stockées ?",
-            "answer": "Vos dates de règles, votre objectif et vos durées personnalisées sont encodés dans le lien et lus dans votre navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui vous le partagez peuvent modifier leur propre copie, mais pas vos entrées. Les modifications ne sont pas synchronisées. Si vous ajoutez ou modifiez des données, vous devez partager un nouveau lien pour transmettre la version mise à jour."
+            "answer": "Tes dates de règles, ton objectif et tes durées personnalisées sont encodés dans le lien et lus dans ton navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui tu le partages peuvent modifier leur propre copie, mais pas tes dates. Les modifications ne sont pas synchronisées. Si tu ajoutes ou modifies des données, tu dois partager un nouveau lien pour transmettre la version mise à jour."
           },
           {
             "question": "Est-ce que je peux utiliser periods.day comme moyen de contraception ?",

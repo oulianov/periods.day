@@ -12,9 +12,9 @@
   "header": {
     "descriptor": "Ton cycle et tes règles, 100% privé.",
     "language": "Langue",
-    "share": "Partagez un lien contenant vos jours de règles, votre objectif et vos durées personnalisées.",
+    "share": "Partage un lien contenant tes jours de règles, ton objectif et tes durées personnalisées.",
     "shareMessage": "Voici mon cycle actuel",
-    "shareWebsite": "Partagez un lien vers cette page.",
+    "shareWebsite": "Partage un lien vers cette page.",
     "mobileShare": "Partager",
     "copied": "Lien copié",
     "shareWarning": "Toute personne qui possède le lien complet peut voir tes saisies. Partage-le uniquement avec des personnes de confiance."
@@ -172,11 +172,11 @@
   },
   "privacy": {
     "title": "Aucune donnée stockée.",
-    "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Vos entrées existent uniquement dans un lien que vous pouvez partager. Personne d’autre ne peut modifier vos entrées."
+    "body": "periods.day n’utilise ni comptes, ni cookies, ni outils d’analyse et ne conserve aucune donnée de cycle. Tes dates existent uniquement dans un lien que tu peux partager. Personne d’autre ne peut les modifier."
   },
   "maker": {
     "title": "À qui s’adresse ce site ?",
-    "body": "periods.day s’adresse à toute personne qui veut comprendre un cycle menstruel, le sien ou celui d’un proche. Ce site existe parce que suivre un cycle ne devrait pas exiger de créer un compte ni de livrer ses données de santé aux annonceurs. N’hésitez pas à le partager si vous le trouvez utile !"
+    "body": "periods.day s’adresse à toute personne qui veut comprendre un cycle menstruel, le sien ou celui d’un proche. Ce site existe parce que suivre un cycle ne devrait pas exiger de créer un compte ni de livrer ses données de santé aux annonceurs. N’hésite pas à le partager si tu le trouves utile !"
   },
   "faq": {
     "title": "Questions fréquentes",
@@ -190,7 +190,7 @@
       },
       {
         "question": "Comment mes données de cycle sont-elles stockées ?",
-        "answer": "Vos dates de règles, votre objectif et vos durées personnalisées sont encodés dans le lien et lus dans votre navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui vous le partagez peuvent modifier leur propre copie, mais pas vos entrées. Les modifications ne sont pas synchronisées. Si vous ajoutez ou modifiez des données, vous devez partager un nouveau lien pour transmettre la version mise à jour."
+        "answer": "Tes dates de règles, ton objectif et tes durées personnalisées sont encodés dans le lien et lus dans ton navigateur. periods.day ne les conserve pas. Chaque lien est une copie indépendante : les personnes avec qui tu le partages peuvent modifier leur propre copie, mais pas tes dates. Les modifications ne sont pas synchronisées. Si tu ajoutes ou modifies des données, tu dois partager un nouveau lien pour transmettre la version mise à jour."
       },
       {
         "question": "Est-ce que je peux utiliser periods.day comme moyen de contraception ?",
@@ -224,7 +224,7 @@
     "save": "Enregistrer",
     "cancel": "Annuler",
     "automatic": "Utiliser le calcul automatique",
-    "editHint": "Double-cliquez sur une durée pour la modifier, ou touchez le crayon.",
+    "editHint": "Double-clique sur une durée pour la modifier, ou touche le crayon.",
     "fertility": "Score de fertilité : {percent}",
     "previousWindow": "Cycle précédent",
     "nextWindow": "Cycle suivant",

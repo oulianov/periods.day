@@ -22,13 +22,13 @@
   "pages": {
     "period-calculator": {
       "slug": "온라인-생리-예정일-계산기",
-      "label": "생리 주기 계산기",
+      "label": "생리주기 계산기",
       "meta": {
-        "title": "생리 주기 계산기: 다음 생리 예정일 무료 계산 | periods.day",
+        "title": "생리주기 계산기: 생리 예정일 무료 계산 | periods.day",
         "description": "무료 온라인 월경 주기 계산기 및 생리일 추정 도구. 기록된 출혈일을 바탕으로 주기 길이, 예상 월경일과 주기 단계를 계산합니다."
       },
       "hero": {
-        "title": "무료 온라인 생리 주기 계산기",
+        "title": "무료 온라인 생리주기 계산기",
         "body": "기록된 출혈일을 바탕으로 앞으로의 월경일, 주기 길이와 주기 단계를 추정합니다. 기록은 비공개 링크에 보관됩니다."
       },
       "calendar": {
@@ -130,7 +130,7 @@
             "safer-sex": "질외사정과 가임기",
             "holiday": "월경과 여행",
             "partner-cycle": "주기 단계와 파트너 지원",
-            "period-calculator": "생리 주기 계산기",
+            "period-calculator": "생리주기 계산기",
             "body-planner": "내 몸 플래너"
           }
         }
