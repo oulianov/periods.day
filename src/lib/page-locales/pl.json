@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Co chcesz lepiej zrozumieć?",
-    "home": "Prywatny kalendarz cyklu"
+    "home": "Kalendarz miesiączkowy"
   },
   "estimates": {
     "highest": "Szacowany szczyt płodności",
@@ -22,13 +22,13 @@
   "pages": {
     "period-calculator": {
       "slug": "kalkulator-miesiaczki-online",
-      "label": "Kalkulator cyklu menstruacyjnego online",
+      "label": "Kalkulator miesiączki",
       "meta": {
-        "title": "Darmowy kalkulator cyklu i prognoza miesiączki | periods.day",
+        "title": "Kalkulator miesiączki online: oblicz następny okres | periods.day",
         "description": "Darmowy kalkulator cyklu menstruacyjnego i prognoza miesiączki online. Obliczanie długości cyklu, przewidywanych dat menstruacji i faz na podstawie zapisanych dni krwawienia."
       },
       "hero": {
-        "title": "Darmowy kalkulator cyklu menstruacyjnego online",
+        "title": "Darmowy kalkulator miesiączki i cyklu online",
         "body": "Szacowanie kolejnych dat menstruacji, długości cyklu i jego faz na podstawie zapisanych dni krwawienia. Wpisy pozostają w prywatnym linku."
       },
       "calendar": {
@@ -120,13 +120,13 @@
         "navigation": {
           "title": "Powiązane narzędzia dotyczące cyklu",
           "labels": {
-            "tracker": "Prywatny kalendarz cyklu",
+            "tracker": "Kalendarz miesiączkowy",
             "pregnancy-risk": "Ryzyko ciąży po stosunku bez zabezpieczenia",
             "partner-pregnancy": "Daty cyklu i ciąża: informacje dla partnerów",
             "safer-sex": "Stosunek przerywany i dni płodne",
             "holiday": "Menstruacja i podróże",
             "partner-cycle": "Fazy cyklu i wsparcie partnerki",
-            "period-calculator": "Kalkulator cyklu menstruacyjnego online",
+            "period-calculator": "Kalkulator miesiączki",
             "body-planner": "Planer mojego ciała"
           }
         }
@@ -214,7 +214,7 @@
       "slug": "stosunek-przerywany-a-dni-plodne",
       "label": "Stosunek przerywany i dni płodne",
       "meta": {
-        "title": "Stosunek przerywany a dni płodne i ryzyko ciąży | periods.day",
+        "title": "Stosunek przerywany a ciąża: jakie jest ryzyko? | periods.day",
         "description": "Czy są bezpieczne dni na stosunek przerywany? Poznaj szacowane dni płodne, ograniczenia wycofania i powody, dla których kalendarz nie zastępuje antykoncepcji."
       },
       "hero": {
@@ -242,7 +242,7 @@
         "title": "Stosunek przerywany i tak zwane bezpieczne dni",
         "body": "Poznaj ograniczenia przed podjęciem decyzji.",
         "items": [
-          { "question": "Czy stosunek przerywany chroni przed ciążą lub infekcjami przenoszonymi drogą płciową?", "answer": "Stosunek przerywany może zawieść. Ani on, ani śledzenie cyklu nie chronią przed infekcjami przenoszonymi drogą płciową; prezerwatywy zmniejszają ryzyko. Jeśli seks bez zabezpieczenia już się odbył, szybko zapytaj o antykoncepcję awaryjną.", "sourceLabel": "O obserwacji płodności i stosunku przerywanym" },
+          { "question": "Jakie jest ryzyko ciąży przy stosunku przerywanym?", "answer": "Według danych ankietowych z USA mniej więcej u 1 na 5 par polegających na stosunku przerywanym dochodzi do ciąży w ciągu roku. Stosunek przerywany może zawieść. Ani on, ani śledzenie cyklu nie chronią przed infekcjami przenoszonymi drogą płciową; prezerwatywy zmniejszają ryzyko. Jeśli seks bez zabezpieczenia już się odbył, szybko zapytaj o antykoncepcję awaryjną.", "sourceLabel": "O obserwacji płodności i stosunku przerywanym" },
           { "question": "Kiedy stosunek przerywany jest bezpieczny?", "answer": "Żadna data nie gwarantuje, że stosunek przerywany zapobiegnie ciąży. Prognozy miesiączki nie potwierdzają owulacji, a samo wycofanie może zawieść. Stosuj antykoncepcję, jeśli chcesz uniknąć ciąży." },
           { "question": "Czy miesiączka chroni przed ciążą podczas seksu?", "answer": "Nie. Krótkie lub zmienne cykle i czas przeżycia plemników sprawiają, że ciąża po stosunku podczas krwawienia jest możliwa. Samo krwawienie nie potwierdza bezpiecznego dnia." },
           { "question": "Czy to metoda antykoncepcji oparta na obserwacji płodności?", "answer": "Nie. Takie metody wymagają nauki i określonych obserwacji, np. temperatury i śluzu szyjkowego. Ta aplikacja jedynie szacuje cykl z dat miesiączek i nie może służyć jako antykoncepcja." }
@@ -331,7 +331,7 @@
       "slug": "my-body-planner",
       "label": "Planer mojego ciała",
       "meta": {
-        "title": "Planer mojego ciała | periods.day",
+        "title": "Planer cyklu i miesiączki: planer mojego ciała | periods.day",
         "description": "Zrób miejsce na odpoczynek, podróże i pracę. Zaznacz miesiączki, dostosuj długość cyklu i wybierz cykl przypomnienia w kalendarzu."
       },
       "hero": {

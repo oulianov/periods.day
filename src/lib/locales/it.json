@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Calendario mestruale privato | periods.day",
-    "description": "Registra le mestruazioni, stima le fasi del ciclo e i giorni fertili. Condividi un link privato con chi vuoi. Senza account, cookie o dati salvati."
+    "title": "Calendario mestruale online, gratis e privato | periods.day",
+    "description": "Calendario mestruale online gratis: segna i giorni del ciclo e stima le prossime mestruazioni e i giorni fertili. Senza account e senza dati salvati."
   },
   "banner": {
     "prompt": "Scegli la tua lingua.",
@@ -20,8 +20,8 @@
     "shareWarning": "Chiunque abbia il link completo può vedere le registrazioni. Condividilo solo con persone di fiducia."
   },
   "hero": {
-    "title": "Segui il tuo ciclo mestruale. In privato.",
-    "body": "Segui il tuo ciclo e condividilo con le persone che scegli. Non con gli inserzionisti.",
+    "title": "Il tuo calendario mestruale. In privato.",
+    "body": "Gratis e online. Condividi il tuo ciclo con le persone che scegli. Non con gli inserzionisti.",
     "noAccount": "Nessun account",
     "noStorage": "Nessun dato salvato",
     "oneLink": "Link condivisibile",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Giorni delle mestruazioni",
+    "title": "Calendario mestruale",
     "instruction": "Tocca ogni giorno di sanguinamento per aggiungerlo o rimuoverlo",
     "logged": "Mestruazioni registrate",
     "loggedMeaning": "Giorni di sanguinamento che hai inserito",
@@ -207,6 +207,10 @@
       {
         "question": "Cosa succede quando condivido il link?",
         "answer": "Il link completo contiene le date e l’obiettivo che hai inserito. Chi lo riceve vede la stessa stima e può modificarla nel proprio browser. Considera il link un’informazione privata: i dati sono codificati, non crittografati."
+      },
+      {
+        "question": "Esiste un calendario mestruale che non condivide i miei dati?",
+        "answer": "periods.day è nato per questo. Funziona nel browser, senza app, account, pubblicità, cookie o strumenti di analisi. Le date che inserisci restano nella parte del link dopo il #, che i browser non inviano ai nostri server. Il link è la chiave: chi lo possiede può leggere le tue date, e resta nella cronologia del browser."
       }
     ]
   },

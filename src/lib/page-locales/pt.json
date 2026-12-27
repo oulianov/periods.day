@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "O que gostarias de compreender?",
-    "home": "Calendário menstrual privado"
+    "home": "Calendário menstrual"
   },
   "estimates": {
     "highest": "Pico de fertilidade estimado",
@@ -102,7 +102,7 @@
       "slug": "coito-interrompido-dias-ferteis",
       "label": "Coito interrompido e dias férteis",
       "meta": {
-        "title": "Coito interrompido e dias férteis: os riscos | periods.day",
+        "title": "Coito interrompido e período fértil: risco de gravidez | periods.day",
         "description": "Há dias mais seguros para o coito interrompido? Compreende os dias férteis estimados, as falhas deste método e por que o calendário não é contraceção."
       },
       "hero": {
@@ -130,7 +130,7 @@
         "title": "Coito interrompido e os chamados dias seguros",
         "body": "Conhece os limites antes de decidires.",
         "items": [
-          { "question": "O coito interrompido protege contra a gravidez ou infeções sexualmente transmissíveis?", "answer": "O coito interrompido pode falhar. Nem este método nem o acompanhamento do ciclo protegem de infeções sexualmente transmissíveis; os preservativos reduzem esse risco. Se já houve uma relação desprotegida, procurem rapidamente aconselhamento sobre contraceção de emergência.", "sourceLabel": "Ler sobre métodos de perceção da fertilidade e coito interrompido" },
+          { "question": "Qual é a probabilidade de engravidar com o coito interrompido?", "answer": "Segundo inquéritos nos EUA, cerca de 1 em cada 5 casais que dependem do coito interrompido tem uma gravidez no espaço de um ano. O coito interrompido pode falhar. Nem este método nem o acompanhamento do ciclo protegem de infeções sexualmente transmissíveis; os preservativos reduzem esse risco. Se já houve uma relação desprotegida, procurem rapidamente aconselhamento sobre contraceção de emergência.", "sourceLabel": "Ler sobre métodos de perceção da fertilidade e coito interrompido" },
           { "question": "Quando é seguro usar o coito interrompido?", "answer": "Nenhuma data do calendário garante que o coito interrompido evite uma gravidez. As previsões menstruais não confirmam a ovulação e o próprio método pode falhar. Usa contraceção se queres evitar uma gravidez." },
           { "question": "Ter relações durante a menstruação impede uma gravidez?", "answer": "Não. Ciclos mais curtos ou variáveis e a sobrevivência dos espermatozoides podem permitir uma gravidez após relações durante o sangramento. Sangrar não prova que um dia seja seguro." },
           { "question": "Esta app é um método contracetivo baseado na fertilidade?", "answer": "Não. Os métodos de perceção da fertilidade exigem orientação e acompanhamento específicos, como a temperatura e o muco cervical. Esta app usa apenas datas menstruais e não deve ser usada como contraceção." }
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "calculadora-menstrual-online",
-      "label": "Calculadora do ciclo menstrual online",
+      "label": "Calculadora menstrual",
       "meta": {
-        "title": "Calculadora gratuita do ciclo menstrual e da menstruação | periods.day",
+        "title": "Calculadora menstrual online: próxima menstruação | periods.day",
         "description": "Calculadora gratuita do ciclo menstrual online. Calcula a duração do ciclo, datas estimadas da menstruação e fases do ciclo a partir dos dias de sangramento registados."
       },
       "hero": {
-        "title": "Calculadora gratuita do ciclo menstrual online",
+        "title": "Calculadora menstrual online gratuita",
         "body": "Estimativa das próximas datas de menstruação, da duração e das fases do ciclo a partir dos dias de sangramento registados. Os registos ficam na ligação privada."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Outras ferramentas do ciclo",
           "labels": {
-            "tracker": "Calendário privado do ciclo",
+            "tracker": "Calendário menstrual",
             "pregnancy-risk": "Risco de gravidez após sexo desprotegido",
             "partner-pregnancy": "Datas de gravidez para parceiros",
             "safer-sex": "Coito interrompido e dias férteis",
             "holiday": "Menstruação e viagens",
             "partner-cycle": "Fases do ciclo e apoio à parceira",
-            "period-calculator": "Calculadora do ciclo menstrual online",
+            "period-calculator": "Calculadora menstrual",
             "body-planner": "O planeador do meu corpo"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "O planeador do meu corpo",
       "meta": {
-        "title": "O planeador do meu corpo | periods.day",
+        "title": "Planeador do ciclo menstrual: o planeador do meu corpo | periods.day",
         "description": "Reserve espaço para descanso, viagens e trabalho. Marque a menstruação, ajuste o ciclo e escolha um ciclo para um lembrete no calendário."
       },
       "hero": {

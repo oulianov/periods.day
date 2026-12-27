@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "何を知りたいですか？",
-    "home": "プライベートな生理記録"
+    "home": "生理カレンダー"
   },
   "estimates": {
     "highest": "最も妊娠しやすい時期と推定",
@@ -22,13 +22,13 @@
   "pages": {
     "period-calculator": {
       "slug": "オンライン生理日計算ツール",
-      "label": "オンライン月経周期計算ツール",
+      "label": "生理日計算",
       "meta": {
-        "title": "無料の月経周期計算・生理日推定ツール | periods.day",
+        "title": "生理日計算：次の生理予定日を無料で計算 | periods.day",
         "description": "無料のオンライン月経周期計算・生理日推定ツール。記録された出血日から、周期の長さ、推定月経日、周期の段階を計算します。"
       },
       "hero": {
-        "title": "無料のオンライン月経周期計算ツール",
+        "title": "無料の生理日・生理周期計算ツール",
         "body": "記録された出血日から、今後の月経日、周期の長さ、周期の段階を推定します。記録はプライベートリンクに保存されます。"
       },
       "calendar": {
@@ -124,13 +124,13 @@
         "navigation": {
           "title": "関連する周期ツール",
           "labels": {
-            "tracker": "プライバシーを守る周期記録",
+            "tracker": "生理カレンダー",
             "pregnancy-risk": "避妊なしの性行為後の妊娠リスク",
             "partner-pregnancy": "パートナー向け妊娠時期の参考情報",
             "safer-sex": "膣外射精と妊娠しやすい時期",
             "holiday": "月経と旅行",
             "partner-cycle": "周期の段階とパートナーへのサポート",
-            "period-calculator": "オンライン月経周期計算ツール",
+            "period-calculator": "生理日計算",
             "body-planner": "私のからだプランナー"
           }
         }
@@ -335,7 +335,7 @@
       "slug": "my-body-planner",
       "label": "私のからだプランナー",
       "meta": {
-        "title": "私のからだプランナー | periods.day",
+        "title": "生理周期プランナー：私のからだプランナー | periods.day",
         "description": "休息、旅行、仕事の予定にゆとりを。月経日を記録し、周期を調整して、カレンダーに通知する周期を選びましょう。"
       },
       "hero": {

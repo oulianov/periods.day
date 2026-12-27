@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Was möchtest du besser verstehen?",
-    "home": "Privater Zykluskalender"
+    "home": "Periodenkalender"
   },
   "estimates": {
     "highest": "Geschätzte höchste Fruchtbarkeit",
@@ -22,13 +22,13 @@
   "pages": {
     "period-calculator": {
       "slug": "periodenrechner-online",
-      "label": "Online-Zyklusrechner",
+      "label": "Periodenrechner",
       "meta": {
-        "title": "Kostenloser Zyklusrechner und Periodenprognose | periods.day",
+        "title": "Periodenrechner und Zyklusrechner, kostenlos | periods.day",
         "description": "Kostenloser Online-Zyklusrechner mit Periodenprognose. Zykluslänge, voraussichtliche Menstruationstermine und Zyklusphasen aus erfassten Blutungstagen berechnen."
       },
       "hero": {
-        "title": "Kostenloser Online-Zyklusrechner",
+        "title": "Kostenloser Perioden- und Zyklusrechner",
         "body": "Künftige Menstruationstermine, Zykluslänge und Zyklusphasen anhand erfasster Blutungstage schätzen. Die Einträge bleiben im privaten Link."
       },
       "calendar": {
@@ -120,13 +120,13 @@
         "navigation": {
           "title": "Weitere Zyklus-Tools",
           "labels": {
-            "tracker": "Privater Zykluskalender",
+            "tracker": "Periodenkalender",
             "pregnancy-risk": "Schwangerschaftsrisiko nach ungeschütztem Sex",
             "partner-pregnancy": "Zyklusdaten und Schwangerschaft für Partner",
             "safer-sex": "Coitus interruptus und fruchtbare Tage",
             "holiday": "Menstruation und Reisen",
             "partner-cycle": "Zyklusphasen und Unterstützung in der Partnerschaft",
-            "period-calculator": "Online-Zyklusrechner",
+            "period-calculator": "Periodenrechner",
             "body-planner": "Mein Körperplaner"
           }
         }
@@ -331,7 +331,7 @@
       "slug": "my-body-planner",
       "label": "Mein Körperplaner",
       "meta": {
-        "title": "Mein Körperplaner | periods.day",
+        "title": "Zyklusplaner: mein Körperplaner | periods.day",
         "description": "Plane Erholung, Reisen und Arbeit mit deinem Zyklus. Trage deine Periode ein, passe die Dauer an und wähle einen Zyklus für eine Kalendererinnerung."
       },
       "hero": {

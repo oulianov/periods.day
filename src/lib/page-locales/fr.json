@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Qu’aimerais-tu comprendre ?",
-    "home": "Suivi du cycle privé"
+    "home": "Calendrier des règles"
   },
   "estimates": {
     "highest": "Pic de fertilité estimé",
@@ -22,13 +22,13 @@
   "pages": {
     "period-calculator": {
       "slug": "calculateur-de-regles-en-ligne",
-      "label": "Calculateur de cycle menstruel en ligne",
+      "label": "Calcul des règles",
       "meta": {
-        "title": "Calculateur menstruel gratuit et estimation des règles | periods.day",
+        "title": "Calcul des règles et du cycle menstruel, gratuit | periods.day",
         "description": "Calculateur de cycle menstruel et estimation des règles en ligne gratuits. Calcul de la durée du cycle, des dates de menstruation et des phases à partir des jours de saignement enregistrés."
       },
       "hero": {
-        "title": "Calculateur de cycle menstruel gratuit en ligne",
+        "title": "Calcul des règles et du cycle menstruel en ligne",
         "body": "Estimation des prochaines menstruations, de la durée du cycle et de ses phases à partir des jours de saignement enregistrés. Les saisies restent dans le lien privé."
       },
       "calendar": {
@@ -120,13 +120,13 @@
         "navigation": {
           "title": "Autres outils sur le cycle",
           "labels": {
-            "tracker": "Suivi du cycle privé",
+            "tracker": "Calendrier des règles",
             "pregnancy-risk": "Risque de grossesse après un rapport non protégé",
             "partner-pregnancy": "Dates du cycle et grossesse : informations pour les partenaires",
             "safer-sex": "Retrait et jours fertiles",
             "holiday": "Menstruation et voyages",
             "partner-cycle": "Phases du cycle et soutien entre partenaires",
-            "period-calculator": "Calculateur de cycle menstruel en ligne",
+            "period-calculator": "Calcul des règles",
             "body-planner": "Mon body planner"
           }
         }
@@ -331,7 +331,7 @@
       "slug": "my-body-planner",
       "label": "Mon body planner",
       "meta": {
-        "title": "Mon body planner | periods.day",
+        "title": "Planning des règles et du cycle : mon body planner | periods.day",
         "description": "Faites de la place au repos, aux voyages, au travail et à vos envies. Placez vos règles sur le calendrier, ajustez votre rythme et choisissez le prochain cycle à vous rappeler."
       },
       "hero": {

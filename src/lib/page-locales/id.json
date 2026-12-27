@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Apa yang ingin kamu pahami?",
-    "home": "Pelacak siklus pribadi"
+    "home": "Kalender haid"
   },
   "estimates": {
     "highest": "Perkiraan puncak kesuburan",
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "kalkulator-haid-online",
-      "label": "Kalkulator siklus haid online",
+      "label": "Kalkulator haid",
       "meta": {
-        "title": "Kalkulator Siklus Haid Gratis & Perkiraan Haid | periods.day",
+        "title": "Kalkulator Haid Online: Hitung Jadwal Haid Gratis | periods.day",
         "description": "Kalkulator siklus haid online gratis. Hitung panjang siklus, perkiraan tanggal menstruasi, dan fase siklus dari hari perdarahan yang dicatat."
       },
       "hero": {
-        "title": "Kalkulator siklus haid online gratis",
+        "title": "Kalkulator haid online gratis",
         "body": "Perkirakan tanggal menstruasi berikutnya, panjang siklus, dan fase siklus dari hari perdarahan yang dicatat. Data tetap tersimpan di tautan pribadi."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Alat siklus terkait",
           "labels": {
-            "tracker": "Pelacak siklus pribadi",
+            "tracker": "Kalender haid",
             "pregnancy-risk": "Risiko hamil setelah berhubungan tanpa pengaman",
             "partner-pregnancy": "Waktu kehamilan untuk pasangan",
             "safer-sex": "Metode tarik-keluar dan masa subur",
             "holiday": "Menstruasi dan perjalanan",
             "partner-cycle": "Fase siklus dan dukungan untuk pasangan",
-            "period-calculator": "Kalkulator siklus haid online",
+            "period-calculator": "Kalkulator haid",
             "body-planner": "Perencana tubuhku"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "Perencana tubuhku",
       "meta": {
-        "title": "Perencana tubuhku | periods.day",
+        "title": "Perencana siklus haid: perencana tubuhku | periods.day",
         "description": "Sisakan waktu untuk istirahat, perjalanan, kerja, dan semuanya. Petakan tanggal haidmu, atur ritmemu, dan pilih siklus mana yang ditambahkan ke kalendermu."
       },
       "hero": {

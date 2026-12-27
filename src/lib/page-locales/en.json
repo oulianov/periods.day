@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "What would you like to understand?",
-    "home": "Private cycle tracker"
+    "home": "Period tracker and calendar"
   },
   "estimates": {
     "highest": "Estimated peak fertility",
@@ -24,7 +24,7 @@
       "slug": "pregnancy-risk-after-unprotected-sex",
       "label": "Could I be pregnant?",
       "meta": {
-        "title": "Pregnancy Risk After Unprotected Sex | periods.day",
+        "title": "Could I Be Pregnant After Unprotected Sex? | periods.day",
         "description": "Was unprotected sex near your fertile window? Explore estimated cycle timing, emergency contraception and when to test. Private, with no account."
       },
       "hero": {
@@ -102,7 +102,7 @@
       "slug": "pull-out-method-fertile-days",
       "label": "Pulling out & fertile days",
       "meta": {
-        "title": "Pulling Out & Fertile Days: Pregnancy Risk | periods.day",
+        "title": "Pull-Out Method: Chances of Getting Pregnant | periods.day",
         "description": "Is there a safer day to pull out? Understand estimated fertile days, why withdrawal can fail, and why cycle timing cannot replace contraception."
       },
       "hero": {
@@ -130,7 +130,7 @@
         "title": "Withdrawal and so-called safe days",
         "body": "Understand the limits before making a decision.",
         "items": [
-          { "question": "Does pulling out protect against pregnancy or STIs?", "answer": "Withdrawal can fail. Neither pulling out nor cycle tracking protects against sexually transmitted infections; condoms reduce STI risk. If unprotected sex has already happened, seek prompt advice about emergency contraception.", "sourceLabel": "Read about fertility awareness and withdrawal" },
+          { "question": "What are the chances of getting pregnant with the pull-out method?", "answer": "In US survey data, about 1 in 5 couples relying on withdrawal have a pregnancy within a year. Withdrawal can fail. Neither pulling out nor cycle tracking protects against sexually transmitted infections; condoms reduce STI risk. If unprotected sex has already happened, seek prompt advice about emergency contraception.", "sourceLabel": "Read about fertility awareness and withdrawal" },
           { "question": "When is it safe to pull out?", "answer": "There is no calendar date that guarantees withdrawal will prevent pregnancy. Period predictions cannot confirm ovulation, and withdrawal itself can fail. Use contraception if avoiding pregnancy matters to you." },
           { "question": "Is sex during a period pregnancy-proof?", "answer": "No. Shorter or shifting cycles and sperm survival can allow pregnancy from sex during bleeding. Bleeding is not proof of a safe day." },
           { "question": "Is this a fertility-awareness contraceptive method?", "answer": "No. Fertility-awareness methods require specific instruction and monitoring, such as temperature and cervical mucus. This app only models period dates and must not be used as contraception." }
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "online-period-day-calculator",
-      "label": "Online menstrual cycle calculator",
+      "label": "Period calculator",
       "meta": {
-        "title": "Free Menstrual Cycle Calculator & Period Estimator | periods.day",
+        "title": "Period Calculator: When Is My Next Period? | periods.day",
         "description": "Free online menstrual cycle calculator and period estimator. Calculate cycle length, estimated menstruation dates and cycle phases from recorded bleeding days."
       },
       "hero": {
-        "title": "Free online menstrual cycle calculator",
+        "title": "Free online period calculator",
         "body": "Estimate upcoming menstruation dates, cycle length and cycle phases from recorded bleeding days. Entries stay in the private link."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Related cycle tools",
           "labels": {
-            "tracker": "Private cycle tracker",
+            "tracker": "Period tracker and calendar",
             "pregnancy-risk": "Pregnancy risk after unprotected sex",
             "partner-pregnancy": "Pregnancy timing for partners",
             "safer-sex": "Withdrawal and fertile days",
             "holiday": "Menstruation and travel",
             "partner-cycle": "Cycle phases and partner support",
-            "period-calculator": "Online menstrual cycle calculator",
+            "period-calculator": "Period calculator",
             "body-planner": "My body planner"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "My body planner",
       "meta": {
-        "title": "My body planner | periods.day",
+        "title": "Period Planner Calendar: My Body Planner | periods.day",
         "description": "Make room for rest, travel, work and everything else. Map your period dates, adjust your rhythm and choose which upcoming cycle to add to your calendar."
       },
       "hero": {

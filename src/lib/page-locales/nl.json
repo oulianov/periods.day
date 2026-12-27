@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Wat wil je beter begrijpen?",
-    "home": "Privé menstruatiekalender"
+    "home": "Menstruatiekalender"
   },
   "estimates": {
     "highest": "Geschatte piek in vruchtbaarheid",
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "online-menstruatiecalculator",
-      "label": "Online menstruatiecycluscalculator",
+      "label": "Menstruatie berekenen",
       "meta": {
-        "title": "Gratis menstruatiecycluscalculator en menstruatieschatting | periods.day",
+        "title": "Menstruatie berekenen, gratis en online | periods.day",
         "description": "Gratis online menstruatiecycluscalculator. Bereken cycluslengte, geschatte menstruatiedatums en cyclusfasen op basis van geregistreerde dagen met bloedverlies."
       },
       "hero": {
-        "title": "Gratis online menstruatiecycluscalculator",
+        "title": "Menstruatie berekenen, gratis en online",
         "body": "Bereken geschatte menstruatiedatums, cycluslengte en cyclusfasen op basis van geregistreerde dagen met bloedverlies. Ingevoerde gegevens blijven in de privélink."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Gerelateerde cyclusinstrumenten",
           "labels": {
-            "tracker": "Privécycluskalender",
+            "tracker": "Menstruatiekalender",
             "pregnancy-risk": "Zwangerschapsrisico na onbeschermde seks",
             "partner-pregnancy": "Timing van zwangerschap voor partners",
             "safer-sex": "Terugtrekken en vruchtbare dagen",
             "holiday": "Menstruatie en reizen",
             "partner-cycle": "Cyclusfasen en partnerondersteuning",
-            "period-calculator": "Online menstruatiecycluscalculator",
+            "period-calculator": "Menstruatie berekenen",
             "body-planner": "Mijn lichaamsplanner"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "Mijn lichaamsplanner",
       "meta": {
-        "title": "Mijn lichaamsplanner | periods.day",
+        "title": "Cyclusplanner: mijn lichaamsplanner | periods.day",
         "description": "Maak ruimte voor rust, reizen en werk. Markeer je menstruatie, pas je cyclusduur aan en kies een cyclus voor een agendaherinnering."
       },
       "hero": {

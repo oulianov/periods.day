@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Privé menstruatie- en cycluskalender | periods.day",
-    "description": "Houd je menstruatie bij, bekijk geschatte cyclusfasen en vruchtbare dagen en deel een privélink met wie je vertrouwt. Zonder account, cookies of dataopslag."
+    "title": "Menstruatiekalender online, gratis en privé | periods.day",
+    "description": "Gratis menstruatiekalender online: houd je menstruatie bij en zie je volgende menstruatie en vruchtbare dagen. Geen account nodig, geen gegevens opgeslagen."
   },
   "banner": {
     "prompt": "Kies je taal.",
@@ -20,8 +20,8 @@
     "shareWarning": "Iedereen met de volledige link kan de invoer bekijken. Deel de link alleen met mensen die je vertrouwt."
   },
   "hero": {
-    "title": "Volg je menstruatiecyclus. Privé.",
-    "body": "Volg je cyclus en deel hem met de mensen die jij kiest. Niet met adverteerders.",
+    "title": "Jouw menstruatiekalender. Privé.",
+    "body": "Volg je cyclus gratis online. Deel hem met de mensen die jij kiest. Niet met adverteerders.",
     "noAccount": "Geen account",
     "noStorage": "Geen opgeslagen gegevens",
     "oneLink": "Deelbare link",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Menstruatiedagen",
+    "title": "Menstruatiekalender",
     "instruction": "Tik op elke dag met bloedverlies om die toe te voegen of te verwijderen",
     "logged": "Geregistreerde menstruatie",
     "loggedMeaning": "Dagen met bloedverlies die je hebt ingevoerd",
@@ -207,6 +207,10 @@
       {
         "question": "Wat gebeurt er als ik mijn link deel?",
         "answer": "De volledige URL bevat de datums en het doel die je hebt ingevoerd. De ontvanger ziet dezelfde schatting en kan die in de eigen browser aanpassen. Behandel de link als privé: de gegevens zijn gecodeerd, niet versleuteld."
+      },
+      {
+        "question": "Bestaat er een menstruatiekalender die mijn gegevens niet deelt?",
+        "answer": "Daar is periods.day voor gemaakt. Het werkt in je browser, zonder app, account, advertenties, cookies of analysetools. Je datums blijven in het deel van de link na de #, dat browsers niet naar onze servers sturen. De link is de sleutel: iedereen die hem heeft kan je datums lezen, en hij blijft in je browsergeschiedenis staan."
       }
     ]
   },

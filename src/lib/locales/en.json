@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Period Tracker Online, Free and Private | periods.day",
+    "title": "Period Tracker & Calendar Online, Free and Private | periods.day",
     "description": "Free, private period tracker and menstrual cycle calendar online. Predict your next period and fertile window. No account needed, no data stored."
   },
   "banner": {
@@ -207,6 +207,10 @@
       {
         "question": "What happens when I share my link?",
         "answer": "The full URL includes the dates and tracking goal you entered. Anyone you share it with sees the same estimate and can change it in their own browser. Treat the link as private: the data is encoded, not encrypted."
+      },
+      {
+        "question": "Is there a period tracker that doesn't share my data?",
+        "answer": "periods.day is built for that. It works in your browser with no app, account, ads, cookies or analytics. The dates you enter stay in the part of the link after the #, which browsers don't send to our servers. The link is the key: anyone who has it can read your dates, and it stays in your browser history."
       }
     ]
   },

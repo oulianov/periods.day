@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pelacak Haid & Siklus Menstruasi Privat | periods.day",
-    "description": "Catat hari haid, perkirakan fase siklus dan masa subur, lalu bagikan tautan privat ke orang yang kamu percaya—tanpa akun, cookie, analitik, atau penyimpanan."
+    "title": "Kalender Haid Online, Gratis & Privat | periods.day",
+    "description": "Kalender menstruasi online gratis: catat hari haid, lihat perkiraan haid berikutnya dan masa subur. Tanpa akun dan tanpa penyimpanan data."
   },
   "banner": {
     "prompt": "Pilih bahasamu.",
@@ -20,8 +20,8 @@
     "shareWarning": "Siapa pun yang punya tautan lengkapnya bisa melihat catatanmu. Bagikan hanya ke orang yang kamu percaya."
   },
   "hero": {
-    "title": "Pantau siklus menstruasimu. Secara privat.",
-    "body": "Pantau dan bagikan siklusmu dengan orang pilihanmu. Bukan pengiklan.",
+    "title": "Kalender haidmu. Secara privat.",
+    "body": "Pantau siklus menstruasimu gratis. Bagikan dengan orang pilihanmu. Bukan pengiklan.",
     "noAccount": "Tanpa akun",
     "noStorage": "Tanpa data tersimpan",
     "oneLink": "Tautan yang bisa dibagikan",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Hari haid",
+    "title": "Kalender haid",
     "instruction": "Ketuk setiap hari kamu berdarah untuk menambah atau menghapusnya",
     "logged": "Haid tercatat",
     "loggedMeaning": "Hari perdarahan yang kamu masukkan",
@@ -207,6 +207,10 @@
       {
         "question": "Apa yang terjadi saat aku membagikan tautanku?",
         "answer": "URL lengkapnya memuat tanggal dan tujuan pemantauan yang kamu masukkan. Siapa pun yang kamu bagikan akan melihat perkiraan yang sama dan bisa mengubahnya di browser mereka sendiri. Anggap tautan ini privat: datanya dikodekan, bukan dienkripsi."
+      },
+      {
+        "question": "Adakah kalender haid yang tidak membagikan dataku?",
+        "answer": "periods.day dibuat untuk itu. Situs ini berjalan di browser tanpa aplikasi, akun, iklan, cookie, atau analitik. Tanggal yang kamu masukkan tetap berada di bagian tautan setelah #, yang tidak dikirim browser ke server kami. Tautan itu kuncinya: siapa pun yang memilikinya bisa membaca tanggalmu, dan tautan itu tersimpan di riwayat browser."
       }
     ]
   },

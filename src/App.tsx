@@ -1694,8 +1694,8 @@ function App({
     setLocalePromptDismissed(true)
   }
 
-  function pageHref(id: PageId) {
-    return `${getPagePath(locale, id)}${data.dates.length || data.intent !== "neutral" ? `#${encodeTrackerHash(data)}` : ""}`
+  function pageHref(id: PageId, targetLocale = locale) {
+    return `${getPagePath(targetLocale, id)}${data.dates.length || data.intent !== "neutral" ? `#${encodeTrackerHash(data)}` : ""}`
   }
 
   function navigateToPage(event: React.MouseEvent<HTMLAnchorElement>, id: PageId) {
@@ -2745,6 +2745,22 @@ function App({
                 </a>
               ))}
             </div>
+          </nav>
+          {/* Real links, unlike the header select, so search engines can follow them. */}
+          <nav aria-label={copy.header.language} className="mb-6 flex flex-wrap gap-x-4 gap-y-2 leading-5">
+            {SUPPORTED_LOCALES.map((localeCode) => (
+              <a
+                key={localeCode}
+                href={pageHref(page, localeCode)}
+                hrefLang={LOCALE_CONFIG[localeCode].htmlLang}
+                lang={LOCALE_CONFIG[localeCode].htmlLang}
+                dir={LOCALE_CONFIG[localeCode].direction}
+                aria-current={locale === localeCode ? "true" : undefined}
+                className="transition-colors hover:text-[var(--page-accent)] aria-[current=true]:font-semibold aria-[current=true]:text-[var(--page-accent)]"
+              >
+                {LOCALE_CONFIG[localeCode].label}
+              </a>
+            ))}
           </nav>
           <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>© {today.getFullYear()} periods.day</span>

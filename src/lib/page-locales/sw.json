@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Ungependa kuelewa nini?",
-    "home": "Kalenda ya hedhi ya faragha"
+    "home": "Kalenda ya hedhi"
   },
   "estimates": {
     "highest": "Makadirio ya kilele cha rutuba",
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "kikokotoo-cha-hedhi-mtandaoni",
-      "label": "Kikokotoo cha mzunguko wa hedhi mtandaoni",
+      "label": "Kikokotoo cha hedhi",
       "meta": {
-        "title": "Kikokotoo cha bure cha mzunguko na makadirio ya hedhi | periods.day",
+        "title": "Kikokotoo cha hedhi: kadiria hedhi ijayo bila malipo | periods.day",
         "description": "Kikokotoo cha mzunguko wa hedhi mtandaoni bila malipo. Hesabu ya urefu wa mzunguko, tarehe za hedhi na awamu zake kutokana na siku za kutokwa damu zilizorekodiwa."
       },
       "hero": {
-        "title": "Kikokotoo cha mzunguko wa hedhi mtandaoni bila malipo",
+        "title": "Kikokotoo cha hedhi mtandaoni bila malipo",
         "body": "Makadirio ya tarehe za hedhi zijazo, urefu na awamu za mzunguko kutokana na siku za kutokwa damu zilizorekodiwa. Rekodi hubaki kwenye kiungo cha faragha."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Zana nyingine za mzunguko",
           "labels": {
-            "tracker": "Kalenda ya mzunguko ya faragha",
+            "tracker": "Kalenda ya hedhi",
             "pregnancy-risk": "Hatari ya mimba baada ya ngono bila kinga",
             "partner-pregnancy": "Muda wa kushika mimba kwa wenzi",
             "safer-sex": "Kujitoa na siku za rutuba",
             "holiday": "Hedhi na safari",
             "partner-cycle": "Awamu za mzunguko na kumsaidia mwenzi",
-            "period-calculator": "Kikokotoo cha mzunguko wa hedhi mtandaoni",
+            "period-calculator": "Kikokotoo cha hedhi",
             "body-planner": "Mpangaji wa mwili wangu"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "Mpangaji wa mwili wangu",
       "meta": {
-        "title": "Mpangaji wa mwili wangu | periods.day",
+        "title": "Mpangaji wa mzunguko wa hedhi: mpangaji wa mwili wangu | periods.day",
         "description": "Tenga nafasi ya kupumzika, kusafiri na kufanya kazi. Weka tarehe za hedhi, rekebisha mzunguko na uchague mzunguko wa kukumbushwa kwenye kalenda."
       },
       "hero": {

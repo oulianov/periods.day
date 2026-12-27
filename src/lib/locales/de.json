@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Privater Perioden- und Zykluskalender | periods.day",
-    "description": "Trage deine Periodentage ein, schätze Zyklusphasen und fruchtbare Tage und teile einen privaten Link. Ohne Konto, Cookies, Tracking oder gespeicherte Daten."
+    "title": "Periodenkalender online, kostenlos und privat | periods.day",
+    "description": "Kostenloser Perioden- und Zykluskalender online: Trage deine Tage ein und sieh deine nächste Periode und fruchtbare Tage. Ohne Konto, ohne gespeicherte Daten."
   },
   "banner": {
     "prompt": "Wähle deine Sprache.",
@@ -20,8 +20,8 @@
     "shareWarning": "Wer den vollständigen Link hat, kann deine Einträge sehen. Teile ihn deshalb nur mit vertrauten Menschen."
   },
   "hero": {
-    "title": "Behalte deinen Menstruationszyklus im Blick. Ganz privat.",
-    "body": "Teile deinen Zyklus mit den Menschen, die du auswählst – nicht mit Werbetreibenden.",
+    "title": "Dein Periodenkalender. Ganz privat.",
+    "body": "Ein kostenloser Menstruationskalender online. Teile deinen Zyklus mit den Menschen, die du auswählst – nicht mit Werbetreibenden.",
     "noAccount": "Kein Konto",
     "noStorage": "Keine Daten gespeichert",
     "oneLink": "Ein Link zum Teilen",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Periodentage",
+    "title": "Periodenkalender",
     "instruction": "Tippe auf jeden Blutungstag, um ihn hinzuzufügen oder zu entfernen",
     "logged": "Eingetragene Periode",
     "loggedMeaning": "Von dir eingetragene Blutungstage",
@@ -207,6 +207,10 @@
       {
         "question": "Was passiert, wenn ich den Link teile?",
         "answer": "Der vollständige Link enthält deine eingetragenen Daten und dein Ziel. Wer ihn erhält, sieht dieselbe Schätzung und kann sie im eigenen Browser ändern. Behandle den Link wie eine private Information: Die Daten sind codiert, aber nicht verschlüsselt."
+      },
+      {
+        "question": "Gibt es einen Periodenkalender, der meine Daten nicht weitergibt?",
+        "answer": "Genau dafür ist periods.day gemacht. Es läuft in deinem Browser, ohne App, Konto, Werbung, Cookies oder Analyse-Tools. Deine Daten bleiben im Teil des Links nach dem #, den Browser nicht an unsere Server senden. Der Link ist der Schlüssel: Wer ihn hat, kann deine Daten lesen, und er bleibt in deinem Browserverlauf."
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Fuatilia hedhi na mzunguko kwa faragha | periods.day",
-    "description": "Rekodi siku za hedhi, kadiria awamu za mzunguko na siku za uwezekano wa kushika mimba. Shiriki kiungo cha faragha. Bila akaunti, ufuatiliaji au kuhifadhi data."
+    "title": "Kalenda ya hedhi mtandaoni, bure na ya faragha | periods.day",
+    "description": "Kalenda ya hedhi ya bure mtandaoni: rekodi siku za hedhi, kadiria hedhi ijayo na siku za uwezekano wa kushika mimba. Bila akaunti, bila kuhifadhi data."
   },
   "banner": {
     "prompt": "Chagua lugha yako.",
@@ -20,8 +20,8 @@
     "shareWarning": "Yeyote mwenye kiungo kamili anaweza kuona ulichoingiza. Shiriki kiungo na watu unaowaamini tu."
   },
   "hero": {
-    "title": "Fuatilia mzunguko wako wa hedhi. Kwa faragha.",
-    "body": "Fuatilia mzunguko wako na uwashirikishe watu unaowachagua. Si watangazaji.",
+    "title": "Kalenda yako ya hedhi. Kwa faragha.",
+    "body": "Fuatilia mzunguko wako bure na uwashirikishe watu unaowachagua. Si watangazaji.",
     "noAccount": "Bila akaunti",
     "noStorage": "Hakuna data inayohifadhiwa",
     "oneLink": "Kiungo cha kushiriki",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Siku za hedhi",
+    "title": "Kalenda ya hedhi",
     "instruction": "Gusa kila siku uliyotokwa damu ili kuiongeza au kuiondoa",
     "logged": "Hedhi iliyorekodiwa",
     "loggedMeaning": "Siku za kutokwa damu ulizoingiza",
@@ -206,6 +206,10 @@
       {
         "question": "Nini hutokea ninaposhiriki kiungo changu?",
         "answer": "Kiungo kamili kina tarehe na lengo ulizoingiza. Unayemshirikisha ataona makadirio yale yale na anaweza kuyabadilisha kwenye kivinjari chake. Kiungo ni cha faragha: data imewekewa msimbo, lakini haijalindwa kwa usimbaji fiche."
+      },
+      {
+        "question": "Je, kuna kalenda ya hedhi isiyoshiriki data yangu?",
+        "answer": "periods.day imeundwa kwa ajili hiyo. Inafanya kazi kwenye kivinjari chako bila programu, akaunti, matangazo, vidakuzi au uchanganuzi. Tarehe unazoingiza hubaki kwenye sehemu ya kiungo baada ya #, ambayo vivinjari havitumi kwa seva zetu. Kiungo ndicho ufunguo: yeyote aliye nacho anaweza kusoma tarehe zako, na hubaki kwenye historia ya kivinjari chako."
       }
     ]
   },

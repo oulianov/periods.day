@@ -1,7 +1,7 @@
 {
   "navigation": {
     "title": "Cosa vorresti capire?",
-    "home": "Calendario mestruale privato"
+    "home": "Calendario mestruale"
   },
   "estimates": {
     "highest": "Picco di fertilità stimato",
@@ -217,13 +217,13 @@
     },
     "period-calculator": {
       "slug": "calcolatore-ciclo-mestruale-online",
-      "label": "Calcolatore del ciclo mestruale online",
+      "label": "Calcolo del ciclo mestruale",
       "meta": {
-        "title": "Calcolatore gratuito del ciclo mestruale e delle mestruazioni | periods.day",
+        "title": "Calcolo ciclo mestruale online: prossime mestruazioni | periods.day",
         "description": "Calcolatore gratuito del ciclo mestruale online. Stima la durata del ciclo, le date delle mestruazioni e le fasi del ciclo dai giorni di sanguinamento registrati."
       },
       "hero": {
-        "title": "Calcolatore gratuito del ciclo mestruale online",
+        "title": "Calcolo del ciclo mestruale online, gratis",
         "body": "Stima delle prossime date mestruali, della durata e delle fasi del ciclo dai giorni di sanguinamento registrati. Le registrazioni restano nel link privato."
       },
       "calendar": {
@@ -290,13 +290,13 @@
         "navigation": {
           "title": "Altri strumenti per il ciclo",
           "labels": {
-            "tracker": "Calendario privato del ciclo",
+            "tracker": "Calendario mestruale",
             "pregnancy-risk": "Rischio di gravidanza dopo rapporti non protetti",
             "partner-pregnancy": "Tempistiche della gravidanza per i partner",
             "safer-sex": "Coito interrotto e giorni fertili",
             "holiday": "Mestruazioni e viaggi",
             "partner-cycle": "Fasi del ciclo e supporto alla partner",
-            "period-calculator": "Calcolatore del ciclo mestruale online",
+            "period-calculator": "Calcolo del ciclo mestruale",
             "body-planner": "Il planner del mio corpo"
           }
         }
@@ -306,7 +306,7 @@
       "slug": "my-body-planner",
       "label": "Il planner del mio corpo",
       "meta": {
-        "title": "Il planner del mio corpo | periods.day",
+        "title": "Planner del ciclo mestruale: il planner del mio corpo | periods.day",
         "description": "Fai spazio a riposo, viaggi e lavoro. Segna le mestruazioni, adatta la durata del ciclo e scegli un ciclo per il promemoria nel calendario."
       },
       "hero": {

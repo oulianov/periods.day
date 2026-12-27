@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Prywatny kalendarz miesiączki i cyklu | periods.day",
-    "description": "Zapisuj dni miesiączki, sprawdzaj przewidywane fazy cyklu i dni płodne. Udostępniaj prywatny link zaufanym osobom. Bez konta, śledzenia i zapisywania danych."
+    "title": "Kalendarz miesiączkowy online, darmowy i prywatny | periods.day",
+    "description": "Darmowy kalendarzyk menstruacyjny online: zapisuj dni okresu, sprawdzaj datę następnej miesiączki i dni płodne. Bez konta i bez zapisywania danych."
   },
   "banner": {
     "prompt": "Wybierz język.",
@@ -20,8 +20,8 @@
     "shareWarning": "Każdy, kto ma pełny link, może zobaczyć wpisy. Udostępniaj go tylko zaufanym osobom."
   },
   "hero": {
-    "title": "Śledź swój cykl miesiączkowy. Prywatnie.",
-    "body": "Śledź swój cykl i dziel się nim z wybranymi osobami. Nie z reklamodawcami.",
+    "title": "Twój kalendarz miesiączkowy. Prywatny.",
+    "body": "Darmowy kalendarzyk menstruacyjny online. Dziel się cyklem z wybranymi osobami. Nie z reklamodawcami.",
     "noAccount": "Bez konta",
     "noStorage": "Bez zapisywania danych",
     "oneLink": "Link do udostępnienia",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Dni miesiączki",
+    "title": "Kalendarz miesiączkowy",
     "instruction": "Dotknij dnia krwawienia, aby go dodać lub usunąć",
     "logged": "Zapisana miesiączka",
     "loggedMeaning": "Wprowadzone dni krwawienia",
@@ -209,6 +209,10 @@
       {
         "question": "Co się dzieje, gdy udostępniam link?",
         "answer": "Pełny link zawiera wprowadzone daty i cel. Odbiorca zobaczy tę samą prognozę i może zmienić ją we własnej przeglądarce. Traktuj link jako prywatny: dane są zakodowane, ale nie zaszyfrowane."
+      },
+      {
+        "question": "Czy istnieje kalendarz miesiączkowy, który nie udostępnia moich danych?",
+        "answer": "Właśnie po to powstało periods.day. Działa w przeglądarce, bez aplikacji, konta, reklam, plików cookie i analityki. Wpisane daty pozostają w części linku po znaku #, której przeglądarki nie wysyłają na nasze serwery. Link jest kluczem: każdy, kto go ma, może odczytać twoje daty, a sam link zostaje w historii przeglądarki."
       }
     ]
   },

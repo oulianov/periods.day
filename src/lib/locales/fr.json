@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Calcul des règles et du cycle menstruel en ligne, privé | periods.day",
-    "description": "Calculateur de cycle menstruel gratuit et privé : calcule la date de tes prochaines règles et ta fenêtre de fertilité. Aucun compte nécessaire, rien n'est stocké."
+    "title": "Calendrier des règles en ligne, gratuit et privé | periods.day",
+    "description": "Calendrier menstruel en ligne gratuit et privé : suis tes règles, prévois les prochaines et ta fenêtre de fertilité. Aucun compte nécessaire, rien n’est stocké."
   },
   "banner": {
     "prompt": "Choisis ta langue.",
@@ -20,8 +20,8 @@
     "shareWarning": "Toute personne qui possède le lien complet peut voir tes saisies. Partage-le uniquement avec des personnes de confiance."
   },
   "hero": {
-    "title": "Calcule et suis tes règles. En privé.",
-    "body": "Calculateur de cycle menstruel et calendrier des règles, gratuit et en ligne. Partage ton cycle avec qui tu veux. Pas avec les annonceurs.",
+    "title": "Ton calendrier des règles. En privé.",
+    "body": "Suis ton cycle menstruel en ligne, gratuitement. Partage-le avec qui tu veux. Pas avec les annonceurs.",
     "noAccount": "Pas de compte",
     "noStorage": "Aucune donnée stockée",
     "oneLink": "Un lien à partager",
@@ -207,6 +207,10 @@
       {
         "question": "Que se passe-t-il quand je partage mon lien ?",
         "answer": "L’URL complète contient les dates et l’objectif que tu as renseignés. La personne à qui tu l’envoies voit la même estimation et peut la modifier dans son propre navigateur. Garde ce lien privé : les données sont encodées, pas chiffrées."
+      },
+      {
+        "question": "Existe-t-il un calendrier des règles qui ne partage pas mes données ?",
+        "answer": "periods.day est fait pour ça. Il fonctionne dans ton navigateur, sans appli, compte, publicité, cookies ni outil d’analyse. Tes dates restent dans la partie du lien située après le #, que les navigateurs n’envoient pas à nos serveurs. Le lien est la clé : toute personne qui l’a peut lire tes dates, et il reste dans l’historique de ton navigateur."
       }
     ]
   },

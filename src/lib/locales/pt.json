@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Calendário menstrual privado | periods.day",
-    "description": "Regista a menstruação, estima as fases do ciclo e os dias férteis. Partilha uma ligação privada com quem confias. Sem conta, cookies ou dados guardados."
+    "title": "Calendário menstrual online, gratuito e privado | periods.day",
+    "description": "Calendário menstrual online gratuito: regista a menstruação e vê a data prevista da próxima e os dias férteis. Sem conta e sem dados guardados."
   },
   "banner": {
     "prompt": "Escolhe o teu idioma.",
@@ -20,8 +20,8 @@
     "shareWarning": "Qualquer pessoa com a ligação completa pode ver os registos. Partilha-a apenas com pessoas em quem confias."
   },
   "hero": {
-    "title": "Acompanha o teu ciclo menstrual. Em privado.",
-    "body": "Acompanha o teu ciclo e partilha-o com as pessoas que escolhes. Não com anunciantes.",
+    "title": "O teu calendário menstrual. Em privado.",
+    "body": "Gratuito e online. Partilha o teu ciclo com as pessoas que escolhes. Não com anunciantes.",
     "noAccount": "Sem conta",
     "noStorage": "Sem dados guardados",
     "oneLink": "Ligação partilhável",
@@ -94,7 +94,7 @@
     }
   },
   "calendar": {
-    "title": "Dias de menstruação",
+    "title": "Calendário menstrual",
     "instruction": "Toca em cada dia em que sangraste para o adicionar ou remover",
     "logged": "Menstruação registada",
     "loggedMeaning": "Dias de sangramento que introduziste",
@@ -207,6 +207,10 @@
       {
         "question": "O que acontece quando partilho a ligação?",
         "answer": "A ligação completa inclui as datas e o objetivo que introduziste. Quem a recebe vê a mesma estimativa e pode alterá-la no seu próprio navegador. Trata a ligação como informação privada: os dados são codificados, não encriptados."
+      },
+      {
+        "question": "Existe um calendário menstrual que não partilha os meus dados?",
+        "answer": "O periods.day foi feito para isso. Funciona no teu navegador, sem app, conta, anúncios, cookies ou ferramentas de análise. As datas que introduzes ficam na parte da ligação depois do #, que os navegadores não enviam para os nossos servidores. A ligação é a chave: quem a tiver pode ler as tuas datas, e ela fica no histórico do navegador."
       }
     ]
   },
